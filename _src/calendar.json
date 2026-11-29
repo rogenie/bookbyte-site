@@ -422,6 +422,28 @@
    "status": "todo"
   },
   {
+   "date": "2026-12-10",
+   "hub": "ai-accounting",
+   "path": "/ai-accounting/quickbooks-ai-bank-matching-reconcile/",
+   "title": "QuickBooks AI bank matching: check it before you reconcile",
+   "status": "todo",
+   "kind": "ai-update",
+   "brief": {
+    "news": "QuickBooks' November 2026 release says Intuit Intelligence now automatically matches transactions and flags discrepancies between your books and your bank, alongside more reliable bank connections that stay authorized through refreshes and alert you to sync problems.",
+    "source": "https://quickbooks.intuit.com/r/product-update/whats-new-quickbooks-online-november-2026/",
+    "source_date": "2026-11-16",
+    "who": "QuickBooks Online users; the page names no plan and gives no rollout label, and notes Intuit Intelligence can make mistakes. Confirm on the QuickBooks help pages which plans get auto-matching and where it appears before publishing; if it isn't live or the plan is unclear, move it.",
+    "task": "Bank reconciliation and matching bank-feed transactions",
+    "angle": "Walk a made-up month: let QuickBooks suggest matches, then review each one against the bank statement (amount, date, payee), work the flagged discrepancies first, and only then run Reconcile so the ending balance ties to the statement and the difference is $0.00. Show what to do with a wrong match (undo, re-match) and a missed duplicate. New versus the Nov 12 report-insights guide: matching inside the bank feed, not report commentary.",
+    "cta": "monthly-books",
+    "links": [
+     "/ai-accounting/ai-bank-reconciliation/",
+     "/ai-accounting/quickbooks-report-insights-reconciliation-ai/",
+     "/ai-accounting/credit-card-reconciliation-ai/"
+    ]
+   }
+  },
+  {
    "date": "2026-12-11",
    "hub": "ai-accounting",
    "path": "/ai-accounting/ai-for-contractors-job-costing/",
@@ -434,6 +456,28 @@
    "path": "/ai-accounting/ai-for-real-estate-agents/",
    "title": "AI for real estate agents: commissions and expenses",
    "status": "todo"
+  },
+  {
+   "date": "2026-12-15",
+   "hub": "ai-accounting",
+   "path": "/ai-accounting/excel-formula-errors-copilot-fix/",
+   "title": "Excel formula errors in your books: fix them with Copilot",
+   "status": "todo",
+   "kind": "ai-update",
+   "brief": {
+    "news": "Excel for Windows now shows descriptive formula error cards: hover an error indicator to see what went wrong, likely causes and fixes, with Show Calculation Steps and a Copilot 'Fix this error' option for supported errors. It was already in Excel for the web.",
+    "source": "https://techcommunity.microsoft.com/blog/excelblog/whats-new-in-excel-november-2026/4573867",
+    "source_date": "2026-11-24",
+    "who": "Rolling out to Excel for Windows Version 2611 (Build 16.0.20625.20000) or later; already in Excel for the web. 'Fix this error' needs Copilot in Excel; the explanation card itself doesn't per the post, but confirm on Microsoft's support page which plans get each part before publishing.",
+    "task": "Spreadsheet bookkeeping: broken SUMIFS, #VALUE! from text-formatted amounts, #REF! after deleting rows, #N/A in lookups",
+    "angle": "Use a made-up expense sheet with three planted errors (amounts stored as text, a SUMIFS pointing at a deleted column, an XLOOKUP that misses a category). Read each error card, use Show Calculation Steps, apply the fix, then check: category totals add back to the bank total and a hand-count of one category matches. Explain when not to accept a Copilot fix (it changes the formula's meaning).",
+    "cta": "monthly-books",
+    "links": [
+     "/ai-accounting/ai-excel-google-sheets-bookkeeping/",
+     "/ai-accounting/excel-copilot-clean-data-bank-exports/",
+     "/ai-accounting/ai-bookkeeping-mistakes/"
+    ]
+   }
   },
   {
    "date": "2026-12-16",
