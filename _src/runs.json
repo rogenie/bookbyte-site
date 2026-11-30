@@ -370,5 +370,17 @@
   "linkedin_post": true,
   "drive_copy": true,
   "note": "Substitute for the empty 2026-11-27 slot (its item, 'How to use AI to find missed deductions, and verify them', was pulled forward to 2026-11-26); new evergreen topic. 50% limit incl. tax/tip, transport excluded, present/not lavish/business-contact conditions, entertainment disallowance and separately-stated food rule, $75 receipt rule (non-lodging), timely records, restaurant receipt contents, holiday party/meals sold/wages exceptions and DOT 80% (Pub 463 2025, Schedule C 2025 instructions), line 24a/24b, 100% restaurant rule for 2021-2022 (Notice 2021-25) and CA nonconformity (FTB 2021 Schedule CA (540NR) instructions) confirmed on pages fetched this run. Sources are 2025-year guidance; article says so. Pages deploy succeeded; site search didn't return the page yet, so live_verified is false. Drive copy saved."
+ },
+ {
+  "date": "2026-11-30",
+  "at": "2026-11-30T05:56:41-08:00",
+  "result": "published",
+  "path": "/deductions/1099-nec-2000-threshold/",
+  "facts_checked": 19,
+  "removed": 2,
+  "live_verified": false,
+  "linkedin_post": true,
+  "drive_copy": true,
+  "note": "$2,000 threshold for payments after 12/31/2025 and $600 before (IRS 1099-NEC FAQ), inflation adjustment from 2027, $2,000 backup-withholding minimum, 1099-MISC rents/other income $2,000, royalties $10, attorney gross proceeds $600, direct sales $5,000, Jan 31 file/furnish and weekend rule (Feb 1, 2027), corporation/attorney, merchandise, card/TPSO-to-1099-K and trade-or-business exclusions, 10-return e-file rule (Rev. 12-2026 1099-MISC/NEC instructions), 1099-K >$20,000 and >200 transactions, no card minimum, income taxable without a form (IRS 1099-K FAQ), CA DE 542 $600/20-day rule (EDD) confirmed on pages fetched this run. Removed: backup withholding rate and a parts-vs-services claim (not confirmed). Pushed via rogenie/bookbyte; Pages run status not readable (bookbyte-site not in session scope) and site search doesn't index the page yet, so live_verified is false. Drive copy saved."
  }
 ]
