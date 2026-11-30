@@ -2144,4 +2144,97 @@ Oct 24 &middot; PIZZA PLACE &middot; $54.10 &rarr; Personal &middot; family dinn
   ("IRS: Notice 2021-25, temporary 100% deduction for business meals","https://www.irs.gov/pub/irs-drop/n-21-25.pdf"),
   ("California FTB: 2021 Instructions for Schedule CA (540NR)","https://www.ftb.ca.gov/forms/2021/2021-540nr-ca-instructions.html")],
  "business-meal-deduction-ai"),
+article("/deductions/1099-nec-2000-threshold/","/deductions/","Deductions",
+ "The new $2,000 1099-NEC threshold for 2026, explained",
+ "The new $2,000 1099-NEC threshold for 2026, explained",
+ "The 1099-NEC threshold is $2,000 for payments made in 2026 (it was $600). Who gets a form, who doesn't, the due date, and an AI prompt to build your list.",
+ "2026-11-30",
+ "You paid a few freelancers this year. Some got $800, some got $5,000. Now you&rsquo;re not sure who needs a 1099-NEC, because the old $600 rule doesn&rsquo;t apply anymore.",
+ '''<div class="callout"><b>Quick answer.</b> For payments made after December 31, 2025, the IRS says you file Form 1099-NEC for a non-employee you paid <b>$2,000 or more</b> for services in your trade or business. For earlier payments it was $600. The forms for 2026 payments are due to the IRS and to the contractor by January 31; because January 31, 2027 is a Sunday, that becomes Monday, February 1, 2027. Payments by credit card or a payment app are reported on Form 1099-K instead, not by you.</div>
+
+<h2>The 1099-NEC threshold changed, and your old list is wrong</h2>
+<p>Last January you sent a form to everyone you paid $600 or more. If you use the same list this year, you&rsquo;ll send forms you don&rsquo;t owe.</p>
+<p><b>For 2026 payments, the line is $2,000, not $600.</b></p>
+
+<h2>You don&rsquo;t know who you paid, or how</h2>
+<p>The second problem is the data. Some contractors got a check. Some got a bank transfer. Some got paid through a card or an app. Those payment methods are treated differently, and your bank feed doesn&rsquo;t label them.</p>
+
+<h2>What it costs to guess</h2>
+<ul>
+<li><b>Forms you didn&rsquo;t owe.</b> Under the new threshold, a contractor you paid $1,500 in 2026 generally doesn&rsquo;t get a 1099-NEC. Sending one anyway is wasted time and a confused contractor.</li>
+<li><b>Double reporting.</b> The IRS says payments made by credit card, payment card or certain third-party networks are reported on Form 1099-K by the payment company, and aren&rsquo;t reported on your 1099-NEC.</li>
+<li><b>A missed form.</b> Totals hide in a year of small payments. Twelve monthly $200 payments add up to $2,400, which is over the line.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>It&rsquo;s early January. You have one table: every contractor, how you paid them, the 2026 total and a yes or no for a 1099-NEC. <b>The yes list is short, and every number ties to your books.</b> You file in an afternoon and move on.</p>
+
+<h2>Who gets a 1099-NEC for 2026?</h2>
+<p>Per the IRS instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026), you generally file when all of these are true:</p>
+<ul>
+<li>You paid the person for services, not as an employee.</li>
+<li>You paid in the course of your trade or business. Personal payments aren&rsquo;t reportable.</li>
+<li>You paid a total of $2,000 or more in the year.</li>
+<li>You paid by cash, check or direct bank transfer, not by card or a payment app.</li>
+<li>The payee isn&rsquo;t a corporation. Payments to corporations, including LLCs taxed as C or S corporations, generally aren&rsquo;t reported. Legal fees are the exception: fees paid to attorneys are reported even if the firm is a corporation.</li>
+</ul>
+<p>Payments for merchandise, freight, storage and similar items aren&rsquo;t reported either.</p>
+
+<h2>Other 1099 thresholds for 2026</h2>
+<table>
+<tr><th>Payment</th><th>Report when (2026 IRS instructions)</th></tr>
+<tr><td>Services by a non-employee (1099-NEC)</td><td>$2,000 or more</td></tr>
+<tr><td>Rents, other income (1099-MISC)</td><td>$2,000 or more</td></tr>
+<tr><td>Royalties (1099-MISC)</td><td>At least $10</td></tr>
+<tr><td>Gross proceeds paid to an attorney (1099-MISC)</td><td>$600 or more</td></tr>
+<tr><td>Sales of consumer products for resale (direct sales)</td><td>$5,000 or more</td></tr>
+</table>
+<p>The IRS says the $2,000 minimum also applies to backup withholding, and that it may be adjusted for inflation starting in 2027. Check the new figure each year.</p>
+
+<h2>The contractor-list method: build your 1099-NEC list with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. Before you paste anything, remove account numbers and tax ID numbers. Our <a href="/ai-accounting/financial-data-safety-ai/">guide to financial data safety with AI</a> lists what to strip.</p>
+<ol>
+<li><b>Export 2026 payments.</b> Pull every payment from your contract labor and professional fees accounts, January through December. Include date, payee, amount and payment method. If you haven&rsquo;t categorized yet, start with our <a href="/ai-accounting/ai-prompts-categorize-transactions/">transaction categorizing prompts</a>.</li>
+<li><b>Run the prompt below.</b> The AI totals by payee and sorts each one into yes, no or check.</li>
+<li><b>Check every line yourself</b> (next section).</li>
+<li><b>Collect missing details.</b> For each yes, confirm you have the contractor&rsquo;s legal name, address and taxpayer ID number before January.</li>
+<li><b>File.</b> Our guide to <a href="/deductions/send-1099-nec-by-january-31/">sending 1099-NECs by January 31</a> walks through filing, and our <a href="/ai-accounting/irs-iris-1099-e-filing-fire-retiring/">IRIS e-filing guide</a> covers the IRS&rsquo;s free online portal.</li>
+</ol>
+
+<div class="callout"><b>Prompt you can copy:</b><br>
+&ldquo;Below are my business payments to contractors and service providers for 2026 (date, payee, amount, payment method). Total the payments by payee, split into two columns: paid by card or payment app, and paid by cash, check or bank transfer. Then add a column &lsquo;1099-NEC?&rsquo; using these rules: Yes if the cash/check/bank transfer total is $2,000 or more; No if it&rsquo;s under $2,000; Check if the payee might be a corporation, an attorney, a seller of goods, or if the payment method is unknown. Don&rsquo;t guess entity types. List every payee, even the No ones, and show the grand total of all payments.&rdquo;</div>
+
+<div class="callout"><b>Example (made-up data).</b> A small marketing studio runs the prompt on 2026 payments.<br>
+Rivera Design &middot; $4,200 bank transfer &rarr; <b>Yes</b><br>
+K. Osei, copywriter &middot; $1,750 check &rarr; No (under $2,000; under the old $600 rule this would have been a yes)<br>
+Pixel Labs &middot; $3,000 paid by card &rarr; No (card payments go on 1099-K)<br>
+M. Chen &middot; 12 payments of $200 by bank transfer, $2,400 total &rarr; <b>Yes</b><br>
+Hart Law Group &middot; $2,500 check &rarr; <b>Check</b> (attorney fees are reported even for corporations)<br>
+<b>What the owner did next:</b> confirmed Hart Law Group is a law firm, added it to the yes list, and matched the grand total to the contract labor and legal fees accounts.</div>
+
+<h2>How to check the AI&rsquo;s 1099 list</h2>
+<ol>
+<li><b>Tie the grand total to your books.</b> The AI&rsquo;s total should equal your contract labor and professional fees accounts for 2026. If it doesn&rsquo;t, something was dropped or doubled.</li>
+<li><b>Re-add the near misses.</b> Re-total any payee between $1,500 and $2,500 yourself with a SUM formula.</li>
+<li><b>Confirm payment method from the statement,</b> not from memory. One card payment mixed into transfers changes the math.</li>
+<li><b>Resolve every &ldquo;Check&rdquo; line.</b> Ask the contractor if you&rsquo;re unsure whether they&rsquo;re a corporation.</li>
+</ol>
+<p><b>AI sorts and totals. You confirm the facts and own the filing.</b> It doesn&rsquo;t replace reconciling your accounts or keeping records.</p>
+
+<h2>What if you&rsquo;re the contractor?</h2>
+<p>You may get fewer 1099-NECs for 2026. That doesn&rsquo;t change what you report. The IRS says all income is taxable unless the law says otherwise, even without a form. For payment apps and marketplaces, the IRS says a Form 1099-K is generally required only when payments exceed $20,000 and there are more than 200 transactions. Card payments have no minimum. Track every payment in your own books.</p>
+
+<h2>Do I have to e-file my 1099-NECs?</h2>
+<p>If you file 10 or more information returns in total (1099s, W-2s and others combined), the IRS requires you to file them electronically. Fewer than 10, you can file on paper or online.</p>
+
+<div class="callout"><b>State note.</b> States can have their own rules. In California, the Employment Development Department (EDD) separately requires many businesses to report independent contractors on Form DE 542 within 20 days. That applies when you must file a federal 1099-NEC or 1099-MISC for the services, you pay or contract for $600 or more in the year, and the contractor is an individual, sole proprietor or single-member LLC. When we checked on November 30, 2026, the EDD page still showed $600. Check it before you rely on it.</div>
+
+<h2>Get your list ready in December</h2>
+<p>Build the list now, while you can still ask contractors for missing details. The <a href="/bookkeeping/year-end-bookkeeping-checklist-ai/">year-end bookkeeping checklist</a> puts it in order with the rest of your year-end work. Rather have the list built for you?</p>''',
+ 'Want contractor payments tracked all year, so your 1099 list is ready in January? <a href="CTAURL">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.',
+ [("IRS: Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026)","https://www.irs.gov/pub/irs-pdf/i1099mec.pdf"),
+  ("IRS: Form 1099-NEC and independent contractors","https://www.irs.gov/faqs/small-business-self-employed-other-business/form-1099-nec-independent-contractors/form-1099-nec-independent-contractors"),
+  ("IRS: Form 1099-K FAQs, general information","https://www.irs.gov/newsroom/form-1099-k-faqs-general-information"),
+  ("California EDD: Independent contractor reporting","https://edd.ca.gov/en/payroll_taxes/independent_contractor_reporting/")],
+ "1099-nec-2000-threshold"),
 ]

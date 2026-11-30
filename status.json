@@ -1,5 +1,5 @@
 {
- "built": "2026-11-29",
+ "built": "2026-11-30",
  "cadence": "Weekdays: evergreen Mon/Wed/Fri, AI updates Tue/Thu (see _src/TOPICS.md)",
  "items": [
   {
@@ -194,7 +194,9 @@
   {
    "date": "2026-11-30",
    "hub": "deductions",
-   "status": "todo"
+   "status": "written",
+   "title": "The new $2,000 1099-NEC threshold for 2026, explained",
+   "url": "https://bookbytellc.com/deductions/1099-nec-2000-threshold/"
   },
   {
    "date": "2026-12-01",
