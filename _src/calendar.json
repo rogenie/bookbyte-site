@@ -341,29 +341,6 @@
    "url": "https://bookbytellc.com/deductions/1099-nec-2000-threshold/"
   },
   {
-   "date": "2026-12-01",
-   "hub": "ai-accounting",
-   "path": "/ai-accounting/gemini-small-business-finance-tools/",
-   "title": "Gemini's new small-business finance tools: what to check",
-   "status": "todo",
-   "kind": "ai-update",
-   "brief": {
-    "news": "Google announced a Gemini business hub that turns spreadsheets, receipts and purchase records into financial charts and models, plus connected apps including Xero and Workspace.",
-    "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/",
-    "source_date": "2026-10-20",
-    "who": "All Gemini app users, rolling out globally 'in the coming days' as of Oct 20; confirm it is live before publishing.",
-    "task": "Turning receipts and spreadsheets into financial summaries and charts",
-    "angle": "How to give Gemini clean data (an export from your books, not raw bank PDFs), a prompt for a monthly income and expense summary, how to tie every chart total back to your profit and loss report, and what not to upload or connect.",
-    "cta": "monthly-books",
-    "links": [
-     "/ai-accounting/read-profit-and-loss-with-ai/",
-     "/ai-accounting/financial-data-safety-ai/",
-     "/ai-accounting/ai-excel-google-sheets-bookkeeping/"
-    ]
-   },
-   "note": "Moved from 2026-10-29 (to 2026-11-10, then to the 2026-11-03 slot vacated by the IRIS guide at Rogenie's request): no Google page confirms the Gemini business hub and finance tools are live yet. The Oct 20 blog post only says they begin rolling out 'in the coming days', and Gemini release notes (latest 2026.10.13) don't list them. Xero's own pages (Oct 14/17) confirm the Xero connected app is live outside the EEA, UK, Switzerland and Nigeria. Re-check before publishing. Publish only once a Google page confirms it is live; otherwise move again. 2026-11-04 catch-up (scheduled runs on Nov 3-4 stalled before pushing): still not confirmed live. Google's Oct 20 post, re-checked Nov 4 evening, still says rolling out 'in the coming days' with no update. Moved to 2026-11-17, the next empty Tue/Thu at least 2 days out; substitute 'Separate business and personal expenses with AI' published 2026-11-04. 2026-11-17 run: still not confirmed live. Google's Oct 20 post, fetched Nov 17, still says rolling out 'in the coming days' with no update, and Gemini release notes still end at 2026.10.13. Moved to 2026-12-01, the next empty Tue/Thu at least 2 days out; substitute 'ChatGPT for Google Sheets: build a monthly expense summary' published 2026-11-17."
-  },
-  {
    "date": "2026-12-02",
    "hub": "ai-accounting",
    "path": "/ai-accounting/estimate-quarterly-taxes-with-ai/",
@@ -384,6 +361,15 @@
    "path": "/ai-accounting/ai-mileage-logs/",
    "title": "AI mileage logs: what to track and what the IRS expects",
    "status": "todo"
+  },
+  {
+   "date": "2026-12-04",
+   "hub": "deductions",
+   "path": "/deductions/home-office-deduction-ai/",
+   "title": "Home office deduction: measure and document it with AI",
+   "status": "published",
+   "note": "Substitute for the 2026-12-01 Gemini small-business finance tools guide (moved to 2026-12-17, still not confirmed live). New evergreen topic, not previously on the calendar; published 2026-12-04 in a catch-up run.",
+   "url": "https://bookbytellc.com/deductions/home-office-deduction-ai/"
   },
   {
    "date": "2026-12-07",
@@ -486,6 +472,29 @@
    "path": "/ai-accounting/ai-for-content-creators/",
    "title": "AI for content creators: sponsorships, 1099s and expenses",
    "status": "todo"
+  },
+  {
+   "date": "2026-12-17",
+   "hub": "ai-accounting",
+   "path": "/ai-accounting/gemini-small-business-finance-tools/",
+   "title": "Gemini's new small-business finance tools: what to check",
+   "status": "todo",
+   "kind": "ai-update",
+   "brief": {
+    "news": "Google announced a Gemini business hub that turns spreadsheets, receipts and purchase records into financial charts and models, plus connected apps including Xero and Workspace.",
+    "source": "https://blog.google/innovation-and-ai/products/gemini-app/new-tools-small-business-owners/",
+    "source_date": "2026-10-20",
+    "who": "All Gemini app users, rolling out globally 'in the coming days' as of Oct 20; confirm it is live before publishing.",
+    "task": "Turning receipts and spreadsheets into financial summaries and charts",
+    "angle": "How to give Gemini clean data (an export from your books, not raw bank PDFs), a prompt for a monthly income and expense summary, how to tie every chart total back to your profit and loss report, and what not to upload or connect.",
+    "cta": "monthly-books",
+    "links": [
+     "/ai-accounting/read-profit-and-loss-with-ai/",
+     "/ai-accounting/financial-data-safety-ai/",
+     "/ai-accounting/ai-excel-google-sheets-bookkeeping/"
+    ]
+   },
+   "note": "Moved from 2026-10-29 (to 2026-11-10, then to the 2026-11-03 slot vacated by the IRIS guide at Rogenie's request): no Google page confirms the Gemini business hub and finance tools are live yet. The Oct 20 blog post only says they begin rolling out 'in the coming days', and Gemini release notes (latest 2026.10.13) don't list them. Xero's own pages (Oct 14/17) confirm the Xero connected app is live outside the EEA, UK, Switzerland and Nigeria. Re-check before publishing. Publish only once a Google page confirms it is live; otherwise move again. 2026-11-04 catch-up (scheduled runs on Nov 3-4 stalled before pushing): still not confirmed live. Google's Oct 20 post, re-checked Nov 4 evening, still says rolling out 'in the coming days' with no update. Moved to 2026-11-17, the next empty Tue/Thu at least 2 days out; substitute 'Separate business and personal expenses with AI' published 2026-11-04. 2026-11-17 run: still not confirmed live. Google's Oct 20 post, fetched Nov 17, still says rolling out 'in the coming days' with no update, and Gemini release notes still end at 2026.10.13. Moved to 2026-12-01, the next empty Tue/Thu at least 2 days out; substitute 'ChatGPT for Google Sheets: build a monthly expense summary' published 2026-11-17. 2026-12-04 catch-up of the missed 2026-12-01 run (Dec 1-3 runs didn't publish): still not confirmed live. Google's Oct 20 post, fetched Dec 4, still says the tools are 'beginning to roll out in the coming days' with no update; Gemini release notes (latest 2026.11.19) and Google's November 2026 AI roundup (Dec 3) don't mention them. Moved to 2026-12-17, the next empty Tue/Thu at least 2 days out; substitute 'Home office deduction: measure and document it with AI' published 2026-12-04."
   },
   {
    "date": "2026-12-18",

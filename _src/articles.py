@@ -2237,4 +2237,91 @@ Hart Law Group &middot; $2,500 check &rarr; <b>Check</b> (attorney fees are repo
   ("IRS: Form 1099-K FAQs, general information","https://www.irs.gov/newsroom/form-1099-k-faqs-general-information"),
   ("California EDD: Independent contractor reporting","https://edd.ca.gov/en/payroll_taxes/independent_contractor_reporting/")],
  "1099-nec-2000-threshold"),
+article("/deductions/home-office-deduction-ai/","/deductions/","Deductions",
+ "Home office deduction: measure and document it with AI",
+ "Home office deduction: measure and document it with AI",
+ "Home office deduction rules for the self-employed: regular and exclusive use, the $5 simplified method vs Form 8829, and AI prompts to document it.",
+ "2026-12-04",
+ "You run your business from a spare room. You&rsquo;ve heard the home office deduction is a red flag, so you&rsquo;ve never claimed it.",
+ '''<div class="callout"><b>Quick answer.</b> If you&rsquo;re self-employed, you can deduct a home office when part of your home is used regularly and exclusively for business and it&rsquo;s your principal place of business. The IRS gives two ways to figure it: the simplified method, $5 per square foot for up to 300 square feet, or the regular method on Form 8829, which uses your actual home costs. <b>AI can measure, compare and document. The rules decide if you qualify.</b></div>
+
+<h2>You&rsquo;re not sure your home office counts</h2>
+<p>Your desk is in the guest room. Sometimes guests sleep there. You also take calls at the kitchen table. Does any of that count?</p>
+<p><b>The space has to pass the IRS test before any math matters.</b></p>
+
+<h2>And the two methods look like a math problem</h2>
+<p>One method is a flat rate. The other wants your rent, utilities and insurance split by square footage. You don&rsquo;t know which gives the right answer, so you skip both.</p>
+
+<h2>What guessing costs you</h2>
+<ul>
+<li><b>Mixed-use space fails.</b> IRS Topic 509 says that when the exclusive use rule applies, you can&rsquo;t deduct expenses for any part of your home used for both personal and business purposes. A guest room office generally doesn&rsquo;t qualify.</li>
+<li><b>The deduction has a ceiling.</b> You can&rsquo;t deduct home office expenses beyond the gross income limit from the business use of your home. Under the regular method, some of the excess may carry forward to next year. Under the simplified method, there&rsquo;s no carryover.</li>
+<li><b>Records you can&rsquo;t rebuild.</b> The regular method needs actual expenses and records. Recreating a year of utility bills in March is slow.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>You have a one-page home office file: a floor sketch with square footage, a yes-or-no on each IRS test, both methods worked out, and the bills behind every number. <b>Your preparer gets a decision you can defend, not a shrug.</b></p>
+
+<h2>Does your home office qualify?</h2>
+<p>Per IRS Topic 509, the space generally must be used:</p>
+<ol>
+<li><b>Regularly and exclusively for business.</b> A room or a clearly separate area used only for work. No family use.</li>
+<li><b>As your principal place of business.</b> Your home office can count if you use it for administrative or management work, like billing and bookkeeping, and you have no other fixed location where you do substantial amounts of that work.</li>
+</ol>
+<p>A separate structure that isn&rsquo;t attached to your home, like a studio, can also qualify. Two cases don&rsquo;t need exclusive use: regular storage of inventory or product samples when your home is the only fixed location of your business, and certain daycare use.</p>
+<p>If you&rsquo;re an employee working from home, the IRS simplified-method page says employee home office use isn&rsquo;t deductible on your federal return. This guide is for the self-employed.</p>
+
+<h2>Simplified vs regular: the home office deduction methods compared</h2>
+<table>
+<tr><th></th><th>Simplified method</th><th>Regular method (Form 8829)</th></tr>
+<tr><td>How it&rsquo;s figured</td><td>$5 per square foot, up to 300 square feet</td><td>Business percentage of actual home costs</td></tr>
+<tr><td>Depreciation</td><td>None (treated as zero)</td><td>On the business part of a home you own</td></tr>
+<tr><td>Mortgage interest and property tax</td><td>Claimed in full on Schedule A if you itemize</td><td>Split between business and Schedule A</td></tr>
+<tr><td>Excess over the income limit</td><td>No carryover</td><td>May carry forward</td></tr>
+<tr><td>Records</td><td>Square footage and business use</td><td>Square footage plus every home expense</td></tr>
+</table>
+<p>The IRS says you can choose either method each year, by using it on a timely filed original return. Once you file, that year&rsquo;s choice is set.</p>
+
+<h2>The measure-and-document method, with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. Don&rsquo;t paste your address, account numbers or full bills. Our <a href="/ai-accounting/financial-data-safety-ai/">guide to keeping financial data safe with AI</a> lists what to strip.</p>
+<ol>
+<li><b>Measure.</b> Measure the office and the whole home. Length times width for each room.</li>
+<li><b>Run the qualify prompt.</b> Prompt 1 asks you the IRS questions one at a time. Answer honestly.</li>
+<li><b>Total your home costs.</b> Add up rent or mortgage interest, utilities, insurance and repairs for the year from your books. Our <a href="/ai-accounting/read-profit-and-loss-with-ai/">guide to reading your profit and loss with AI</a> helps you find them.</li>
+<li><b>Run the compare prompt.</b> Prompt 2 works out both methods side by side.</li>
+<li><b>Check the math and save the file</b> (next section).</li>
+</ol>
+
+<div class="callout"><b>Prompt 1: does my space qualify?</b><br>
+Ask me yes-or-no questions, one at a time, to check whether my home office meets IRS rules for the self-employed: regular use, exclusive use, and principal place of business (including the administrative and management activities test). If I answer no to exclusive use, tell me whether the storage or daycare exceptions might apply, and what I&rsquo;d need to show. Don&rsquo;t decide for me. At the end, list each test with my answer.</div>
+
+<div class="callout"><b>Prompt 2: compare the two methods.</b><br>
+My office is [X] square feet. My home is [Y] square feet. My yearly home costs are: rent or mortgage interest [ ], utilities [ ], insurance [ ], repairs [ ]. Show (a) the simplified method at $5 per square foot, capped at 300 square feet, and (b) the regular method: business percentage = X &divide; Y, times each cost. Show every step as a formula I can check. Don&rsquo;t include depreciation. Remind me that both are limited by the gross income from my business.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A freelance bookkeeper rents a 1,500 sq ft apartment and uses a 150 sq ft room only for work.<br>
+<b>Simplified:</b> 150 &times; $5 = $750.<br>
+<b>Regular:</b> 150 &divide; 1,500 = 10%. Rent $24,000 + utilities $3,000 + renters insurance $300 = $27,300. 10% of $27,300 = $2,730.<br>
+<b>What she checked:</b> she re-did both totals with a SUM formula, matched the rent to her lease and bank statements, and confirmed her business income was well above $2,730. She took the file to her preparer to decide.</div>
+
+<h2>How to check the AI&rsquo;s home office math</h2>
+<ol>
+<li><b>Recompute the percentage yourself.</b> Office square feet divided by home square feet. One wrong digit changes everything.</li>
+<li><b>Tie each cost to a record.</b> Every number needs a lease, bill or statement behind it.</li>
+<li><b>Cap the simplified method.</b> 300 square feet at most, so $1,500 is the ceiling at $5 per foot.</li>
+<li><b>Look for double counting.</b> If your phone or internet is already a business expense in your books, don&rsquo;t add it again as a home cost.</li>
+</ol>
+<p><b>AI does arithmetic and asks good questions. It can&rsquo;t see your room.</b> It doesn&rsquo;t replace your records or your responsibility for your return.</p>
+
+<h2>What if you started working from home mid-year?</h2>
+<p>The IRS simplified-method FAQ uses an average: for each month you count the business square footage (up to 300) only if you used it for business 15 or more days, then average over 12 months. Ask the AI to build that monthly table, then check each month yourself.</p>
+
+<div class="callout"><b>State note.</b> States don&rsquo;t always follow federal rules. In California and other states, check your state tax agency&rsquo;s instructions before you claim a home office on a state return.</div>
+
+<h2>Keep the file with your tax records</h2>
+<p>Save the measurements, the AI&rsquo;s answers, your bills and a photo of the space. If you also drive from home to clients, our <a href="/ai-accounting/ai-mileage-logs/">AI mileage log guide</a> covers that record. For other costs people forget, see <a href="/ai-accounting/find-missed-deductions-with-ai/">how to find missed deductions with AI</a>. Rather have someone check it and file?</p>''',
+ "Want your home office claimed from records, not guesses? At <a href=\"CTAURL\">Computatio</a>, we prepare returns from your records and check each deduction against them. Simple Return $350, Self-Employed Return $600.",
+ [("IRS: Topic no. 509, Business use of home","https://www.irs.gov/taxtopics/tc509"),
+  ("IRS: Simplified option for home office deduction","https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction"),
+  ("IRS: FAQs, simplified method for home office deduction","https://www.irs.gov/businesses/small-businesses-self-employed/faqs-simplified-method-for-home-office-deduction")],
+ "home-office-deduction-ai"),
 ]
