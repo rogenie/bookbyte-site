@@ -2410,4 +2410,79 @@ Use the 2026 IRS Form 1040-ES rules. My 2025 total tax was [ ] and my 2025 AGI w
   ("IRS: Topic no. 306, Penalty for underpayment of estimated tax","https://www.irs.gov/taxtopics/tc306"),
   ("California FTB: 2026 Instructions for Form 540-ES","https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html")],
  "estimate-quarterly-taxes-with-ai"),
+article("/ai-accounting/credit-card-reconciliation-ai/","/ai-accounting/","AI for Accounting",
+ "AI credit card reconciliation: match statement to books",
+ "AI credit card reconciliation: match statement to books",
+ "AI credit card reconciliation, step by step: match your card statement to your books, fix refunds, payments and fees, and get the difference to zero.",
+ "2026-12-03",
+ "Your business card statement says one number. Your books say another. You&rsquo;ve scrolled both lists twice and still can&rsquo;t find the gap.",
+ '''<div class="callout"><b>Quick answer.</b> To reconcile a credit card with AI, paste the statement lines as List A and your books&rsquo; card entries for the same dates as List B. Ask the AI to match them and explain every line that doesn&rsquo;t match. Fix each one in your books, then reconcile in your software until the difference is $0.00. <b>The statement is the truth. AI just finds the gaps faster.</b></div>
+
+<h2>Your card balance doesn&rsquo;t match your books</h2>
+<p>A bank account has deposits and checks. A credit card has charges, refunds, payments, interest and fees, and they all move the balance in different directions.</p>
+<p><b>One refund recorded the wrong way can throw the whole month off.</b></p>
+
+<h2>And the card is where personal charges sneak in</h2>
+<p>You grabbed dinner on the business card. A charge posted two days after the statement closed. The payment from your checking account got booked as an expense. None of this shows up until you reconcile.</p>
+
+<h2>What an unreconciled card costs you</h2>
+<ul>
+<li><b>Wrong expenses.</b> Booking a card payment as an expense counts the same costs twice: once as the charges, once as the payment.</li>
+<li><b>Missing deductions.</b> A fee or interest charge that never made it into your books never reaches your return.</li>
+<li><b>Weak records.</b> The IRS says you generally must keep records that support an item on your return until the period of limitations runs out, usually 3 years. A statement that never ties to your books is harder to stand behind.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>Once a month you spend 20 minutes on the card. The AI lists what doesn&rsquo;t match. You fix three items. Your software shows a difference of $0.00. <b>You know your card balance is right, every month.</b></p>
+
+<h2>The five card items AI should look for</h2>
+<table>
+<tr><th>Item</th><th>How it belongs in your books</th></tr>
+<tr><td>Refunds and credits</td><td>Reduce the original expense. They lower the card balance.</td></tr>
+<tr><td>Payments to the card</td><td>A transfer from your bank account, not an expense.</td></tr>
+<tr><td>Interest and fees</td><td>Recorded as their own expense lines, from the statement.</td></tr>
+<tr><td>Charges after the closing date</td><td>Belong on next month&rsquo;s statement. Leave them for next month&rsquo;s reconciliation.</td></tr>
+<tr><td>Personal charges on a business card</td><td>Not a business expense. A sole proprietor usually records them as an owner draw.</td></tr>
+</table>
+
+<h2>The match-and-explain method for credit card reconciliation with AI</h2>
+<p>This is the same method as our <a href="/ai-accounting/ai-bank-reconciliation/">AI bank reconciliation guide</a>, adjusted for a card. It works in ChatGPT, Claude, Gemini or Copilot. Remove the card number and anything you don&rsquo;t need first. Our <a href="/ai-accounting/financial-data-safety-ai/">guide to financial data safety with AI</a> lists what to strip.</p>
+<ol>
+<li><b>Get the statement.</b> Note the closing date, the beginning balance and the ending balance.</li>
+<li><b>Export your books.</b> Pull every entry in your card account for the same period, through the closing date.</li>
+<li><b>Run the prompt below.</b></li>
+<li><b>Fix each item</b> in your books: add what&rsquo;s missing, recategorize what&rsquo;s wrong, and leave late charges for next month.</li>
+<li><b>Reconcile in your software</b> (see below) and save the report.</li>
+</ol>
+
+<div class="callout"><b>Prompt you can copy:</b><br>
+List A is my business credit card statement for [period], closing [date]. Beginning balance [ ], ending balance [ ]. List B is the entries in my books for this card for the same period. Match each line in A to a line in B by date and amount (allow 3 days for posting). Then list: (1) lines in A not in B, (2) lines in B not in A, (3) matched lines with different amounts. For each, say whether it looks like a refund, a payment to the card, interest or a fee, a charge after the closing date, or a possible personal charge, and what entry would fix it. Don&rsquo;t invent transactions. Show that beginning balance + charges + fees and interest &minus; payments &minus; refunds = ending balance.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A small agency reconciles its November card statement.<br>
+<b>Statement (List A):</b> beginning balance $1,240.00; payment $1,240.00; design software $54.99; ads $300.00; office supplies $86.40; restaurant $62.00; refund from the supply store $25.00; late fee $29.00. Ending balance $507.39.<br>
+<b>Books (List B):</b> software $54.99; ads $300.00; supplies $86.40; the $1,240.00 payment booked as an expense; a $40.00 charge dated December 1.<br>
+<b>AI&rsquo;s findings:</b> refund, late fee and restaurant are missing from the books. The payment is booked as an expense but should be a transfer from checking. The $40.00 charge is after the closing date.<br>
+<b>What the owner did:</b> recorded the refund against supplies and the late fee as a fee, recorded the dinner (personal) as an owner draw, fixed the payment as a transfer, and left the December charge for next month. She checked the math: $1,240.00 + $54.99 + $300.00 + $86.40 + $62.00 + $29.00 &minus; $1,240.00 &minus; $25.00 = $507.39.</div>
+
+<h2>How to check your credit card reconciliation</h2>
+<p>The AI&rsquo;s list is a starting point. The check is your software&rsquo;s reconcile screen. In QuickBooks Online, per Intuit&rsquo;s help page (updated August 2026):</p>
+<ol>
+<li>Open Reconcile and choose the credit card account.</li>
+<li>Enter the ending balance and ending date from the statement.</li>
+<li>Check off each transaction that matches the statement.</li>
+<li>Keep going until the difference is $0.00, then finish.</li>
+</ol>
+<p>If the difference isn&rsquo;t zero, Intuit says to recheck the beginning balance, the ending balance and date, and look for errors or duplicates in transactions you entered by hand. Intuit advises against forcing it with an adjustment; talk to your accountant first. Other software has a similar screen. If you use QuickBooks, our guide to <a href="/ai-accounting/quickbooks-ai-banking-suggestions/">checking QuickBooks AI banking suggestions</a> helps catch miscategorized lines before you get here.</p>
+<p><b>AI explains the gaps. The statement and your software confirm the fix.</b> Keep the statement, the receipts and the reconciliation report with your records.</p>
+
+<h2>What if the card mixes business and personal charges?</h2>
+<p>Run the prompt anyway, and record personal charges as owner draws. Better, keep a card that&rsquo;s only for business. Our <a href="/ai-accounting/separate-business-personal-expenses-ai/">guide to separating business and personal expenses with AI</a> shows how to sort what&rsquo;s already mixed.</p>
+
+<h2>Make it a monthly habit</h2>
+<p>Reconcile each card when the statement closes, not in April. Twenty minutes a month beats a weekend in spring. Rather have every card and account reconciled for you?</p>''',
+ "Want every card and bank account reconciled each month without doing it yourself? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Publication 583, Starting a business and keeping records","https://www.irs.gov/publications/p583"),
+  ("IRS: How long should I keep records?","https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records"),
+  ("Intuit: Reconcile an account in QuickBooks Online","https://quickbooks.intuit.com/learn-support/en-us/help-article/statement-reconciliation/reconcile-account-quickbooks-online/L3XzsllsK_US_en_US")],
+ "credit-card-reconciliation-ai"),
 ]

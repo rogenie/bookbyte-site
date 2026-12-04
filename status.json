@@ -208,7 +208,9 @@
   {
    "date": "2026-12-03",
    "hub": "ai-accounting",
-   "status": "todo"
+   "status": "written",
+   "title": "AI credit card reconciliation: match statement to books",
+   "url": "https://bookbytellc.com/ai-accounting/credit-card-reconciliation-ai/"
   },
   {
    "date": "2026-12-04",
