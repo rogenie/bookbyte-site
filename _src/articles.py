@@ -2485,4 +2485,92 @@ List A is my business credit card statement for [period], closing [date]. Beginn
   ("IRS: How long should I keep records?","https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records"),
   ("Intuit: Reconcile an account in QuickBooks Online","https://quickbooks.intuit.com/learn-support/en-us/help-article/statement-reconciliation/reconcile-account-quickbooks-online/L3XzsllsK_US_en_US")],
  "credit-card-reconciliation-ai"),
+article("/ai-accounting/ai-mileage-logs/","/ai-accounting/","AI for Accounting",
+ "AI mileage logs: what to track and what the IRS expects",
+ "AI mileage logs: what to track and what the IRS expects",
+ "AI mileage logs that meet IRS rules: what to record for each trip, the two 2026 mileage rates, and prompts to turn your notes into a clean log.",
+ "2026-12-04",
+ "You drive to clients, the bank and the supply store. You know those miles are worth something at tax time. But your log is a few calendar entries and a guess.",
+ '''<div class="callout"><b>Quick answer.</b> For each business trip, the IRS expects a record of the date, where you went, the business purpose and the miles, plus your total miles for the year, written at or near the time. AI can turn rough notes into a clean log and total it. It can&rsquo;t create miles you didn&rsquo;t record. For 2026, the IRS business rate is 72.5 cents per mile from January 1 to June 30 and 76 cents from July 1 to December 31.</div>
+
+<h2>Your mileage log is a mess</h2>
+<p>Some trips are in your calendar. Some are in your texts. Some are only in your memory. Come January, you&rsquo;re rebuilding a year from scraps.</p>
+<p><b>Miles you can&rsquo;t show are miles you can&rsquo;t claim.</b></p>
+
+<h2>And you&rsquo;re not sure which trips count</h2>
+<p>Is the drive to your studio business? What about stopping at the bank on the way home? The rules feel fuzzy, so you either claim too much or skip it all.</p>
+
+<h2>What a weak log costs you</h2>
+<ul>
+<li><b>Estimates don&rsquo;t count.</b> IRS Publication 463 (2025) says you can&rsquo;t deduct amounts you approximate or estimate.</li>
+<li><b>Commuting isn&rsquo;t deductible.</b> Driving between your home and your main or regular place of work is personal commuting, no matter how far it is.</li>
+<li><b>The wrong rate.</b> The 2026 business rate changed mid-year. A log without dates can&rsquo;t show which miles get which rate.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>Every Friday you spend five minutes turning the week&rsquo;s notes into log rows. In January you have one table: every trip, a purpose for each, and totals split at June 30. <b>Your mileage number takes one formula, not one weekend.</b></p>
+
+<h2>What does the IRS expect in a mileage log?</h2>
+<p>Per Publication 463 (2025), the most recent edition we found, your car records should show:</p>
+<ul>
+<li>The <b>mileage for each business use</b> and your <b>total miles for the year</b>.</li>
+<li>The <b>date</b> of each trip.</li>
+<li>The <b>destination</b> (where you went for business).</li>
+<li>The <b>business purpose</b>, in writing, unless it&rsquo;s clear from the circumstances.</li>
+<li>The car&rsquo;s cost and the date you started using it for business.</li>
+</ul>
+<p>Record each trip at or near the time. The IRS says a log kept weekly that covers the week&rsquo;s use counts as timely, and a record prepared on a computer can be adequate. Publication 463 doesn&rsquo;t mention phone apps by name.</p>
+
+<h2>2026 standard mileage rates for business</h2>
+<table>
+<tr><th>Period</th><th>Business rate (IRS)</th></tr>
+<tr><td>January 1 to June 30, 2026</td><td>72.5 cents per mile</td></tr>
+<tr><td>July 1 to December 31, 2026</td><td>76 cents per mile</td></tr>
+<tr><td>2025, for comparison</td><td>70 cents per mile</td></tr>
+</table>
+<p>With the standard rate, you can still deduct business parking fees and tolls on top. A few rules to know: for a car you own, you generally must choose the standard rate in the first year you use it for business, and you can&rsquo;t use it if you run five or more cars for business at the same time.</p>
+
+<h2>The Friday-log method: build your mileage log with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. Leave out home addresses and client names you don&rsquo;t need; a short label works. Our <a href="/ai-accounting/financial-data-safety-ai/">guide to keeping financial data safe with AI</a> lists what to strip.</p>
+<ol>
+<li><b>Capture during the week.</b> Note each trip when it happens: date, where, why, and odometer start and end (or trip miles).</li>
+<li><b>Every Friday, run Prompt 1.</b> It turns your notes into log rows and flags gaps.</li>
+<li><b>Fill the gaps yourself</b> while you still remember. If you can&rsquo;t, leave the trip out.</li>
+<li><b>Paste the rows into one spreadsheet</b> for the year.</li>
+<li><b>At year-end, run Prompt 2</b> and check the totals (next section).</li>
+</ol>
+
+<div class="callout"><b>Prompt 1: weekly cleanup.</b><br>
+Here are my driving notes for the week of [date]. Turn them into a table with these columns: Date, Destination, Business purpose, Odometer start, Odometer end, Miles. Don&rsquo;t guess missing details: if a trip has no purpose, no destination or no miles, write MISSING in that cell and list it at the end. Flag any trip that looks like a commute between my home and my regular place of work: [describe it]. Total the business miles.</div>
+
+<div class="callout"><b>Prompt 2: year-end totals.</b><br>
+Here is my 2026 mileage log. Total business miles for January 1 to June 30 and for July 1 to December 31 separately. Multiply the first by $0.725 and the second by $0.76, and add them. List any row with a MISSING cell or no business purpose so I can review it. Show each formula. Then list business parking and tolls separately.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A mobile dog groomer runs Prompt 2.<br>
+<b>Business miles:</b> January to June, 4,000. July to December, 5,000.<br>
+<b>Math:</b> 4,000 &times; $0.725 = $2,900. 5,000 &times; $0.76 = $3,800. Total: $6,700.<br>
+<b>Flags:</b> three trips with no purpose. She found two in her booking app and added them. She dropped the third.<br>
+<b>Also:</b> $120 of client-site parking, listed on its own line.</div>
+
+<h2>How to check your AI mileage log</h2>
+<ol>
+<li><b>Check the odometer math.</b> End minus start should equal miles on every row. A spreadsheet formula catches typos.</li>
+<li><b>Check the split.</b> Confirm the June 30 cutoff is right and each half uses its own rate.</li>
+<li><b>Compare to total miles.</b> Business miles can&rsquo;t exceed your total miles for the year. Note your odometer on January 1 and December 31.</li>
+<li><b>Spot-check purposes</b> against your calendar or invoices.</li>
+</ol>
+<p><b>AI organizes what you recorded. It can&rsquo;t replace the record.</b> Keep your log and receipts at least 3 years from when you file the return that claims the deduction, per Publication 463.</p>
+
+<h2>What if I didn&rsquo;t keep a log this year?</h2>
+<p>Don&rsquo;t let AI invent one. Publication 463 says you may keep adequate records for part of the year and use them for the whole year, if you can show that period is representative. Start a proper log now, and ask your preparer what your records can support.</p>
+
+<div class="callout"><b>State note.</b> Most state returns start from federal figures, but some states adjust them. In California and elsewhere, check your state tax agency&rsquo;s instructions before you rely on federal numbers for a state return.</div>
+
+<h2>Start your log this Friday</h2>
+<p>Your mileage is one of several deductions that need a record behind them. See how to <a href="/ai-accounting/find-missed-deductions-with-ai/">find missed deductions with AI</a>, and if you work from home, our <a href="/deductions/home-office-deduction-ai/">home office deduction guide</a>. For gas and repair receipts, see <a href="/ai-accounting/ai-receipt-scanning/">AI receipt scanning</a>. Rather have it tracked for you?</p>''',
+ "Want mileage, receipts and every account kept in order all year? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Publication 463 (2025), Travel, gift, and car expenses","https://www.irs.gov/publications/p463"),
+  ("IRS: Standard mileage rates","https://www.irs.gov/tax-professionals/standard-mileage-rates"),
+  ("IRS: 2026 standard mileage rates (Notice 2026-10)","https://www.irs.gov/forms-pubs/the-standard-mileage-rates-and-maximum-automobile-fair-market-values-have-been-updated-for-2026")],
+ "ai-mileage-logs"),
 ]
