@@ -344,8 +344,10 @@
    "date": "2026-12-02",
    "hub": "ai-accounting",
    "path": "/ai-accounting/estimate-quarterly-taxes-with-ai/",
-   "title": "How to use AI to estimate quarterly taxes, and check the math",
-   "status": "todo"
+   "title": "Estimate quarterly taxes with AI, and check the math",
+   "status": "published",
+   "note": "Retitled from 'How to use AI to estimate quarterly taxes, and check the math' (61 chars, over the 60-char limit); path unchanged. Published 2026-12-04 as a catch-up of the missed 2026-12-02 run.",
+   "url": "https://bookbytellc.com/ai-accounting/estimate-quarterly-taxes-with-ai/"
   },
   {
    "date": "2026-12-03",

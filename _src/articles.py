@@ -2324,4 +2324,90 @@ My office is [X] square feet. My home is [Y] square feet. My yearly home costs a
   ("IRS: Simplified option for home office deduction","https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction"),
   ("IRS: FAQs, simplified method for home office deduction","https://www.irs.gov/businesses/small-businesses-self-employed/faqs-simplified-method-for-home-office-deduction")],
  "home-office-deduction-ai"),
+article("/ai-accounting/estimate-quarterly-taxes-with-ai/","/ai-accounting/","AI for Accounting",
+ "Estimate quarterly taxes with AI, and check the math",
+ "Estimate quarterly taxes with AI, and check the math",
+ "Estimate quarterly taxes with AI: the 2026 IRS safe-harbor rules, due dates, a prompt that shows its work, and how to check every number.",
+ "2026-12-02",
+ "You&rsquo;re self-employed. No one withholds tax from your pay. Every quarter you guess what to send the IRS, and you&rsquo;re never sure it&rsquo;s right.",
+ '''<div class="callout"><b>Quick answer.</b> To estimate quarterly taxes with AI, give it two numbers: last year&rsquo;s total tax and this year&rsquo;s projected profit. Ask it to figure the IRS &ldquo;required annual payment&rdquo;: the smaller of 90% of this year&rsquo;s tax or 100% of last year&rsquo;s tax (110% if last year&rsquo;s AGI was over $150,000, or $75,000 married filing separately). Divide by four. The last 2026 payment is due January 15, 2027. <b>Then check every step yourself.</b></div>
+
+<h2>You&rsquo;re guessing what to pay each quarter</h2>
+<p>Your income goes up and down. One month is great, the next is slow. Picking a number to send the IRS feels like a coin toss.</p>
+<p><b>There&rsquo;s a rule for this, and it&rsquo;s simpler than it looks.</b></p>
+
+<h2>And you don&rsquo;t trust the math, yours or the AI&rsquo;s</h2>
+<p>You could ask a chatbot &ldquo;how much should I pay?&rdquo; But it doesn&rsquo;t know last year&rsquo;s return, and it may use the wrong year&rsquo;s rules. A confident wrong number is worse than no number.</p>
+
+<h2>What getting it wrong costs</h2>
+<ul>
+<li><b>A penalty.</b> The IRS says individuals, including sole proprietors, generally must make estimated payments if they expect to owe $1,000 or more when they file. Pay too little, too late, and you may owe an underpayment penalty.</li>
+<li><b>A big April bill.</b> Self-employment tax alone covers Social Security (12.4%) and Medicare (2.9%) on your net earnings. It adds up fast when nothing is withheld.</li>
+<li><b>Cash you didn&rsquo;t need to send.</b> Overpaying ties up money your business could use until you get it back.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>Four dates on your calendar. One number for each, figured from the IRS&rsquo;s own rule. A one-page worksheet that shows how you got there. <b>You pay, file the worksheet, and stop thinking about it until next quarter.</b></p>
+
+<h2>How much should I pay in quarterly estimated taxes?</h2>
+<p>Per the 2026 Form 1040-ES, you generally avoid the penalty if your payments (plus any withholding) cover the smaller of:</p>
+<ol>
+<li><b>90%</b> of the tax you&rsquo;ll show on your 2026 return, or</li>
+<li><b>100%</b> of the tax shown on your 2025 return (it must cover all 12 months). Use <b>110%</b> if your 2025 AGI was more than $150,000 ($75,000 if married filing separately).</li>
+</ol>
+<p>The prior-year number is the easy one: it&rsquo;s already on last year&rsquo;s return. The current-year number needs an estimate, and that&rsquo;s where AI helps.</p>
+
+<h2>2026 quarterly estimated tax due dates</h2>
+<table>
+<tr><th>Payment</th><th>Due date (2026 Form 1040-ES)</th></tr>
+<tr><td>1st</td><td>April 15, 2026</td></tr>
+<tr><td>2nd</td><td>June 15, 2026</td></tr>
+<tr><td>3rd</td><td>September 15, 2026</td></tr>
+<tr><td>4th</td><td>January 15, 2027</td></tr>
+</table>
+<p>You don&rsquo;t have to make the January payment if you file your 2026 return by February 1, 2027, and pay the full balance with it. If a due date falls on a weekend or legal holiday, the IRS treats a payment on the next business day as on time.</p>
+
+<h2>The two-number method: estimate quarterly taxes with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. Don&rsquo;t paste your Social Security number or your full return. Our <a href="/ai-accounting/financial-data-safety-ai/">guide to keeping financial data safe with AI</a> lists what to strip.</p>
+<ol>
+<li><b>Find last year&rsquo;s total tax and AGI</b> on your 2025 return.</li>
+<li><b>Project this year&rsquo;s net profit.</b> Take your profit so far from your books and estimate the rest of the year. Our <a href="/ai-accounting/read-profit-and-loss-with-ai/">guide to reading your profit and loss with AI</a> helps.</li>
+<li><b>Run the prompt below.</b> It works both safe-harbor numbers and picks the smaller.</li>
+<li><b>Check every line</b> (next section).</li>
+<li><b>Pay</b> through IRS Direct Pay or EFTPS (both free) or your IRS online account, and save the confirmation.</li>
+</ol>
+
+<div class="callout"><b>Prompt you can copy:</b><br>
+Use the 2026 IRS Form 1040-ES rules. My 2025 total tax was [ ] and my 2025 AGI was [ ]. My filing status is [ ]. I expect 2026 net profit from self-employment of [ ], and other income of [ ]. (1) Figure 2026 self-employment tax: multiply net profit by 92.35%, then apply 12.4% Social Security (only up to the 2026 limit of $184,500) and 2.9% Medicare. (2) Using the 1040-ES worksheet, estimate my 2026 income tax and total tax, and take 90% of it. (3) Figure the prior-year amount: 100% of my 2025 tax, or 110% if my 2025 AGI was over $150,000 ($75,000 married filing separately). (4) Tell me the smaller of (2) and (3), and that amount divided by four. Show every formula. Flag any number you assumed.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A freelance web designer, filing single, runs the prompt.<br>
+<b>Inputs:</b> 2025 total tax $9,600; 2025 AGI $72,000; 2026 projected net profit $60,000.<br>
+<b>Self-employment tax:</b> $60,000 &times; 92.35% = $55,410. $55,410 &times; 15.3% (12.4% + 2.9%) = $8,477.73.<br>
+<b>Income tax from the worksheet:</b> $4,900 (made-up figure). Total 2026 tax: $13,377.73. 90% of that: $12,039.96.<br>
+<b>Prior year:</b> AGI is under $150,000, so 100% of $9,600 = $9,600.<br>
+<b>Required annual payment:</b> the smaller, $9,600. Per quarter: $2,400.<br>
+<b>What she checked:</b> she re-did each multiplication in a spreadsheet, confirmed $9,600 on her 2025 return, and noted the January 15, 2027 date for her last payment.</div>
+
+<h2>How to check the AI&rsquo;s estimate</h2>
+<ol>
+<li><b>Confirm the inputs.</b> Last year&rsquo;s tax and AGI must come from your actual return, not from memory.</li>
+<li><b>Re-do the self-employment math</b> in a spreadsheet: profit &times; 0.9235, then &times; 0.153 (Social Security only up to $184,500 for 2026).</li>
+<li><b>Check the year.</b> If the AI cites a different year&rsquo;s wage limit or dates, rerun it.</li>
+<li><b>Compare with your tax software or preparer</b> before you rely on the income tax estimate. That part is the hardest to get right.</li>
+</ol>
+<p><b>AI shows the work. You check it and you own the payment.</b> It doesn&rsquo;t replace accurate books or your responsibility for your return.</p>
+
+<h2>What if my income is uneven?</h2>
+<p>If most of your income comes late in the year, equal payments may not fit. The IRS says you may lower or avoid a penalty by annualizing your income and making unequal payments, using Form 2210 (Schedule AI) with your return. Ask your preparer before you use this method.</p>
+
+<div class="callout"><b>State note.</b> States set their own rules. In California, the 2026 Form 540-ES instructions require estimates if you&rsquo;ll owe at least $500 ($250 if married filing separately), and the payments are uneven: 30% by April 15, 40% by June 15, nothing for September, and 30% by January 15, 2027. If your 2026 California AGI is $1,000,000 or more ($500,000 married filing separately), you can&rsquo;t use last year&rsquo;s tax as the base. Our <a href="/estimated-taxes/quarterly-estimated-taxes-california/">California quarterly estimated taxes guide</a> covers the details.</div>
+
+<h2>Your next payment is January 15, 2027</h2>
+<p>Run the prompt with your books through November, and you&rsquo;re ready. Our <a href="/estimated-taxes/q4-estimated-payment-january-15-2027/">Q4 payment checklist</a> walks through the last one. The estimate is only as good as your books. Want them kept current every month?</p>''',
+ "Want an up-to-date profit number every month, so your quarterly estimate starts from real books? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Estimated taxes","https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"),
+  ("IRS: 2026 Form 1040-ES","https://www.irs.gov/pub/irs-pdf/f1040es.pdf"),
+  ("IRS: Topic no. 306, Penalty for underpayment of estimated tax","https://www.irs.gov/taxtopics/tc306"),
+  ("California FTB: 2026 Instructions for Form 540-ES","https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html")],
+ "estimate-quarterly-taxes-with-ai"),
 ]
