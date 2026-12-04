@@ -711,6 +711,66 @@
    "linkedin_post": true,
    "drive_copy": true,
    "note": "$2,000 threshold for payments after 12/31/2025 and $600 before (IRS 1099-NEC FAQ), inflation adjustment from 2027, $2,000 backup-withholding minimum, 1099-MISC rents/other income $2,000, royalties $10, attorney gross proceeds $600, direct sales $5,000, Jan 31 file/furnish and weekend rule (Feb 1, 2027), corporation/attorney, merchandise, card/TPSO-to-1099-K and trade-or-business exclusions, 10-return e-file rule (Rev. 12-2026 1099-MISC/NEC instructions), 1099-K >$20,000 and >200 transactions, no card minimum, income taxable without a form (IRS 1099-K FAQ), CA DE 542 $600/20-day rule (EDD) confirmed on pages fetched this run. Removed: backup withholding rate and a parts-vs-services claim (not confirmed). Pushed via rogenie/bookbyte; Pages run status not readable (bookbyte-site not in session scope) and site search doesn't index the page yet, so live_verified is false. Drive copy saved."
+  },
+  {
+   "date": "2026-12-01",
+   "at": "2026-12-04T05:59:13-08:00",
+   "result": "held",
+   "path": "/ai-accounting/gemini-small-business-finance-tools/",
+   "facts_checked": 0,
+   "removed": 0,
+   "live_verified": false,
+   "linkedin_post": false,
+   "drive_copy": false,
+   "note": "Catch-up run on 2026-12-04 (the Dec 1-3 runs didn't publish). Moved to 2026-12-17: Google's Oct 20 post (fetched Dec 4) still says the tools are beginning to roll out 'in the coming days', and Gemini release notes (latest 2026.11.19) and Google's November 2026 AI roundup don't mention them. Substitute 'Home office deduction: measure and document it with AI' published 2026-12-04."
+  },
+  {
+   "date": "2026-12-04",
+   "at": "2026-12-04T05:59:13-08:00",
+   "result": "published",
+   "path": "/deductions/home-office-deduction-ai/",
+   "facts_checked": 16,
+   "removed": 0,
+   "live_verified": false,
+   "linkedin_post": true,
+   "drive_copy": true,
+   "note": "Substitute for the 2026-12-01 Gemini small-business finance tools guide (moved to 2026-12-17, not confirmed live); new evergreen topic, dated 2026-12-04. Regular/exclusive use, principal place and admin/management rule, separate structure, storage and daycare exceptions, Form 8829, gross-income limit and carryover (Topic 509), $5/sq ft up to 300 sq ft, zero depreciation, Schedule A interest/taxes, choose method each year on a timely original return, employee use not deductible (simplified-option page), 15-day monthly average (simplified FAQ) confirmed on pages fetched this run. Pages run status not readable (bookbyte-site not in session scope) and site search doesn't index the page yet, so live_verified is false. Drive copy saved."
+  },
+  {
+   "date": "2026-12-02",
+   "at": "2026-12-04T05:59:13-08:00",
+   "result": "published",
+   "path": "/ai-accounting/estimate-quarterly-taxes-with-ai/",
+   "facts_checked": 16,
+   "removed": 0,
+   "live_verified": false,
+   "linkedin_post": true,
+   "drive_copy": true,
+   "note": "Catch-up of the missed 2026-12-02 run, published 2026-12-04. Retitled to 'Estimate quarterly taxes with AI, and check the math' (original was 61 chars; path unchanged). $1,000 threshold, 90%/100%/110% and $150,000/$75,000 AGI rules, 2026 due dates incl. Jan 15, 2027, Feb 1, 2027 file-and-pay exception, weekend rule, 92.35% factor, 12.4%/2.9%, $184,500 wage base, Direct Pay/EFTPS free, annualized method with Form 2210 Schedule AI (2026 Form 1040-ES, IRS estimated taxes page, Topic 306); CA $500/$250, 30/40/0/30 schedule, $1M/$500k AGI rule (FTB 2026 540-ES instructions) confirmed on pages fetched this run. live_verified false (Pages status not readable; site search doesn't index it yet). Drive copy saved."
+  },
+  {
+   "date": "2026-12-03",
+   "at": "2026-12-04T05:59:13-08:00",
+   "result": "published",
+   "path": "/ai-accounting/credit-card-reconciliation-ai/",
+   "facts_checked": 5,
+   "removed": 1,
+   "live_verified": false,
+   "linkedin_post": true,
+   "drive_copy": true,
+   "note": "Catch-up of the missed 2026-12-03 run, published 2026-12-04. Retitled to 'AI credit card reconciliation: match statement to books' (original was 70 chars; path unchanged). Record retention until the period of limitations, usually 3 years (IRS 'How long should I keep records'); QuickBooks Online reconcile steps, ending balance/date, $0.00 difference, troubleshooting and avoiding a forced adjustment (Intuit help page, updated 8/5/2026) confirmed this run. Removed: Pub 583's credit-card proof-of-payment elements (amount, payee, date), because the fetch only returned that section as a summary, not verbatim text. live_verified false. Drive copy saved."
+  },
+  {
+   "date": "2026-12-04",
+   "at": "2026-12-04T05:59:13-08:00",
+   "result": "published",
+   "path": "/ai-accounting/ai-mileage-logs/",
+   "facts_checked": 15,
+   "removed": 0,
+   "live_verified": false,
+   "linkedin_post": true,
+   "drive_copy": true,
+   "note": "2026 business rate is split: 72.5 cents Jan 1-Jun 30 and 76 cents Jul 1-Dec 31 (IRS standard mileage rates page, IR-2026-29); 70 cents for 2025. Record elements, no estimates, at-or-near-the-time and weekly-log rules, computer records, commuting, parking and tolls on top, first-year standard-rate election, 5+ cars, sampling, 3-year retention (Pub 463 (2025), the latest edition found) confirmed on pages fetched this run. live_verified false (Pages status not readable; site search doesn't index it yet). Drive copy saved; it also carries the other 2026-12-04 LinkedIn post because export_docx.py collects posts by date."
   }
  ]
 }
