@@ -773,6 +773,18 @@
    "linkedin_post": true,
    "drive_copy": true,
    "note": "2026 business rate is split: 72.5 cents Jan 1-Jun 30 and 76 cents Jul 1-Dec 31 (IRS standard mileage rates page, IR-2026-29); 70 cents for 2025. Record elements, no estimates, at-or-near-the-time and weekly-log rules, computer records, commuting, parking and tolls on top, first-year standard-rate election, 5+ cars, sampling, 3-year retention (Pub 463 (2025), the latest edition found) confirmed on pages fetched this run. live_verified false (Pages status not readable; site search doesn't index it yet). Drive copy saved; it also carries the other 2026-12-04 LinkedIn post because export_docx.py collects posts by date."
+  },
+  {
+   "date": "2026-12-07",
+   "at": "2026-12-07T05:54:00-08:00",
+   "result": "published",
+   "path": "/ai-accounting/tax-appointment-prep-with-ai/",
+   "facts_checked": 14,
+   "removed": 0,
+   "live_verified": false,
+   "linkedin_post": true,
+   "drive_copy": true,
+   "note": "Document list (W-2, 1099-NEC/-MISC/-INT/-G/-DA, 1095-A, IRS letters/IP PIN; IRS Get ready to file, updated 10-Nov-2026), 1099-K over $20,000 and more than 200 transactions and report income without a 1099-K (IRS Understanding your Form 1099-K, updated 17-Nov-2026), $2,000 1099-NEC threshold (1099-MISC/NEC instructions Rev. Dec 2026), Feb 1 2027 W-2/1099-NEC, Jan 15 2027 Q4 estimate with Feb 1 file-and-pay exception, Apr 15 and Oct 15 2027 (Pub 509 2027, 2026 Form 1040-ES), taxpayer responsibility, review before signing, never sign blank, refund to own account (IRS Tips for choosing a tax professional), 3/6-year record rules (IRS How long should I keep records) confirmed this run. live_verified false: Pages deploy of the Publish commit succeeded but the proxy refused the live fetch and site search hasn't indexed it. Repo was attached via add_repo and pushed under its current name."
   }
  ]
 }
