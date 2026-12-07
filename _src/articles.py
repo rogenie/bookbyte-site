@@ -2573,4 +2573,95 @@ Here is my 2026 mileage log. Total business miles for January 1 to June 30 and f
   ("IRS: Standard mileage rates","https://www.irs.gov/tax-professionals/standard-mileage-rates"),
   ("IRS: 2026 standard mileage rates (Notice 2026-10)","https://www.irs.gov/forms-pubs/the-standard-mileage-rates-and-maximum-automobile-fair-market-values-have-been-updated-for-2026")],
  "ai-mileage-logs"),
+article("/ai-accounting/tax-appointment-prep-with-ai/","/ai-accounting/","AI for Accounting",
+ "How to prepare for your tax appointment with AI",
+ "How to prepare for your tax appointment with AI",
+ "Prepare for your tax appointment with AI: a document checklist for 2026 returns, prompts to find gaps, and how to check your numbers before you go.",
+ "2026-12-07",
+ "Your tax appointment is on the calendar. Your forms are in three inboxes, a drawer and a payment app. You&rsquo;re not sure what to bring, or what you&rsquo;ve forgotten.",
+ '''<div class="callout"><b>Quick answer.</b> To prepare for your tax appointment with AI, collect every income form (W-2s, 1099s, 1095-A), your business totals, receipts for deductions and your estimated tax payment records. Then ask AI to build a checklist from last year&rsquo;s return, compare it with what you have, and list what&rsquo;s missing and the questions to ask. AI organizes; it doesn&rsquo;t decide what goes on your return.</div>
+
+<h2>You don&rsquo;t know what to bring to your tax appointment</h2>
+<p>Every year it&rsquo;s the same scramble. You show up with a folder, and your preparer asks for a form you never opened. A second meeting gets booked.</p>
+<p><b>Most delays start with one missing form, not with hard tax questions.</b></p>
+
+<h2>And your business numbers aren&rsquo;t ready</h2>
+<p>If you&rsquo;re self-employed, the forms are only half of it. Your preparer also needs your income and expenses by category. If those live in bank exports and memory, the appointment turns into a bookkeeping session.</p>
+
+<h2>What showing up unprepared costs you</h2>
+<ul>
+<li><b>You own the result.</b> The IRS says taxpayers are ultimately responsible for everything on their return, even when someone else prepares it.</li>
+<li><b>Income without a form still counts.</b> You must report income whether or not you get a Form 1099-K.</li>
+<li><b>Missing records hurt later.</b> The IRS can generally look back 3 years after you file, and 6 years if you leave out income worth more than 25% of the gross income on your return.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>The week before your appointment, you spend one evening with an AI chat and your files. You walk in with a single packet: every form checked off, business totals that match your books, and a short list of questions. <b>Your preparer spends the hour on your return, not on a hunt.</b></p>
+
+<h2>Tax appointment checklist for 2026 returns</h2>
+<p>These come from the IRS&rsquo;s own &ldquo;get ready&rdquo; guidance. Check what applies to you.</p>
+<table>
+<tr><th>Item</th><th>Who it&rsquo;s for</th></tr>
+<tr><td>Form W-2</td><td>Anyone with a job, including owners on payroll</td></tr>
+<tr><td>Form 1099-NEC</td><td>Freelancers paid $2,000 or more by one client (the threshold for payments made after 2025)</td></tr>
+<tr><td>Form 1099-K</td><td>Sellers paid through apps or marketplaces: sent for 2026 if payments topped $20,000 across more than 200 transactions</td></tr>
+<tr><td>Forms 1099-INT, 1099-MISC, 1099-G, 1099-DA</td><td>Interest, other income, unemployment or state refunds, digital asset sales</td></tr>
+<tr><td>Form 1095-A</td><td>Anyone with Marketplace health coverage</td></tr>
+<tr><td>IRS letters, including an IP PIN notice</td><td>Anyone who got mail from the IRS this year</td></tr>
+<tr><td>Receipts and records for deductions and credits</td><td>Everyone who itemizes or runs a business</td></tr>
+<tr><td>Dates and amounts of estimated tax payments</td><td>Anyone who paid quarterly</td></tr>
+<tr><td>Last year&rsquo;s return</td><td>Everyone (it&rsquo;s the best map of what to expect)</td></tr>
+</table>
+
+<h2>When do I need everything by?</h2>
+<ul>
+<li><b>February 1, 2027:</b> employers and clients must send 2026 W-2s and 1099-NECs. January 31 falls on a Sunday, so the date moves.</li>
+<li><b>January 15, 2027:</b> the last 2026 estimated tax payment is due. You can skip it if you file your 2026 return by February 1, 2027, and pay the full balance with it.</li>
+<li><b>April 15, 2027:</b> file your 2026 Form 1040 and pay any tax due. With an automatic extension, the filing date becomes October 15, 2027, but the payment date doesn&rsquo;t move.</li>
+</ul>
+
+<h2>The packet method: prepare for your tax appointment with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. Before you paste anything, remove Social Security numbers, account numbers and addresses. Our <a href="/ai-accounting/financial-data-safety-ai/">guide to keeping financial data safe with AI</a> shows what to strip.</p>
+<ol>
+<li><b>Build your expected list.</b> Open last year&rsquo;s return and run Prompt 1 on the list of forms and schedules it used.</li>
+<li><b>Gather and tick off.</b> Download each form as it arrives. Note anything new this year: a new client, a new account, a move.</li>
+<li><b>Summarize your business.</b> Export a full-year profit and loss report and run Prompt 2. Our guide to <a href="/ai-accounting/read-profit-and-loss-with-ai/">reading a profit and loss with AI</a> walks through the report.</li>
+<li><b>Write your questions.</b> Run Prompt 3 to turn loose worries into a short list.</li>
+<li><b>Assemble one packet:</b> forms, the checklist, the business summary, the questions.</li>
+</ol>
+
+<div class="callout"><b>Prompt 1: expected documents.</b><br>
+Here is a list of the forms and schedules on my 2025 return, with no personal details: [paste]. Here is what changed in 2026: [new clients, accounts, moves, life events]. Build a checklist of the tax documents I should expect for 2026, with who sends each one. Mark anything new. Don&rsquo;t guess amounts. Don&rsquo;t give tax advice; just list documents and questions for my preparer.</div>
+
+<div class="callout"><b>Prompt 2: business summary.</b><br>
+Here is my 2026 profit and loss by category: [paste]. Here are the totals of the 1099s I received: [paste]. Make a one-page summary: total income, expenses by category, and net profit. Compare my income to the 1099 totals and list any client or platform where they don&rsquo;t match. Flag any category that looks unusually large or any expense with no category. Show your math.</div>
+
+<div class="callout"><b>Prompt 3: questions for my preparer.</b><br>
+Here are things I&rsquo;m unsure about this year: [paste notes]. Turn them into a numbered list of short, clear questions for my tax preparer. Group them by topic. Don&rsquo;t answer them.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A freelance designer runs Prompt 2.<br>
+<b>Income in books:</b> $68,400. <b>1099-NEC totals:</b> $61,000 from three clients.<br>
+<b>Flag:</b> $7,400 has no 1099. She checks: $3,400 came from two small clients paid under $2,000 each, and $4,000 came through a payment app. All of it is income and goes on her return.<br>
+<b>Also flagged:</b> $1,150 of &ldquo;uncategorized&rdquo; expenses. She sorts them before the appointment.</div>
+
+<h2>How to check the packet before you go</h2>
+<ol>
+<li><b>Tie the numbers to the source.</b> Every figure in the summary should match a form or your books. Recompute any total that AI did.</li>
+<li><b>Check income both ways.</b> Forms should never exceed your books for the same client. If they do, find out why.</li>
+<li><b>Match estimated payments</b> to your bank statement or your IRS online account.</li>
+<li><b>Keep the receipts.</b> A good preparer asks to see records. AI&rsquo;s summary is not a record.</li>
+</ol>
+<p><b>At the appointment, review the finished return before you sign, and never sign a blank or incomplete one.</b> Make sure any refund goes to your own bank account.</p>
+
+<div class="callout"><b>State note.</b> Most states have their own forms and dates. California, for example, has its own return and estimated payments. Ask your preparer which state documents to bring, and check your state tax agency&rsquo;s site.</div>
+
+<h2>Walk in ready</h2>
+<p>If your year-end books aren&rsquo;t done, start with our <a href="/bookkeeping/year-end-bookkeeping-checklist-ai/">year-end bookkeeping checklist</a>, then <a href="/ai-accounting/find-missed-deductions-with-ai/">find missed deductions with AI</a>. Rather hand the packet to someone who does the rest?</p>''',
+ 'Want your return prepared from organized records? At <a href="CTAURL">Computatio</a>, we prepare returns from your records and check each number against them. Simple Return $350, Self-Employed Return $600.',
+ [("IRS: Get ready to file your taxes","https://www.irs.gov/individuals/get-ready-to-file-your-taxes"),
+  ("IRS: Tips for choosing a tax professional","https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional"),
+  ("IRS: Understanding your Form 1099-K","https://www.irs.gov/businesses/understanding-your-form-1099-k"),
+  ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf"),
+  ("IRS: How long should I keep records?","https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records")],
+ "tax-appointment-prep-with-ai"),
 ]
