@@ -2664,4 +2664,90 @@ Here are things I&rsquo;m unsure about this year: [paste notes]. Turn them into 
   ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf"),
   ("IRS: How long should I keep records?","https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records")],
  "tax-appointment-prep-with-ai"),
+article("/estimated-taxes/q4-estimated-payment-january-15-2027/","/estimated-taxes/","Estimated taxes",
+ "Q4 estimated tax payment due January 15, 2027: a checklist",
+ "Q4 estimated tax payment due January 15, 2027: a checklist",
+ "Q4 estimated tax payment for 2026 is due January 15, 2027. What to pay, how to catch up a missed payment, ways to pay, and a prompt to check your math.",
+ "2026-12-08",
+ "The year is almost over, and one estimated payment is left. You&rsquo;re not sure how much it should be, or whether you&rsquo;re already behind.",
+ '''<div class="callout"><b>Quick answer.</b> The fourth 2026 estimated tax payment is due <b>January 15, 2027</b>. To size it, take your required annual payment (the smaller of 90% of your 2026 tax or 100% of your 2025 tax, 110% if your 2025 AGI was over $150,000), subtract what you&rsquo;ve paid for 2026 so far, and pay the rest. You can skip it if you file your 2026 return by February 1, 2027, and pay the full balance with it.</div>
+
+<h2>You don&rsquo;t know what your Q4 estimated payment should be</h2>
+<p>Your income moved around this year. A big client paid late, or a slow summer cut profit. The number you wrote down in April may not fit anymore.</p>
+<p><b>The last payment is where the year&rsquo;s math has to come out right.</b></p>
+
+<h2>And you might have missed one</h2>
+<p>September got busy, and the third payment slipped. Now you wonder if the damage is done, or if January can fix it.</p>
+
+<h2>What a wrong or missed payment costs</h2>
+<ul>
+<li><b>Who has to pay.</b> The IRS says you generally owe estimated tax if you expect to owe at least $1,000 for 2026 after withholding and refundable credits.</li>
+<li><b>The penalty grows with time.</b> It depends on how much you underpaid, how long it stayed underpaid, and the IRS&rsquo;s quarterly interest rates.</li>
+<li><b>A refund doesn&rsquo;t erase it.</b> The IRS says the penalty may apply even if it owes you a refund.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>It&rsquo;s the second week of January. You know exactly what you&rsquo;ve paid for 2026, you know your target, and the difference is one number. You pay it online in five minutes and save the confirmation. <b>No guessing, and no surprise in April.</b></p>
+
+<h2>How much should my Q4 estimated payment be?</h2>
+<p>Use the 2026 Form 1040-ES rules. Your required annual payment is the smaller of:</p>
+<ul>
+<li><b>90%</b> of the tax you expect on your 2026 return, or</li>
+<li><b>100%</b> of the tax on your 2025 return. Use <b>110%</b> if your 2025 AGI was over $150,000 ($75,000 if married filing separately).</li>
+</ul>
+<p>Then: <b>required annual payment &minus; 2026 estimated payments made &minus; 2026 withholding = your Q4 target.</b> Our guide to <a href="/ai-accounting/estimate-quarterly-taxes-with-ai/">estimating quarterly taxes with AI</a> walks through the full worksheet.</p>
+<p>If most of your income came late in the year, the IRS lets you use the annualized income installment method (Form 2210, Schedule AI) to reduce or remove a penalty on earlier payments. Ask your preparer if that fits you.</p>
+
+<h2>The Q4 checklist: 5 steps before January 15</h2>
+<ol>
+<li><b>Close your books through December.</b> Your profit drives the 90% test. Our <a href="/bookkeeping/year-end-bookkeeping-checklist-ai/">year-end bookkeeping checklist</a> gets you there.</li>
+<li><b>List every 2026 payment made.</b> Date and amount for each, from your bank statements and payment confirmations.</li>
+<li><b>Find your 2025 total tax and AGI</b> on last year&rsquo;s return.</li>
+<li><b>Run the prompt below</b> and check each line by hand.</li>
+<li><b>Pay and save proof.</b> Keep the confirmation with your tax records.</li>
+</ol>
+
+<div class="callout"><b>Prompt: check my Q4 estimated payment.</b><br>
+Use the 2026 IRS Form 1040-ES rules. My 2025 total tax was [ ] and my 2025 AGI was [ ]. My filing status is [ ]. My estimated 2026 total tax is [ ]. Here are my 2026 estimated payments with dates: [ ]. My 2026 withholding is [ ]. (1) Figure 90% of my 2026 tax. (2) Figure 100% of my 2025 tax, or 110% if my 2025 AGI was over $150,000 ($75,000 married filing separately). (3) Take the smaller as my required annual payment. (4) Subtract payments and withholding to get my January 15, 2027 payment. (5) Tell me which quarterly payments were short compared with one-quarter of the required annual payment. Show every formula. Don&rsquo;t guess any number I didn&rsquo;t give you.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A freelance photographer, single, no withholding.<br>
+<b>2025 total tax:</b> $12,000; 2025 AGI under $150,000. <b>Estimated 2026 tax:</b> $15,500. 90% of that is $13,950.<br>
+<b>Required annual payment:</b> the smaller, $12,000, or $3,000 a quarter.<br>
+<b>Paid:</b> $3,000 in April and $3,000 in June. September was missed.<br>
+<b>Q4 payment:</b> $12,000 &minus; $6,000 = $6,000 by January 15, 2027.<br>
+<b>Flag:</b> the September payment was $3,000 short, so a penalty may apply for the time it went unpaid. Paying in January stops the clock but doesn&rsquo;t undo it.</div>
+
+<h2>How do I pay the Q4 estimated payment?</h2>
+<p>The 2026 Form 1040-ES lists these ways to pay:</p>
+<table>
+<tr><th>Method</th><th>What to know</th></tr>
+<tr><td>Your IRS online account</td><td>Online, no voucher</td></tr>
+<tr><td>IRS Direct Pay</td><td>Online, no voucher</td></tr>
+<tr><td>EFTPS (Electronic Federal Tax Payment System)</td><td>Online, no voucher</td></tr>
+<tr><td>Debit card, credit card or digital wallet</td><td>Online; check any processing fee before you pay</td></tr>
+<tr><td>Check or money order</td><td>Payable to &ldquo;United States Treasury,&rdquo; mailed with the 1040-ES voucher; write &ldquo;2026 Form 1040-ES&rdquo; on it. Don&rsquo;t mail cash.</td></tr>
+</table>
+
+<h2>How to check your Q4 numbers</h2>
+<ol>
+<li><b>Re-add your payments</b> against your bank statement. Every payment the prompt used should show up there.</li>
+<li><b>Confirm the base.</b> Your 2025 total tax comes from your 2025 return, not from a memory.</li>
+<li><b>Recompute the subtraction</b> yourself. One line of arithmetic is easy to check and costly to get wrong.</li>
+<li><b>Sanity-check profit.</b> If your December books aren&rsquo;t closed, the 90% figure is a guess. The 100% (or 110%) figure doesn&rsquo;t depend on this year&rsquo;s profit, which makes it the easier target to hit.</li>
+</ol>
+<p><b>AI does the arithmetic. You own the inputs and the payment.</b></p>
+
+<h2>What if I can&rsquo;t pay by January 15?</h2>
+<p>If you file your 2026 return by February 1, 2027, and pay everything you owe with it, the IRS doesn&rsquo;t require the fourth payment. Farmers and fishermen have their own rule: pay all estimated tax by January 15, 2027, or file and pay by March 1, 2027. Otherwise, pay what you can by the 15th; the penalty depends on how much is late and for how long.</p>
+
+<div class="callout"><b>State note.</b> California&rsquo;s 2026 schedule is uneven: 30% in April, 40% in June, nothing in September and the last 30% on January 15, 2027. California&rsquo;s threshold is $500 ($250 married or RDP filing separately). You can skip the January payment if you file your 2026 California return by January 31, 2027, and pay in full. FTB Web Pay takes payments online. More in our <a href="/estimated-taxes/quarterly-estimated-taxes-california/">California quarterly estimated taxes guide</a>.</div>
+
+<h2>Make it your last scramble</h2>
+<p>Once Q4 is paid, gather your forms with our guide to <a href="/ai-accounting/tax-appointment-prep-with-ai/">preparing for your tax appointment with AI</a>. Rather have the return done for you?</p>''',
+ 'Want your 2026 return prepared from your books, with every estimated payment accounted for? At <a href="CTAURL">Computatio</a>, we prepare returns from your records. Simple Return $350, Self-Employed Return $600.',
+ [("IRS: 2026 Form 1040-ES, Estimated Tax for Individuals","https://www.irs.gov/pub/irs-pdf/f1040es.pdf"),
+  ("IRS: Underpayment of estimated tax by individuals penalty","https://www.irs.gov/payments/underpayment-of-estimated-tax-by-individuals-penalty"),
+  ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf"),
+  ("FTB: 2026 Instructions for Form 540-ES","https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html")],
+ "q4-estimated-payment-january-15-2027"),
 ]

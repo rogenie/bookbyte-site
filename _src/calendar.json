@@ -385,33 +385,12 @@
   },
   {
    "date": "2026-12-08",
-   "hub": "ai-accounting",
-   "path": "/ai-accounting/excel-copilot-accounting-skills-reconciliation/",
-   "title": "Excel Copilot accounting skills: check a reconciliation",
-   "status": "todo",
-   "kind": "ai-update",
-   "brief": {
-    "news": "Copilot in Excel added accounting skills, including @reconciliation (match balances and transactions across ledgers and bank statements and propose corrections) and journal-entry (prepare accruals, reversals and corrections and check debits equal credits), with an optional audit trail of what Copilot changed.",
-    "source": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528",
-    "source_date": "2026-11-13",
-    "who": "Microsoft's October roundup (updated Nov 13) says Frontier in October, worldwide in November. The support page (https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-built-in-skills) still says rolling out to Frontier and names no license. Confirm worldwide availability and which plans get it before publishing; if still Frontier-only, move or hold.",
-    "task": "Bank reconciliation and correcting journal entries in a spreadsheet",
-    "angle": "Put a bank statement export and a ledger export on two sheets, run @reconciliation, then review each proposed reconciling item against the statement; use journal-entry for a made-up correction and check it balances. Turn on the audit trail. Microsoft says Copilot doesn't give accounting or tax advice, so every proposed fix needs a source document before it goes in the books. What's new versus the clean-data guide: matching and entries, not formatting.",
-    "cta": "monthly-books",
-    "links": [
-     "/ai-accounting/excel-copilot-clean-data-bank-exports/",
-     "/ai-accounting/ai-bank-reconciliation/",
-     "/bookkeeping/monthly-close-checklist-ai/"
-    ]
-   },
-   "note": "Moved from 2026-11-26: Microsoft's support page (updated 2026-11-26) and the Nov 24 Excel blog still say accounting skills are rolling out to / available through the Frontier program only; the Oct roundup's 'worldwide in November' is not confirmed. Re-check before publishing."
-  },
-  {
-   "date": "2026-12-09",
    "hub": "estimated-taxes",
    "path": "/estimated-taxes/q4-estimated-payment-january-15-2027/",
-   "title": "Your Q4 estimated payment is due January 15, 2027: a checklist",
-   "status": "todo"
+   "title": "Q4 estimated tax payment due January 15, 2027: a checklist",
+   "status": "published",
+   "url": "https://bookbytellc.com/estimated-taxes/q4-estimated-payment-january-15-2027/",
+   "note": "Substitute for the 2026-12-08 Excel Copilot accounting skills guide (moved to 2026-12-22, still Frontier-only). Pulled forward from 2026-12-09, which is now an empty slot. Retitled from 'Your Q4 estimated payment is due January 15, 2027: a checklist' (62 chars, over the 60-char limit); path unchanged."
   },
   {
    "date": "2026-12-10",
@@ -514,6 +493,29 @@
    "path": "/ai-accounting/bookkeeping-routine-sop-with-ai/",
    "title": "How to write a bookkeeping routine (SOP) with AI",
    "status": "todo"
+  },
+  {
+   "date": "2026-12-22",
+   "hub": "ai-accounting",
+   "path": "/ai-accounting/excel-copilot-accounting-skills-reconciliation/",
+   "title": "Excel Copilot accounting skills: check a reconciliation",
+   "status": "todo",
+   "kind": "ai-update",
+   "brief": {
+    "news": "Copilot in Excel added accounting skills, including @reconciliation (match balances and transactions across ledgers and bank statements and propose corrections) and journal-entry (prepare accruals, reversals and corrections and check debits equal credits), with an optional audit trail of what Copilot changed.",
+    "source": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528",
+    "source_date": "2026-11-13",
+    "who": "Microsoft's October roundup (updated Nov 13) says Frontier in October, worldwide in November. The support page (https://support.microsoft.com/en-us/excel/copilot/copilot-in-excel-built-in-skills) still says rolling out to Frontier and names no license. Confirm worldwide availability and which plans get it before publishing; if still Frontier-only, move or hold.",
+    "task": "Bank reconciliation and correcting journal entries in a spreadsheet",
+    "angle": "Put a bank statement export and a ledger export on two sheets, run @reconciliation, then review each proposed reconciling item against the statement; use journal-entry for a made-up correction and check it balances. Turn on the audit trail. Microsoft says Copilot doesn't give accounting or tax advice, so every proposed fix needs a source document before it goes in the books. What's new versus the clean-data guide: matching and entries, not formatting.",
+    "cta": "monthly-books",
+    "links": [
+     "/ai-accounting/excel-copilot-clean-data-bank-exports/",
+     "/ai-accounting/ai-bank-reconciliation/",
+     "/bookkeeping/monthly-close-checklist-ai/"
+    ]
+   },
+   "note": "Moved from 2026-11-26: Microsoft's support page (updated 2026-11-26) and the Nov 24 Excel blog still say accounting skills are rolling out to / available through the Frontier program only; the Oct roundup's 'worldwide in November' is not confirmed. Re-check before publishing. 2026-12-08 run: still not confirmed. Microsoft's built-in skills support page (updated Dec 1-3) still says accounting skills, including reconciliation, are rolling out to the Frontier program; the Nov 24 Excel blog and Oct 29 Copilot for finance post say accounting capabilities are available through Frontier. Moved to 2026-12-22, the next empty Tue/Thu at least 2 days out; substitute 'Q4 estimated tax payment due January 15, 2027: a checklist' pulled forward from 2026-12-09 and published 2026-12-08."
   },
   {
    "date": "2026-12-23",
