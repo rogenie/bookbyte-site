@@ -787,6 +787,30 @@
    "linkedin_post": true,
    "drive_copy": true,
    "note": "Document list (W-2, 1099-NEC/-MISC/-INT/-G/-DA, 1095-A, IRS letters/IP PIN; IRS Get ready to file, updated 10-Nov-2026), 1099-K over $20,000 and more than 200 transactions and report income without a 1099-K (IRS Understanding your Form 1099-K, updated 17-Nov-2026), $2,000 1099-NEC threshold (1099-MISC/NEC instructions Rev. Dec 2026), Feb 1 2027 W-2/1099-NEC, Jan 15 2027 Q4 estimate with Feb 1 file-and-pay exception, Apr 15 and Oct 15 2027 (Pub 509 2027, 2026 Form 1040-ES), taxpayer responsibility, review before signing, never sign blank, refund to own account (IRS Tips for choosing a tax professional), 3/6-year record rules (IRS How long should I keep records) confirmed this run. live_verified false: Pages deploy of the Publish commit succeeded but the proxy refused the live fetch and site search hasn't indexed it. Repo was attached via add_repo and pushed under its current name."
+  },
+  {
+   "date": "2026-12-08",
+   "at": "2026-12-08T05:53:00-08:00",
+   "result": "held",
+   "path": "/ai-accounting/excel-copilot-accounting-skills-reconciliation/",
+   "facts_checked": 0,
+   "removed": 0,
+   "live_verified": false,
+   "linkedin_post": false,
+   "drive_copy": false,
+   "note": "AI update not live for general users: Microsoft's built-in skills support page (updated Dec 1-3) says accounting skills incl. reconciliation are rolling out to the Frontier program; Nov 24 Excel blog and Oct 29 Copilot for finance post say Frontier only. Moved to 2026-12-22."
+  },
+  {
+   "date": "2026-12-08",
+   "at": "2026-12-08T05:54:00-08:00",
+   "result": "published",
+   "path": "/estimated-taxes/q4-estimated-payment-january-15-2027/",
+   "facts_checked": 14,
+   "removed": 0,
+   "live_verified": false,
+   "linkedin_post": true,
+   "drive_copy": true,
+   "note": "Substitute for the Excel Copilot accounting skills guide (moved to 2026-12-22), pulled forward from 2026-12-09. $1,000 threshold, 90%/100%/110% and $150,000/$75,000, Feb 1 2027 file-and-pay exception, farmers/fishermen Jan 15 or Mar 1, annualized method, payment methods and check wording (2026 Form 1040-ES); penalty factors and applies even with a refund (IRS underpayment penalty page, updated 20-Aug-2026); Jan 15 2027 (Pub 509 2027); CA 30/40/0/30, $500/$250, Jan 31 skip rule, Web Pay (FTB 2026 540-ES instructions) confirmed this run. live_verified false: Pages deploy succeeded but the proxy refuses fetches of bookbytellc.com."
   }
  ]
 }
