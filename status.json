@@ -818,6 +818,18 @@
    "linkedin_post": true,
    "drive_copy": true,
    "note": "Substitute for the Excel Copilot accounting skills guide (moved to 2026-12-22), pulled forward from 2026-12-09. $1,000 threshold, 90%/100%/110% and $150,000/$75,000, Feb 1 2027 file-and-pay exception, farmers/fishermen Jan 15 or Mar 1, annualized method, payment methods and check wording (2026 Form 1040-ES); penalty factors and applies even with a refund (IRS underpayment penalty page, updated 20-Aug-2026); Jan 15 2027 (Pub 509 2027); CA 30/40/0/30, $500/$250, Jan 31 skip rule, Web Pay (FTB 2026 540-ES instructions) confirmed this run. live_verified false: Pages deploy succeeded but the proxy refuses fetches of bookbytellc.com."
+  },
+  {
+   "date": "2026-12-09",
+   "at": "2026-12-09T05:52:00-08:00",
+   "result": "published",
+   "path": "/deductions/collect-w9-contractors-ai/",
+   "facts_checked": 13,
+   "removed": 2,
+   "live_verified": false,
+   "linkedin_post": true,
+   "drive_copy": true,
+   "note": "Substitute for the empty 2026-12-09 slot (Q4 checklist was pulled forward to 12-08). W-9 fields, owner on line 1 for disregarded LLC, give to requester not IRS (Form W-9 Rev. 3-2024); 24% backup withholding, liability for uncollected amount, electronic W-9 with e-signature, TIN Matching (W-9 requester instructions); 24% triggers (IRS Topic 307, updated 24-Sep-2026); $2,000 threshold, corporations generally exempt except attorneys, card payments on 1099-K, personal payments excluded (1099-MISC/NEC instructions Rev. 12-2026); Feb 1 2027 1099-NEC date (Pub 509 2027); CA DE 542 $600 and 20 days (EDD) confirmed this run. Removed: a partnership row in the who-needs-a-1099 table and an 'e-Services' detail, neither stated on pages fetched. live_verified false: the proxy refuses fetches of bookbytellc.com."
   }
  ]
 }
