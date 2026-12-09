@@ -1,5 +1,5 @@
 {
- "built": "2026-12-08",
+ "built": "2026-12-09",
  "cadence": "Weekdays: evergreen Mon/Wed/Fri, AI updates Tue/Thu (see _src/TOPICS.md)",
  "items": [
   {
@@ -239,6 +239,13 @@
    "status": "written",
    "title": "Q4 estimated tax payment due January 15, 2027: a checklist",
    "url": "https://bookbytellc.com/estimated-taxes/q4-estimated-payment-january-15-2027/"
+  },
+  {
+   "date": "2026-12-09",
+   "hub": "deductions",
+   "status": "written",
+   "title": "Collect W-9s from contractors with AI before January",
+   "url": "https://bookbytellc.com/deductions/collect-w9-contractors-ai/"
   },
   {
    "date": "2026-12-10",

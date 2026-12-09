@@ -2750,4 +2750,93 @@ Use the 2026 IRS Form 1040-ES rules. My 2025 total tax was [ ] and my 2025 AGI w
   ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf"),
   ("FTB: 2026 Instructions for Form 540-ES","https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html")],
  "q4-estimated-payment-january-15-2027"),
+article("/deductions/collect-w9-contractors-ai/","/deductions/","Deductions",
+ "Collect W-9s from contractors with AI before January",
+ "Collect W-9s from contractors with AI before January",
+ "Collect W-9s from contractors before 1099 season: who needs one, what to check on each form, and AI prompts to find gaps in your vendor list.",
+ "2026-12-09",
+ "January is when you file 1099s. It&rsquo;s also when you find out you never got a tax ID from the designer you paid in March.",
+ '''<div class="callout"><b>Quick answer.</b> Collect a Form W-9 from every contractor you paid $2,000 or more in 2026 for services in your business, before you file 1099-NECs in January. Each W-9 gives you their legal name, tax classification, address and taxpayer identification number (TIN). AI can scan your payment list, total each payee and flag who still needs a W-9. It shouldn&rsquo;t store or handle the TINs themselves.</div>
+
+<h2>You don&rsquo;t have W-9s for everyone you paid</h2>
+<p>You paid a web developer, a bookkeeper, a photographer and a few one-off helpers. Some sent invoices. Some sent nothing but a payment-app handle. <b>A 1099 needs a name and TIN you can&rsquo;t make up.</b></p>
+
+<h2>And you&rsquo;re not sure who even needs one</h2>
+<p>Some contractors are corporations. Some you paid by card. Some you paid twice, under two names. Sorting that out in late January, while waiting on replies, is how deadlines slip.</p>
+
+<h2>What a missing W-9 costs you</h2>
+<ul>
+<li><b>A late 1099.</b> For 2026 payments, Pub 509 puts the date for 1099-NECs on February 1, 2027 (January 31 falls on a Sunday).</li>
+<li><b>Backup withholding.</b> If a payee doesn&rsquo;t give you a TIN, you may have to withhold a flat 24% from what you pay them. If you don&rsquo;t withhold when required, the IRS says you may become liable for the amount you didn&rsquo;t collect.</li>
+<li><b>Wrong-name problems.</b> A W-9 from an LLC owned by one person should list the owner&rsquo;s name on line 1 and the LLC on line 2. Mix those up, and the name and TIN won&rsquo;t match.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>It&rsquo;s mid-December. You have one table of every 2026 payee, with totals, and a column that says &ldquo;W-9 on file.&rdquo; Three rows say no. You send three short requests today. <b>In January, your 1099s take an hour, not a week of chasing.</b></p>
+
+<h2>Who needs a W-9 for 1099-NEC?</h2>
+<p>Per the IRS instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026):</p>
+<table>
+<tr><th>Payee</th><th>1099-NEC needed?</th></tr>
+<tr><td>Individual or single-member LLC paid $2,000+ for services in your business</td><td>Yes</td></tr>
+<tr><td>C or S corporation (including an LLC taxed as one)</td><td>Generally no; attorneys are an exception</td></tr>
+<tr><td>Anyone you paid by credit card or payment card</td><td>No; the card processor reports it on Form 1099-K</td></tr>
+<tr><td>Personal payments, not for your business</td><td>No</td></tr>
+</table>
+<p><b>Ask for a W-9 from every new contractor anyway.</b> The form&rsquo;s tax classification box is how you learn whether they&rsquo;re a corporation. The $2,000 threshold is for payments made after 2025; see our <a href="/deductions/1099-nec-2000-threshold/">guide to the $2,000 1099-NEC threshold</a>.</p>
+
+<h2>What&rsquo;s on a W-9, and what to check</h2>
+<p>The current Form W-9 (Rev. March 2024) asks for:</p>
+<ol>
+<li><b>Line 1:</b> the legal name. For a one-owner LLC, the owner&rsquo;s name.</li>
+<li><b>Line 2:</b> the business or LLC name, if different.</li>
+<li><b>Line 3a:</b> one federal tax classification box.</li>
+<li><b>Address</b> for mailing the 1099.</li>
+<li><b>TIN:</b> a Social Security number or an EIN.</li>
+<li><b>Signature and date</b> on the certification, under penalties of perjury.</li>
+</ol>
+<p>The form says to give it to the requester, not the IRS. You keep it. Requesters may also set up a system to collect W-9s electronically, as long as it meets the IRS conditions, including an electronic signature by the payee.</p>
+
+<h2>The vendor sweep: find missing W-9s with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. <b>Never paste TINs, Social Security numbers or W-9 images into an AI chat.</b> Use names, amounts and a yes/no column. Our <a href="/ai-accounting/financial-data-safety-ai/">guide to keeping financial data safe with AI</a> shows what to strip.</p>
+<ol>
+<li><b>Export 2026 payments</b> to vendors from your books or bank: date, payee, amount, payment method.</li>
+<li><b>Add a column</b> &ldquo;W-9 on file&rdquo; (yes/no). Fill it from your folder.</li>
+<li><b>Run Prompt 1</b> to total by payee and flag who needs a W-9.</li>
+<li><b>Run Prompt 2</b> to draft a polite request.</li>
+<li><b>Send requests through a safe channel,</b> such as a secure upload or e-signature tool, not plain email attachments.</li>
+</ol>
+
+<div class="callout"><b>Prompt 1: who still needs a W-9.</b><br>
+Here are my 2026 business payments to vendors: date, payee, amount, payment method, W-9 on file (yes/no). (1) Merge payees that look like the same person or business and list the merges so I can confirm them. (2) Total payments per payee, leaving out payments made by credit card or debit card. (3) List every payee with a total of $2,000 or more and no W-9 on file. (4) List payees under $2,000 with no W-9 separately. Don&rsquo;t decide who is a corporation; mark that &ldquo;check W-9.&rdquo; Show the totals.</div>
+
+<div class="callout"><b>Prompt 2: the request.</b><br>
+Write a short, friendly email to a contractor asking for a completed and signed Form W-9 for my records, so I can file any required 1099 for 2026. Ask them to use [secure link] and not to email the form. Keep it under 90 words.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A small marketing agency runs Prompt 1 on 41 payments.<br>
+<b>Merged:</b> &ldquo;J. Park Design&rdquo; and &ldquo;Jordan Park&rdquo; (owner confirmed they&rsquo;re the same).<br>
+<b>Over $2,000, no W-9:</b> Jordan Park ($6,400), a video editor ($2,750), a copywriter ($2,100).<br>
+<b>Left out:</b> $3,200 paid to a printer by business credit card.<br>
+<b>Under $2,000, no W-9:</b> two payees. The owner requests those too, for next year.</div>
+
+<h2>How to check the sweep</h2>
+<ol>
+<li><b>Re-add one payee</b> by hand from your bank or books. The AI total should match to the cent.</li>
+<li><b>Confirm every merge.</b> Two names can be two people.</li>
+<li><b>Check payment methods.</b> A transfer through a payment app is not always a card payment; check how you paid.</li>
+<li><b>Read each W-9 when it arrives:</b> signed, one box in 3a, owner on line 1 for a one-owner LLC.</li>
+</ol>
+<p>The IRS also runs a TIN Matching program that lets payers who must file information returns check a name and TIN before filing. You reach it through the IRS website.</p>
+
+<div class="callout"><b>State note.</b> California&rsquo;s EDD asks businesses to report independent contractors (individuals, sole proprietors and single-member LLCs) on Form DE 542 within 20 calendar days when you pay or contract for $600 or more and must file a 1099 for the work. That&rsquo;s another reason to collect the W-9 at the start of the job. Other states have their own rules; check your state agency.</div>
+
+<h2>Send three requests today</h2>
+<p>Once W-9s are in, you&rsquo;re ready for our guide to <a href="/deductions/send-1099-nec-by-january-31/">sending 1099-NECs to your contractors</a>. For the rest of year-end, see the <a href="/bookkeeping/year-end-bookkeeping-checklist-ai/">year-end bookkeeping checklist</a>. Rather have vendor records kept for you all year?</p>''',
+ "Want vendor records, W-9s and every account kept in order all year? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Form W-9 (Rev. March 2024)","https://www.irs.gov/pub/irs-pdf/fw9.pdf"),
+  ("IRS: Instructions for the Requester of Form W-9","https://www.irs.gov/pub/irs-pdf/iw9.pdf"),
+  ("IRS: Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026)","https://www.irs.gov/pub/irs-pdf/i1099mec.pdf"),
+  ("IRS: Topic no. 307, Backup withholding","https://www.irs.gov/taxtopics/tc307"),
+  ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf")],
+ "collect-w9-contractors-ai"),
 ]

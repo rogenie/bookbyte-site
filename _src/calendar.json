@@ -393,6 +393,15 @@
    "note": "Substitute for the 2026-12-08 Excel Copilot accounting skills guide (moved to 2026-12-22, still Frontier-only). Pulled forward from 2026-12-09, which is now an empty slot. Retitled from 'Your Q4 estimated payment is due January 15, 2027: a checklist' (62 chars, over the 60-char limit); path unchanged."
   },
   {
+   "date": "2026-12-09",
+   "hub": "deductions",
+   "path": "/deductions/collect-w9-contractors-ai/",
+   "title": "Collect W-9s from contractors with AI before January",
+   "status": "published",
+   "note": "Substitute for the empty 2026-12-09 slot (the Q4 estimated payment checklist was pulled forward to 2026-12-08 to replace the Excel Copilot accounting skills guide). New evergreen topic, not previously on the calendar.",
+   "url": "https://bookbytellc.com/deductions/collect-w9-contractors-ai/"
+  },
+  {
    "date": "2026-12-10",
    "hub": "ai-accounting",
    "path": "/ai-accounting/quickbooks-ai-bank-matching-reconcile/",
