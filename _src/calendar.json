@@ -552,7 +552,8 @@
    "hub": "deductions",
    "path": "/deductions/send-1099-nec-by-january-31/",
    "title": "How to send 1099-NECs to your contractors by January 31",
-   "status": "todo"
+   "status": "todo",
+   "note": "2026-12-09 run: Pub 509 (2027) puts the 2026 Form 1099-NEC date on February 1, 2027, because January 31 falls on a Sunday. Re-check and adjust the title (path can stay) before publishing."
   },
   {
    "date": "2027-01-01",
