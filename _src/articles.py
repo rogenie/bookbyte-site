@@ -2839,4 +2839,89 @@ Write a short, friendly email to a contractor asking for a completed and signed 
   ("IRS: Topic no. 307, Backup withholding","https://www.irs.gov/taxtopics/tc307"),
   ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf")],
  "collect-w9-contractors-ai"),
+article("/ai-accounting/quickbooks-ai-bank-matching-reconcile/","/ai-accounting/","AI for Accounting",
+ "QuickBooks AI bank matching: check it before you reconcile",
+ "QuickBooks AI bank matching: check it before you reconcile",
+ "QuickBooks AI bank matching suggests matches with confidence badges. How to review each one, undo a wrong match, and reconcile to $0.00.",
+ "2026-12-10",
+ "QuickBooks now suggests a match for almost every bank transaction. It&rsquo;s fast. But one wrong match can throw off a reconciliation you&rsquo;ll spend an hour untangling.",
+ '''<div class="callout"><b>Quick answer.</b> As of December 10, 2026, QuickBooks Online&rsquo;s AI-powered bank transactions page suggests matches between downloaded bank transactions and records you already entered, with green (high) or blue (medium) confidence badges. It&rsquo;s available on all QuickBooks Online plans; the &ldquo;Ready to post&rdquo; group needs Essentials, Plus or Advanced. Nothing posts until you select it. <b>Check each match against the statement, then reconcile until the difference is $0.00.</b></div>
+
+<h2>QuickBooks AI bank matching is fast, but is it right?</h2>
+<p>You open Bank transactions and see &ldquo;Match&rdquo; already selected on row after row. Posting them all takes a minute. Checking them all feels like it defeats the point.</p>
+<p><b>A match tells QuickBooks two records are the same money. If they aren&rsquo;t, your books are wrong in two places.</b></p>
+
+<h2>And reconciling never comes out to zero</h2>
+<p>At month-end, the reconcile screen shows a difference you can&rsquo;t explain. Somewhere in the last 80 posts is a match to the wrong invoice, or a duplicate.</p>
+
+<h2>What a bad match costs you</h2>
+<ul>
+<li><b>Duplicates.</b> Add a bank line as new when the bill was already entered, and the expense counts twice.</li>
+<li><b>Wrong open balances.</b> Match a payment to the wrong invoice, and one customer looks paid while another looks late.</li>
+<li><b>Forced reconciliations.</b> QuickBooks lets you accept a difference, but it then creates an adjusting entry. Intuit&rsquo;s help page suggests talking to your accountant first and fixing the cause instead.</li>
+<li><b>Intuit says so itself:</b> its November 2026 update notes that Intuit Intelligence can make mistakes.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>Once a week you spend ten minutes in the Pending tab. Green matches get a quick look; blue ones get a real check. At month-end, the reconcile screen hits $0.00 on the first pass. <b>The AI does the sorting. You keep the say.</b></p>
+
+<h2>What&rsquo;s new in QuickBooks bank matching</h2>
+<p>Per Intuit&rsquo;s help pages (updated October and November 2026):</p>
+<table>
+<tr><th>Feature</th><th>What it does</th><th>Plans</th></tr>
+<tr><td>AI match and category suggestions</td><td>Suggests a match to an existing record, or a category, in the Pending tab. Now includes partial and combined matches.</td><td>All QuickBooks Online plans</td></tr>
+<tr><td>Match confidence badges</td><td>Green = high, blue = medium. Low-confidence matches are hidden; use &ldquo;Find match.&rdquo;</td><td>All</td></tr>
+<tr><td>Review Signals</td><td>Green check, blue info, or orange alert, based on how much history backs the suggestion.</td><td>All</td></tr>
+<tr><td>Missing match warnings</td><td>Warns when a matching invoice, bill or synced record may not exist yet, to avoid duplicates.</td><td>All</td></tr>
+<tr><td>Ready to post</td><td>Groups your highest-confidence transactions so you can post them together.</td><td>Essentials, Plus, Advanced</td></tr>
+</table>
+<p>Intuit&rsquo;s November 2026 product update also says Intuit Intelligence will automatically match transactions and flag discrepancies between your books and bank. We couldn&rsquo;t find that discrepancy flag described on Intuit&rsquo;s help pages yet, so this guide doesn&rsquo;t rely on it.</p>
+
+<h2>The match-then-tie method: review QuickBooks AI matches step by step</h2>
+<p>You don&rsquo;t need to be technical. Have your bank statement PDF open next to QuickBooks.</p>
+<ol>
+<li><b>Go to All apps &gt; Accounting &gt; Bank transactions</b> and pick the account.</li>
+<li><b>In the Pending tab, start with blue and orange.</b> For each suggested match, open it and compare <b>amount, date and payee</b> to the statement and to the invoice or bill it matches.</li>
+<li><b>Check partial and combined matches closely.</b> The parts should add up exactly to the bank amount.</li>
+<li><b>Heed missing match warnings.</b> If a bill or payroll record hasn&rsquo;t synced, wait or match it; don&rsquo;t add a second record.</li>
+<li><b>Then the green ones.</b> Spot-check, and post. Use Ready to post only after you&rsquo;ve scanned the group.</li>
+<li><b>Reconcile:</b> All apps &gt; Accounting &gt; Reconcile. Enter the statement&rsquo;s ending balance and date, check off only items on the statement, and work until the Difference is $0.00. Then Finish now.</li>
+</ol>
+
+<div class="callout"><b>Optional prompt for a second opinion.</b> Export the month&rsquo;s posted transactions and the statement lines (amounts, dates, short payee names only; no account numbers), and paste them into any AI chat:<br>
+Here is List A (bank statement) and List B (posted QuickBooks transactions) for [account, month]. Match each line in A to one or more lines in B by amount and date (within 5 days). List: (1) A lines with no match, (2) B lines with no match, (3) any B line matched to more than one A line, (4) any combined match whose parts don&rsquo;t add up exactly. Don&rsquo;t guess; mark anything uncertain. Show your totals.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A two-person design studio reviews November.<br>
+<b>Pending:</b> 62 transactions; 51 green, 9 blue, 2 orange.<br>
+<b>Blue catch:</b> a $1,800 deposit matched to Invoice 1042, but the statement memo shows Invoice 1047 (also $1,800). Fixed before posting.<br>
+<b>Missing match warning:</b> a $640 bill-pay withdrawal. The bill was in the bill-pay app but not synced yet. They waited a day and matched it.<br>
+<b>Reconcile:</b> ending balance $14,382.17. Difference $0.00 on the first pass.</div>
+
+<h2>How do I undo a wrong QuickBooks match?</h2>
+<ol>
+<li>Go to <b>Bank transactions</b>, pick the account, and open the <b>Posted</b> tab.</li>
+<li>Find the transaction and open the link in the Added or Matched column to see what it matched.</li>
+<li>Select <b>Undo</b>. The bank line goes back to Pending, unlinked, so you can match it correctly.</li>
+</ol>
+<p><b>If the transaction is already reconciled, stop.</b> Intuit says to talk to your accountant before changing it, because it can have a big impact on your accounts.</p>
+
+<h2>How to check the result</h2>
+<ol>
+<li><b>Difference is $0.00</b> without accepting an adjustment.</li>
+<li><b>Open invoices and bills look right.</b> Run your open invoices report; a customer who paid shouldn&rsquo;t still show a balance.</li>
+<li><b>No duplicates.</b> Sort expenses by amount for the month and look for pairs.</li>
+<li><b>Keep the statement</b> with your records. A match in software isn&rsquo;t a substitute for the source document.</li>
+</ol>
+
+<div class="callout"><b>State note.</b> Reconciling works the same in every state. If you collect sales tax, a wrong match on a sales deposit can also throw off what you report to your state, so fix it before you file.</div>
+
+<h2>Keep the speed, keep the control</h2>
+<p>For the method behind this, see our <a href="/ai-accounting/ai-bank-reconciliation/">AI bank reconciliation guide</a> and the <a href="/ai-accounting/credit-card-reconciliation-ai/">credit card version</a>. For QuickBooks&rsquo; report commentary, see <a href="/ai-accounting/quickbooks-report-insights-reconciliation-ai/">QuickBooks report insights</a>. Rather have someone review every match for you?</p>''',
+ "Want every match reviewed and every account reconciled each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("Intuit: How AI suggestions help match and categorize bank transactions","https://quickbooks.intuit.com/learn-support/en-us/help-article/bank-transactions/ai-suggestions-help-match-categorize-bank/L8FHOh4AD_US_en_US"),
+  ("Intuit: Learn about updates to the new AI-powered banking page","https://quickbooks.intuit.com/learn-support/en-us/help-article/matching-rules/learn-updates-new-ai-powered-banking-page/L0hR7A9Zf_US_en_US"),
+  ("Intuit: Unmatch or move downloaded bank transactions","https://quickbooks.intuit.com/learn-support/en-us/help-article/bank-registers/unmatch-downloaded-bank-transactions-move-another/L71oaBb86_US_en_US"),
+  ("Intuit: Reconcile an account in QuickBooks Online","https://quickbooks.intuit.com/learn-support/en-us/help-article/statement-reconciliation/reconcile-account-quickbooks-online/L3XzsllsK_US_en_US"),
+  ("Intuit: What's new in QuickBooks Online, November 2026","https://quickbooks.intuit.com/r/product-update/whats-new-quickbooks-online-november-2026/")],
+ "quickbooks-ai-bank-matching-reconcile"),
 ]

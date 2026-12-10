@@ -406,7 +406,7 @@
    "hub": "ai-accounting",
    "path": "/ai-accounting/quickbooks-ai-bank-matching-reconcile/",
    "title": "QuickBooks AI bank matching: check it before you reconcile",
-   "status": "todo",
+   "status": "published",
    "kind": "ai-update",
    "brief": {
     "news": "QuickBooks' November 2026 release says Intuit Intelligence now automatically matches transactions and flags discrepancies between your books and your bank, alongside more reliable bank connections that stay authorized through refreshes and alert you to sync problems.",
@@ -421,7 +421,9 @@
      "/ai-accounting/quickbooks-report-insights-reconciliation-ai/",
      "/ai-accounting/credit-card-reconciliation-ai/"
     ]
-   }
+   },
+   "url": "https://bookbytellc.com/ai-accounting/quickbooks-ai-bank-matching-reconcile/",
+   "note": "Published 2026-12-10. Intuit help pages (updated Oct 11 and Nov 4, 2026) confirm AI match suggestions on all QBO plans and Ready to post on Essentials and up. The November update's 'flag discrepancies' claim isn't on a help page yet, so the guide doesn't rely on it."
   },
   {
    "date": "2026-12-11",
