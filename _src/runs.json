@@ -490,5 +490,17 @@
   "linkedin_post": true,
   "drive_copy": true,
   "note": "Substitute for the empty 2026-12-09 slot (Q4 checklist was pulled forward to 12-08). W-9 fields, owner on line 1 for disregarded LLC, give to requester not IRS (Form W-9 Rev. 3-2024); 24% backup withholding, liability for uncollected amount, electronic W-9 with e-signature, TIN Matching (W-9 requester instructions); 24% triggers (IRS Topic 307, updated 24-Sep-2026); $2,000 threshold, corporations generally exempt except attorneys, card payments on 1099-K, personal payments excluded (1099-MISC/NEC instructions Rev. 12-2026); Feb 1 2027 1099-NEC date (Pub 509 2027); CA DE 542 $600 and 20 days (EDD) confirmed this run. Removed: a partnership row in the who-needs-a-1099 table and an 'e-Services' detail, neither stated on pages fetched. live_verified false: the proxy refuses fetches of bookbytellc.com."
+ },
+ {
+  "date": "2026-12-10",
+  "at": "2026-12-10T05:52:00-08:00",
+  "result": "published",
+  "path": "/ai-accounting/quickbooks-ai-bank-matching-reconcile/",
+  "facts_checked": 12,
+  "removed": 1,
+  "live_verified": false,
+  "linkedin_post": true,
+  "drive_copy": true,
+  "note": "AI suggestions on all QBO plans, partial/combined matches, green/blue match badges, low-confidence hidden, Review Signals, missing-match warnings, Ready to post on Essentials/Plus/Advanced (Intuit help pages updated 10/11 and 11/4/2026); Posted-tab Undo and reconciled-transaction warning (updated 8/3/2026); reconcile steps, $0.00 difference, adjusting entry on accept (updated 8/5/2026); 'Intuit Intelligence can make mistakes' (Nov 2026 update). Removed: the Nov update's 'flags discrepancies' feature as a step, because no help page describes it yet (mentioned only as announced). live_verified false: the proxy refuses fetches of bookbytellc.com."
  }
 ]
