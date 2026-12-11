@@ -2924,4 +2924,74 @@ Here is List A (bank statement) and List B (posted QuickBooks transactions) for 
   ("Intuit: Reconcile an account in QuickBooks Online","https://quickbooks.intuit.com/learn-support/en-us/help-article/statement-reconciliation/reconcile-account-quickbooks-online/L3XzsllsK_US_en_US"),
   ("Intuit: What's new in QuickBooks Online, November 2026","https://quickbooks.intuit.com/r/product-update/whats-new-quickbooks-online-november-2026/")],
  "quickbooks-ai-bank-matching-reconcile"),
+article("/ai-accounting/ai-for-contractors-job-costing/","/ai-accounting/","AI for Accounting",
+ "AI for contractors: job costing and materials tracking",
+ "AI for contractors: job costing and materials tracking",
+ "AI for contractors: tag every material, labor and sub cost to a job, compare each job to its bid, and check the numbers against your receipts.",
+ "2026-12-11",
+ "You finished the kitchen remodel and got paid. But did you make money on it? The lumber yard receipts are in the truck, and half the card charges just say &ldquo;Home Depot.&rdquo;",
+ '''<div class="callout"><b>Quick answer.</b> Job costing means tagging every cost (materials, subcontractors, labor, permits, equipment) to the job it belongs to, then comparing each job&rsquo;s total to what you bid. AI speeds up the tagging: give it your transactions and a job list, and it suggests a job for each line and flags the ones it can&rsquo;t place. You confirm each one against the receipt, then check that job totals add back to your books.</div>
+
+<h2>You don&rsquo;t know which jobs make money</h2>
+<p>Your bank balance tells you if the month was good. It doesn&rsquo;t tell you that the deck job lost money while the bathroom carried you. So you keep bidding the losers the same way.</p>
+<p><b>Profit per job is the number that changes your next bid.</b></p>
+
+<h2>And materials go missing on paper</h2>
+<p>One supply run covers three jobs. Leftover tile goes into the next job. A return shows up as a credit two weeks later. By month-end, nobody can say which job used what.</p>
+
+<h2>What untracked job costs cost you</h2>
+<ul>
+<li><b>Underpriced bids.</b> Without actuals, you bid from memory.</li>
+<li><b>Weak records.</b> The IRS says supporting documents for business expenses include canceled checks, account statements, credit card slips and invoices, and sometimes it takes more than one to support a single expense.</li>
+<li><b>1099 surprises.</b> For payments made after 2025, you generally file Form 1099-NEC for each subcontractor you paid $2,000 or more. Parts or materials count in that amount when they&rsquo;re incidental to the service.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>Every Friday, you spend fifteen minutes with your week&rsquo;s transactions and an AI chat. Every line gets a job code. When a job closes, you see bid, actual and margin on one row. <b>Your next bid starts from real numbers.</b></p>
+
+<h2>Set up job costing for contractors in 3 pieces</h2>
+<ol>
+<li><b>A job list.</b> One short code per job (for example J-104 Ortiz bath) plus &ldquo;Shop&rdquo; for overhead like tools, insurance and the truck.</li>
+<li><b>Cost types.</b> Materials, Subcontractors, Labor, Permits and fees, Equipment rental. Keep it to five or six.</li>
+<li><b>A rule for receipts.</b> Write the job code on the receipt or in the photo name the day you buy. Our <a href="/ai-accounting/ai-receipt-scanning/">AI receipt scanning guide</a> shows how to capture them.</li>
+</ol>
+<p>Keep business purchases on a business account or card. The IRS recommends a separate business account used only for business, and it makes tagging far easier. See <a href="/ai-accounting/separate-business-personal-expenses-ai/">separating business and personal expenses with AI</a>.</p>
+
+<h2>The Friday tag-up: job costing with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. Use client labels, not names and addresses; see our <a href="/ai-accounting/financial-data-safety-ai/">data safety guide</a>.</p>
+
+<div class="callout"><b>Prompt 1: tag the week.</b><br>
+Here is my job list: [codes and one-line descriptions, plus &ldquo;Shop&rdquo; for overhead]. Here are my cost types: Materials, Subcontractors, Labor, Permits and fees, Equipment rental. Here are this week&rsquo;s business transactions: date, payee, amount, memo, and any job code I wrote on the receipt. Give each line a job code and a cost type. If a receipt code exists, use it. If a line could belong to more than one job, or I gave no code and the memo doesn&rsquo;t say, mark it UNSURE and say why. Don&rsquo;t guess. List returns and credits separately with the job they should reduce.</div>
+
+<div class="callout"><b>Prompt 2: job report.</b><br>
+Here are all tagged costs for job [code] and the bid: [bid amount, by cost type if you have it]. Total actual costs by cost type. Compare each to the bid in dollars and percent. Then show bid price minus total cost as gross margin. List the three largest overruns. Show every formula.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A two-person remodeling crew closes job J-104, a bathroom.<br>
+<b>Bid price:</b> $18,500. <b>Bid costs:</b> materials $5,200, tile sub $3,000, permits $450.<br>
+<b>Actual:</b> materials $6,180 (one $410 supply run was split across J-104 and J-106 after checking the receipt), tile sub $3,000, permits $450, dumpster rental $395.<br>
+<b>Total cost:</b> $10,025. <b>Gross margin before the crew&rsquo;s own labor:</b> $18,500 &minus; $10,025 = $8,475.<br>
+<b>Flag:</b> materials ran $980 over bid, mostly tile waste. Next bath bid adds a waste allowance.</div>
+
+<h2>How to check your job costs</h2>
+<ol>
+<li><b>Tie out to the books.</b> All job totals plus Shop should equal total expenses for the period. If not, something is untagged or double-tagged.</li>
+<li><b>Check every UNSURE line</b> against the receipt or invoice. Split mixed receipts by line item.</li>
+<li><b>Apply returns</b> to the job that bought the item.</li>
+<li><b>Spot-check one job by hand</b> each month. The AI&rsquo;s total should match to the cent.</li>
+<li><b>Track subcontractor totals for the year.</b> Anyone over $2,000 for services needs a 1099-NEC, so collect W-9s early. See <a href="/deductions/collect-w9-contractors-ai/">collecting W-9s with AI</a>.</li>
+</ol>
+<p><b>AI suggests the tags. Your receipts decide them.</b> Keep the receipts and invoices behind each job until the period of limitations for that return runs out, generally 3 years, per IRS Publication 583.</p>
+
+<h2>What AI can&rsquo;t do for job costing</h2>
+<p>It can&rsquo;t see which job a can of paint went into. It doesn&rsquo;t know your labor hours unless you give them. And it doesn&rsquo;t decide how to treat leftover stock on your tax return; ask your preparer about that.</p>
+
+<div class="callout"><b>State note.</b> Sales tax on construction materials, and contractor licensing rules, vary by state. California, for example, has its own rules for contractors. Check your state tax agency and licensing board before you change how you price materials.</div>
+
+<h2>Start with your next job</h2>
+<p>Pick one open job, give it a code, and tag this week&rsquo;s costs. Then see the bigger picture with our guide to <a href="/ai-accounting/read-profit-and-loss-with-ai/">reading your profit and loss with AI</a>. Rather have it tracked for you every month?</p>''',
+ "Want every job cost tagged and every account reconciled each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: What kind of records should I keep","https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep"),
+  ("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583"),
+  ("IRS: Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026)","https://www.irs.gov/pub/irs-pdf/i1099mec.pdf")],
+ "ai-for-contractors-job-costing"),
 ]
