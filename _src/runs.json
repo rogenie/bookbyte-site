@@ -502,5 +502,17 @@
   "linkedin_post": true,
   "drive_copy": true,
   "note": "AI suggestions on all QBO plans, partial/combined matches, green/blue match badges, low-confidence hidden, Review Signals, missing-match warnings, Ready to post on Essentials/Plus/Advanced (Intuit help pages updated 10/11 and 11/4/2026); Posted-tab Undo and reconciled-transaction warning (updated 8/3/2026); reconcile steps, $0.00 difference, adjusting entry on accept (updated 8/5/2026); 'Intuit Intelligence can make mistakes' (Nov 2026 update). Removed: the Nov update's 'flags discrepancies' feature as a step, because no help page describes it yet (mentioned only as announced). live_verified false: the proxy refuses fetches of bookbytellc.com."
+ },
+ {
+  "date": "2026-12-11",
+  "at": "2026-12-11T05:51:00-08:00",
+  "result": "published",
+  "path": "/ai-accounting/ai-for-contractors-job-costing/",
+  "facts_checked": 7,
+  "removed": 0,
+  "live_verified": false,
+  "linkedin_post": true,
+  "drive_copy": true,
+  "note": "Supporting documents for expenses and that one expense may need several documents (IRS What kind of records should I keep, updated 03-Aug-2026); separate business account, keep records until the period of limitations runs out (generally 3 years), computerized records allowed (Pub 583, 12/2024); 1099-NEC $2,000 for payments after 2025 and incidental parts/materials included in box 1a (1099-MISC/NEC instructions Rev. 12-2026) confirmed this run. live_verified false: the proxy refuses fetches of bookbytellc.com."
  }
 ]
