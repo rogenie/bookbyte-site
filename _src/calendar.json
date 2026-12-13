@@ -537,6 +537,28 @@
    "status": "todo"
   },
   {
+   "date": "2026-12-24",
+   "hub": "ai-accounting",
+   "path": "/ai-accounting/quickbooks-in-claude-categorize-reconcile/",
+   "title": "QuickBooks in Claude: categorize and reconcile safely",
+   "status": "todo",
+   "kind": "ai-update",
+   "brief": {
+    "news": "Intuit QuickBooks in Claude became generally available on Dec 8, 2026 (US, Claude plugins): Claude can categorize transactions in bulk, match bank activity, reconcile accounts and manage bills in QuickBooks Online, showing each change for approval before it posts, with a change log in QuickBooks.",
+    "source": "https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/",
+    "source_date": "2026-12-08",
+    "who": "US QuickBooks Online users (not Desktop) on any Claude plan, free or paid. Works with the QuickBooks Free plan (no monthly fee, one bank account; https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/) and paid plans; features vary by QuickBooks plan. Also listed in the Claude changelog, Dec 8 (https://claude.com/changelog). The older connector retires in early 2027.",
+    "task": "Categorizing a month of bank transactions and reconciling the bank account.",
+    "angle": "What's new since the Nov 10 invoices guide: categorizing and reconciling through Claude. Teach a prompt that asks Claude to propose categories for one month and list anything it is unsure about, then approve changes in small batches (never bulk-approve blind). Made-up example of 10 transactions with 2 wrong suggestions caught. Check: run the reconciliation so the ending balance matches the bank statement, review the QuickBooks change log, and leave closed periods closed. Note the Free plan's one-bank-account limit and that it gives no tax advice.",
+    "cta": "monthly-books",
+    "links": [
+     "/ai-accounting/quickbooks-chatgpt-claude-invoices/",
+     "/ai-accounting/quickbooks-ai-bank-matching-reconcile/",
+     "/ai-accounting/quickbooks-ai-banking-suggestions/"
+    ]
+   }
+  },
+  {
    "date": "2026-12-25",
    "hub": "ai-accounting",
    "path": "/ai-accounting/ai-duplicate-charges-subscriptions/",
