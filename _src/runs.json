@@ -514,5 +514,17 @@
   "linkedin_post": true,
   "drive_copy": true,
   "note": "Supporting documents for expenses and that one expense may need several documents (IRS What kind of records should I keep, updated 03-Aug-2026); separate business account, keep records until the period of limitations runs out (generally 3 years), computerized records allowed (Pub 583, 12/2024); 1099-NEC $2,000 for payments after 2025 and incidental parts/materials included in box 1a (1099-MISC/NEC instructions Rev. 12-2026) confirmed this run. live_verified false: the proxy refuses fetches of bookbytellc.com."
+ },
+ {
+  "date": "2026-12-14",
+  "at": "2026-12-14T05:52:00-08:00",
+  "result": "published",
+  "path": "/ai-accounting/ai-for-real-estate-agents/",
+  "facts_checked": 7,
+  "removed": 1,
+  "live_verified": false,
+  "linkedin_post": true,
+  "drive_copy": true,
+  "note": "Statutory nonemployee conditions for licensed agents (IRS real estate tax tips, updated 19-Nov-2026; Statutory nonemployees, 27-Nov-2026); Schedule C line 1 includes 1099-NEC amounts with a statement if 1099 total is higher, business licenses on the taxes and licenses line, 2026 mileage rates (2026 Schedule C instructions; IRS standard mileage rates page) confirmed this run. Removed after publish: a claim that 'many brokerages' report gross commission (no official source); reworded as a conditional. live_verified false: the proxy refuses fetches of bookbytellc.com."
  }
 ]
