@@ -2994,4 +2994,77 @@ Here are all tagged costs for job [code] and the bid: [bid amount, by cost type 
   ("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583"),
   ("IRS: Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026)","https://www.irs.gov/pub/irs-pdf/i1099mec.pdf")],
  "ai-for-contractors-job-costing"),
+article("/ai-accounting/ai-for-real-estate-agents/","/ai-accounting/","AI for Accounting",
+ "AI for real estate agents: commissions and expenses",
+ "AI for real estate agents: commissions and expenses",
+ "AI for real estate agents: track gross commission, splits and fees per deal, sort expenses for Schedule C, and match your totals to your 1099s.",
+ "2026-12-14",
+ "Your commission check never matches the number on the contract. Splits, desk fees, transaction fees and referral fees come out first, and you&rsquo;re left guessing what you actually earned.",
+ '''<div class="callout"><b>Quick answer.</b> Real estate agents can use AI to turn closing statements and brokerage settlement sheets into a deal log: gross commission, your split, every fee, and net paid to you. Add your expenses by category, and AI can total income and costs for the year. Then check the gross figure against the Form 1099-NEC your brokerage sends; the IRS says line 1 of Schedule C should include the amounts on your 1099-NECs.</div>
+
+<h2>You don&rsquo;t know what each deal really paid</h2>
+<p>A $12,000 commission on paper becomes a $7,900 deposit. Somewhere between the two are a split, a franchise fee, a transaction fee and an E&amp;O charge. <b>If you only track deposits, your income number is wrong.</b></p>
+
+<h2>And your expenses are everywhere</h2>
+<p>Mileage to showings, staging, signs, MLS dues, your license renewal, portal ads, client gifts. Some on a card, some deducted from a check, some paid in cash at an open house.</p>
+
+<h2>What sloppy commission records cost you</h2>
+<ul>
+<li><b>A mismatch with your 1099.</b> Many brokerages report your gross commission, before fees. If your Schedule C shows only net deposits, it won&rsquo;t match. The IRS asks for a statement explaining any difference when 1099-NEC totals are higher than line 1.</li>
+<li><b>Missed deductions.</b> Fees the brokerage withheld are real business costs, but only if you record them.</li>
+<li><b>Self-employment status.</b> The IRS treats licensed real estate agents as self-employed for federal tax purposes when substantially all their pay is tied to sales, not hours, and a written contract says they won&rsquo;t be treated as employees. That means no withholding: you plan for tax yourself.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>Every closing, you drop the settlement sheet into a chat and get one clean row: deal, gross, split, fees, net. In January, your gross matches your 1099s, your fees sit in their own category, and your mileage log is done. <b>Tax prep takes an afternoon.</b></p>
+
+<h2>The deal log: commission tracking for real estate agents with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. Strip client names and property addresses first; a deal number is enough. Our <a href="/ai-accounting/financial-data-safety-ai/">data safety guide</a> shows what to remove.</p>
+<ol>
+<li><b>Gather</b> each closing&rsquo;s brokerage settlement or commission statement.</li>
+<li><b>Run Prompt 1</b> on each one, and paste the row into a yearly sheet.</li>
+<li><b>Each month,</b> run Prompt 2 on your business card and bank transactions.</li>
+<li><b>In January,</b> compare your gross total to each 1099-NEC you receive.</li>
+</ol>
+
+<div class="callout"><b>Prompt 1: one row per deal.</b><br>
+Here is a commission statement from my brokerage, with names and addresses removed: [paste text]. Make one table row with: Deal ID, Closing date, Side (buyer/listing), Gross commission to me before any split, Brokerage split, Each fee withheld (name and amount), Referral fee paid, Net paid to me. Check that gross minus split minus fees minus referral equals net. If it doesn&rsquo;t, say so and show the gap. Don&rsquo;t guess missing amounts.</div>
+
+<div class="callout"><b>Prompt 2: sort the month&rsquo;s expenses.</b><br>
+Sort these business transactions into: Advertising and marketing, Car and truck, Licenses and dues, MLS and association fees, Office and software, Supplies, Client gifts, Brokerage fees, Other. Mark anything that could be personal as REVIEW. Total each category. Show your work.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A solo buyer&rsquo;s agent runs Prompt 1 on one closing.<br>
+<b>Gross commission:</b> $12,000. <b>Brokerage split (30%):</b> $3,600. <b>Transaction fee:</b> $395. <b>E&amp;O fee:</b> $105.<br>
+<b>Net:</b> $12,000 &minus; $3,600 &minus; $395 &minus; $105 = $7,900, which matches the deposit.<br>
+<b>Bookkeeping:</b> $12,000 goes to income. The $3,600 split and $500 in fees go to their own expense lines (ask your preparer how to present the split).</div>
+
+<h2>Which real estate agent expenses go where?</h2>
+<table>
+<tr><th>Expense</th><th>Note (2026 Schedule C instructions)</th></tr>
+<tr><td>Driving to showings and closings</td><td>Standard mileage rate or actual costs. 2026 rate: 72.5 cents per mile January 1 to June 30, 76 cents July 1 to December 31.</td></tr>
+<tr><td>License renewal and regulatory fees</td><td>Business licenses and regulatory fees paid each year to state or local governments go on the taxes and licenses line.</td></tr>
+<tr><td>Signs, ads, portal leads</td><td>Advertising.</td></tr>
+<tr><td>Fees your brokerage withheld</td><td>Record them as expenses so gross income can match your 1099.</td></tr>
+</table>
+<p>For the full mileage method, see our <a href="/ai-accounting/ai-mileage-logs/">AI mileage log guide</a>. Rules for client gifts and meals are narrower; see the <a href="/deductions/business-meal-deduction-ai/">business meal guide</a>.</p>
+
+<h2>How to check your numbers</h2>
+<ol>
+<li><b>Every deal row balances:</b> gross minus split, fees and referrals equals the deposit in your bank.</li>
+<li><b>Gross ties to your 1099s.</b> Add your gross by brokerage. If a 1099-NEC is higher than your total, find the deal you missed or write down why.</li>
+<li><b>Fees aren&rsquo;t counted twice.</b> A fee withheld from a check shouldn&rsquo;t also appear as a card charge.</li>
+<li><b>Keep the statements.</b> The settlement sheet is your source document; the AI table is a summary.</li>
+</ol>
+<p><b>AI does the arithmetic and sorting. The statements are the proof.</b></p>
+
+<div class="callout"><b>State note.</b> States license agents and may tax income differently. California, for example, has its own income tax and estimated payments. Check your state tax agency, and see our <a href="/estimated-taxes/quarterly-estimated-taxes-california/">California estimated tax guide</a>.</div>
+
+<h2>Log your next closing</h2>
+<p>Start with your most recent deal and build the row. Then plan the tax side with <a href="/ai-accounting/estimate-quarterly-taxes-with-ai/">estimating quarterly taxes with AI</a>. Rather have your books kept for you?</p>''',
+ "Want every commission, split and fee recorded and every account reconciled each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Licensed real estate agents, real estate tax tips","https://www.irs.gov/businesses/small-businesses-self-employed/licensed-real-estate-agents-real-estate-tax-tips"),
+  ("IRS: Statutory nonemployees","https://www.irs.gov/businesses/small-businesses-self-employed/statutory-nonemployees"),
+  ("IRS: Instructions for Schedule C (2026)","https://www.irs.gov/instructions/i1040sc"),
+  ("IRS: Standard mileage rates","https://www.irs.gov/tax-professionals/standard-mileage-rates")],
+ "ai-for-real-estate-agents"),
 ]
