@@ -526,5 +526,17 @@
   "linkedin_post": true,
   "drive_copy": true,
   "note": "Statutory nonemployee conditions for licensed agents (IRS real estate tax tips, updated 19-Nov-2026; Statutory nonemployees, 27-Nov-2026); Schedule C line 1 includes 1099-NEC amounts with a statement if 1099 total is higher, business licenses on the taxes and licenses line, 2026 mileage rates (2026 Schedule C instructions; IRS standard mileage rates page) confirmed this run. Removed after publish: a claim that 'many brokerages' report gross commission (no official source); reworded as a conditional. live_verified false: the proxy refuses fetches of bookbytellc.com."
+ },
+ {
+  "date": "2026-12-15",
+  "at": "2026-12-15T05:52:00-08:00",
+  "result": "published",
+  "path": "/ai-accounting/excel-formula-errors-copilot-fix/",
+  "facts_checked": 11,
+  "removed": 1,
+  "live_verified": false,
+  "linkedin_post": true,
+  "drive_copy": true,
+  "note": "Error cards rolling out to Excel for Windows 2611 (Build 16.0.20625.20000)+, already on web, Show Calculation Steps, 'Fix this error' for supported errors (Microsoft Excel blog Nov 24, updated Nov 25); Copilot in Excel plan list and Automatic calculation requirement (Copilot in Excel FAQ, updated Dec 9); Convert to Number and VALUE (support page updated Nov 26); #REF! causes and range fix (Nov 26); #N/A causes, TRIM, exact match, IFERROR hides all errors (Nov 26) confirmed this run. Removed before publish: a line saying the Copilot FAQ warns AI output can be wrong (not on the fetched page). live_verified false: the proxy refuses fetches of bookbytellc.com."
  }
 ]
