@@ -492,14 +492,14 @@ article("/ai-accounting/ai-bank-reconciliation/","/ai-accounting/","AI for Accou
  "AI reconciliation in plain English: free prompts to match your bank statement to your books, find missing and duplicate lines, and check the result.",
  "2026-10-28",
  "Your bank says one number. Your books say another. You scroll both lists line by line, trying to spot the $43.17 that doesn&rsquo;t match, and an hour later you still can&rsquo;t find it.",
- '''<div class="callout"><b>Quick answer:</b> AI reconciliation means using an AI chat such as ChatGPT, Claude or Gemini to match each line on your bank statement to a line in your books and explain whatever is left over, while your bookkeeping software, not the AI, confirms that the balances agree. Export both lists for the same month, remove account numbers, run the two prompts below, fix the leftovers in your software, and finish the reconciliation there.</div>
+ '''<div class="callout"><b>Quick answer:</b> AI reconciliation means using an AI chat such as ChatGPT, Claude or Gemini to match each line on your bank statement to a line in your books and explain whatever is left over, while your bookkeeping software, not the AI, confirms that the balances agree. Export both lists for the same month as CSV files, remove account numbers, upload them, run the two prompts below, fix the leftovers in your software, and finish the reconciliation there.</div>
 
 <h2>You can&rsquo;t find why the balances don&rsquo;t match</h2>
 <p>Two lists, a few hundred lines each, and a gap you can&rsquo;t explain. Is it a missing entry? A typo? A charge you recorded twice?</p>
 <p><b>A gap of a few dollars can hide several errors that partly cancel out.</b> That&rsquo;s why eyeballing totals rarely finds it.</p>
 
 <h2>And you&rsquo;re not sure AI can be trusted with numbers</h2>
-<p>You&rsquo;ve heard AI can read a bank statement in seconds. You&rsquo;ve also seen it add a column wrong with full confidence. So you don&rsquo;t know whether it saves you an hour or adds a new mistake.</p>
+<p>You&rsquo;ve heard AI can read a bank statement in seconds. You&rsquo;ve also seen it add a column wrong with full confidence.</p>
 <p>Both are true. The method below uses AI only for the part it&rsquo;s good at.</p>
 
 <h2>What skipping reconciliation costs you</h2>
@@ -507,7 +507,7 @@ article("/ai-accounting/ai-bank-reconciliation/","/ai-accounting/","AI for Accou
 <li><b>Errors stay in your books.</b> The IRS describes reconciling as the way to confirm your balance, make sure bank charges are recorded, and correct mistakes. Skip it, and missing or doubled lines flow into your profit.</li>
 <li><b>Your tax return starts from wrong numbers.</b> A duplicated expense lowers your profit on paper. A missed deposit raises it. Either way, the return doesn&rsquo;t match reality.</li>
 <li><b>A bank line doesn&rsquo;t prove the deduction.</b> The IRS says proof of payment alone doesn&rsquo;t show you&rsquo;re entitled to a deduction. You still need the invoice or receipt behind it.</li>
-<li><b>Months pile up.</b> One month takes minutes. Six months of unreconciled accounts take days, and old charges are harder to remember.</li>
+<li><b>Months pile up.</b> One month takes minutes. Six months take days.</li>
 </ul>
 
 <h2>Picture month-end in 20 minutes</h2>
@@ -524,10 +524,11 @@ article("/ai-accounting/ai-bank-reconciliation/","/ai-accounting/","AI for Accou
 <p>Everything else, such as a missing entry, a duplicate or a wrong amount, is an error to fix. <b>AI bank reconciliation is about sorting every difference into one of those two groups.</b></p>
 
 <h2>The match-and-explain method for AI bank reconciliation</h2>
-<p>These prompts work in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical: if you can download a file and paste text, you can do this.</p>
+<p>These prompts work in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical: if you can download a file and attach it to a chat, you can do this.</p>
 <ol>
-<li><b>Export two files for the same month.</b> From your bank, download the statement as a CSV or spreadsheet. From your bookkeeping software or spreadsheet, export every entry for that account and month.</li>
-<li><b>Remove sensitive details.</b> Delete full account and card numbers, and keep only date, description and amount. Our <a href="/ai-accounting/financial-data-safety-ai/">data safety guide</a> covers the rest.</li>
+<li><b>Export two files for the same month.</b> From your bank, download the transactions as a CSV or spreadsheet. From your bookkeeping software or spreadsheet, export every entry for that account and month. <b>Use CSV, not the PDF statement, when you can.</b> A PDF table is easier for AI to misread.</li>
+<li><b>Remove sensitive details.</b> Delete full account and card numbers; keep only date, description and amount. Messy dates or amounts? See <a href="/ai-accounting/excel-copilot-clean-data-bank-exports/">how to clean bank exports</a>. Our <a href="/ai-accounting/financial-data-safety-ai/">data safety guide</a> covers what to check before you upload.</li>
+<li><b>Upload both files</b> instead of pasting. Most AI chat tools now accept CSV and Excel files and can run code on them (ChatGPT, for example, runs Python on uploaded spreadsheets). Code counts rows exactly; a typed reply may not.</li>
 <li><b>Run Prompt 1</b> to pair the lines.</li>
 <li><b>Run Prompt 2</b> to sort what&rsquo;s left over.</li>
 <li><b>Fix the errors in your books,</b> not in the chat.</li>
@@ -535,7 +536,7 @@ article("/ai-accounting/ai-bank-reconciliation/","/ai-accounting/","AI for Accou
 </ol>
 
 <h3>Prompt 1: match the lines</h3>
-<div class="callout"><b>Prompt you can copy:</b><br>&ldquo;I&rsquo;m reconciling one bank account for [month]. List A is the bank statement. List B is my book entries. Match each line in A to one line in B with the same amount and a date within 5 days. Return three tables: matched pairs; lines only in A; lines only in B. Keep every row. Don&rsquo;t merge, round, total or add anything. If two lines could match, put both in a fourth table called &lsquo;unsure&rsquo;. List A: [paste]. List B: [paste].&rdquo;</div>
+<div class="callout"><b>Prompt you can copy:</b><br>&ldquo;I&rsquo;m reconciling one bank account for [month]. List A is the bank statement. List B is my book entries. Match each line in A to one line in B with the same amount and a date within 5 days. Return three tables: matched pairs; lines only in A; lines only in B. Keep every row. Don&rsquo;t merge, round, total or add anything. If two lines could match, put both in a fourth table called &lsquo;unsure&rsquo;. If you can run code on the files, use it for the matching, and tell me how many rows each list and each table has. List A: [attached file or paste]. List B: [attached file or paste].&rdquo;</div>
 
 <h3>Prompt 2: explain the leftovers</h3>
 <div class="callout"><b>Prompt you can copy:</b><br>&ldquo;For each line that only appears in one list, suggest the most likely reason: bank fee not yet recorded, deposit after the statement date, check not yet cleared, missing from my books, possible duplicate, or amount typo (same vendor, different amount). Give one line of reasoning each. Mark anything you&rsquo;re unsure about as &lsquo;needs review&rsquo;. Don&rsquo;t calculate balances.&rdquo;</div>
@@ -550,7 +551,7 @@ Sep 28 &middot; CHECK 1042 &middot; $400.00 &rarr; only in books &middot; &ldquo
 
 <h2>How do you check an AI bank reconciliation?</h2>
 <ol>
-<li><b>Count the rows.</b> Matched pairs plus leftovers must equal the number of lines in each list. A missing row is a missing transaction.</li>
+<li><b>Count the rows.</b> Matched pairs plus leftovers must equal the number of lines in each list. Compare the AI&rsquo;s counts with the row count in your own spreadsheet. <b>A missing row is a missing transaction.</b></li>
 <li><b>Spot-check five matched pairs</b> against the statement, including the largest one.</li>
 <li><b>Confirm every &ldquo;unsure&rdquo; and &ldquo;needs review&rdquo; line</b> yourself, with the receipt or invoice in hand.</li>
 <li><b>Let your software do the final math.</b> Following the IRS steps, the adjusted bank balance must equal your adjusted book balance. <b>If the software doesn&rsquo;t tie out, you&rsquo;re not done, whatever the chat said.</b></li>
@@ -559,12 +560,20 @@ Sep 28 &middot; CHECK 1042 &middot; $400.00 &rarr; only in books &middot; &ldquo
 
 <h2>What AI can&rsquo;t do in bank reconciliation</h2>
 <ul>
-<li><b>It can&rsquo;t see your bank.</b> It only knows what you paste. A wrong export means a wrong answer.</li>
-<li><b>It can&rsquo;t sign off.</b> Reconciling is done when your books and the statement agree in your software, not when a chat says so.</li>
+<li><b>It can&rsquo;t see your bank.</b> It only knows what you upload. A wrong export means a wrong answer.</li>
+<li><b>It can&rsquo;t sign off.</b> You&rsquo;re done when your software ties out, not when a chat says so.</li>
 <li><b>It can&rsquo;t tell you why you spent money.</b> A match proves a charge happened, not that it was a business expense.</li>
-<li><b>It can be confidently wrong.</b> Two $15 charges in one month may be a duplicate, or two real purchases. Only the statement and receipts settle it.</li>
+<li><b>It can be confidently wrong.</b> Two $15 charges may be a duplicate or two real purchases. Only the statement and receipts settle it.</li>
 </ul>
-<p>Using QuickBooks? Its banking page can match transactions for you; see <a href="/ai-accounting/quickbooks-ai-banking-suggestions/">how to review QuickBooks AI banking suggestions</a>. Still sorting categories first? Start with our <a href="/ai-accounting/ai-prompts-categorize-transactions/">AI prompts to categorize transactions</a>, then come back here. For the whole monthly routine, read <a href="/ai-accounting/how-to-use-ai-for-bookkeeping/">how to use AI for bookkeeping</a>.</p>
+<h2>What about the AI inside your bookkeeping software?</h2>
+<p>Bookkeeping software now does some of this matching on its own. As of December 15, 2026, per Intuit&rsquo;s help pages, QuickBooks Online:</p>
+<ul>
+<li><b>Suggests matches and categories</b> for downloaded bank transactions on all plans, with green (high) or blue (medium) confidence badges. You review and post each one.</li>
+<li><b>Groups confident transactions under &ldquo;Ready to post&rdquo;</b> on Essentials, Plus and Advanced, so you can post them together after a look.</li>
+<li><b>Flags possible issues during reconciliation</b> and explains how to fix them, on Plus and Advanced.</li>
+</ul>
+<p><b>None of it reconciles the account for you.</b> A wrong match still throws the reconciliation off; see <a href="/ai-accounting/quickbooks-ai-bank-matching-reconcile/">how to check QuickBooks AI bank matching before you reconcile</a>. The two prompts above still help when your software can&rsquo;t explain a difference, or your books live in a spreadsheet.</p>
+<p>Reconciling a card too? Use our <a href="/ai-accounting/credit-card-reconciliation-ai/">AI credit card reconciliation guide</a>. Still sorting categories first? Start with our <a href="/ai-accounting/ai-prompts-categorize-transactions/">AI prompts to categorize transactions</a>, then come back here. For the whole monthly routine, read <a href="/ai-accounting/how-to-use-ai-for-bookkeeping/">how to use AI for bookkeeping</a>.</p>
 <h2>AI reconciliation FAQ</h2>
 <dl class="faq">
 <dt>Can AI reconcile my bank account by itself?</dt>
@@ -574,15 +583,17 @@ Sep 28 &middot; CHECK 1042 &middot; $400.00 &rarr; only in books &middot; &ldquo
 <dt>How often should I reconcile my bank account?</dt>
 <dd>Every month. The IRS recommends reconciling your checking account each month.</dd>
 <dt>Does QuickBooks Online use AI for reconciliation?</dt>
-<dd>QuickBooks Online&rsquo;s banking page uses AI suggestions to match and categorize downloaded transactions, which you still review and accept. See <a href="/ai-accounting/quickbooks-ai-banking-suggestions/">how to review QuickBooks AI banking suggestions</a>.</dd>
+<dd>Partly. QuickBooks Online suggests matches and categories for downloaded transactions, and on Plus and Advanced its Accounting AI flags possible issues during reconciliation. You still review each suggestion and finish the reconciliation yourself. See <a href="/ai-accounting/quickbooks-ai-banking-suggestions/">how to review QuickBooks AI banking suggestions</a>.</dd>
 <dt>Does this work for a credit card account?</dt>
-<dd>Yes. Use the card statement as List A and your card entries as List B, and run the same two prompts. Check refunds and the payments you made to the card closely, since they are easy to leave out of the books.</dd>
+<dd>Yes. Use the card statement as List A and your card entries as List B, and run the same two prompts. Check refunds and the payments you made to the card closely, since they are easy to leave out of the books. Our <a href="/ai-accounting/credit-card-reconciliation-ai/">AI credit card reconciliation guide</a> walks through it.</dd>
 </dl>
 <p>Rather have someone else tie out every account each month?</p>''',
  'Want reconciliation done for you? At <a href="CTAURL">Computatio</a>, AI does the matching and an accountant reviews and reconciles every account each month. Monthly Books is $500 a month.',
  [("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583"),
   ("IRS: How long should I keep records?","https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records"),
-  ("Intuit QuickBooks: How AI suggestions help match and categorize bank transactions","https://quickbooks.intuit.com/learn-support/en-us/help-article/bank-transactions/ai-suggestions-help-match-categorize-bank/L8FHOh4AD_US_en_US")],
+  ("Intuit QuickBooks: How AI suggestions help match and categorize bank transactions","https://quickbooks.intuit.com/learn-support/en-us/help-article/bank-transactions/ai-suggestions-help-match-categorize-bank/L8FHOh4AD_US_en_US"),
+  ("Intuit QuickBooks: Learn about Accounting Agent features","https://quickbooks.intuit.com/learn-support/en-us/help-article/bank-transactions/accounting-agent-features/L6pl9rv94_US_en_US"),
+  ("OpenAI: Data analysis with ChatGPT","https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt")],
  "ai-bank-reconciliation"),
 article("/ai-accounting/irs-iris-1099-e-filing-fire-retiring/","/ai-accounting/","AI for Accounting",
  "IRS FIRE is closing: e-file 1099s with IRIS instead",
