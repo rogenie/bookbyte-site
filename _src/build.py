@@ -94,7 +94,7 @@ def card_list(arts):
 # Guides revised after publishing: path -> date of the substantive update.
 # Shown as "Updated <date>" in the byline and used as dateModified.
 UPDATED = {
-    "/ai-accounting/ai-bank-reconciliation/": "2026-11-17",
+    "/ai-accounting/ai-bank-reconciliation/": "2026-12-15",
     "/ai-accounting/google-sheets-canvas-cash-flow-planner/": "2026-11-17",
 }
 
