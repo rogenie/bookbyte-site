@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Excel formula errors in your books: fix them with Copilot</title>
+<meta name="description" content="Excel formula errors like #REF!, #N/A and text-stored amounts in your bookkeeping sheet: fix them with error cards and Copilot, then check totals.">
+<link rel="canonical" href="https://bookbytellc.com/ai-accounting/excel-formula-errors-copilot-fix/">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="BookByte">
+<meta property="og:title" content="Excel formula errors in your books: fix them with Copilot">
+<meta property="og:description" content="Excel formula errors like #REF!, #N/A and text-stored amounts in your bookkeeping sheet: fix them with error cards and Copilot, then check totals.">
+<meta property="og:url" content="https://bookbytellc.com/ai-accounting/excel-formula-errors-copilot-fix/">
+<meta property="og:image" content="https://bookbytellc.com/assets/og/excel-formula-errors-copilot-fix.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Excel formula errors in your books: fix them with Copilot">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Excel formula errors in your books: fix them with Copilot">
+<meta name="twitter:description" content="Excel formula errors like #REF!, #N/A and text-stored amounts in your bookkeeping sheet: fix them with error cards and Copilot, then check totals.">
+<meta name="twitter:image" content="https://bookbytellc.com/assets/og/excel-formula-errors-copilot-fix.png">
+<meta name="theme-color" content="#111111">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/style.css">
+<link rel="alternate" type="application/rss+xml" title="BookByte" href="/feed.xml">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bookbytellc.com/"}, {"@type": "ListItem", "position": 2, "name": "AI for Accounting", "item": "https://bookbytellc.com/ai-accounting/"}, {"@type": "ListItem", "position": 3, "name": "Excel formula errors in your books: fix them with Copilot", "item": "https://bookbytellc.com/ai-accounting/excel-formula-errors-copilot-fix/"}]}, {"@context": "https://schema.org", "@type": "Article", "headline": "Excel formula errors in your books: fix them with Copilot", "description": "Excel formula errors like #REF!, #N/A and text-stored amounts in your bookkeeping sheet: fix them with error cards and Copilot, then check totals.", "author": {"@type": "Organization", "name": "Computatio", "url": "https://computatio.io/"}, "publisher": {"@type": "Organization", "name": "BookByte"}, "datePublished": "2026-12-15", "dateModified": "2026-12-15", "mainEntityOfPage": "https://bookbytellc.com/ai-accounting/excel-formula-errors-copilot-fix/"}]</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap bar">
+<a class="brand" href="/"><img src="/assets/favicon.svg" alt="" width="32" height="32"><span>BookByte</span></a>
+<nav aria-label="Main"><a href="/bookkeeping/">Bookkeeping</a><a href="/estimated-taxes/">Estimated taxes</a><a href="/deductions/">Deductions</a><a href="/business-structure/">Business structure</a><a href="/about/">About</a><a class="ai-btn on" href="/ai-accounting/"><svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10.5l-6.3 2.2L12 19l-2.2-6.3L3.5 10.5l6.3-2.2zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z" fill="currentColor"/></svg>AI for Accounting</a></nav>
+</div></header>
+<main id="main">
+<section class="hero small"><div class="wrap narrow">
+<p class="eyebrow"><a href="/ai-accounting/" style="color:inherit;text-decoration:none">AI for Accounting</a></p>
+<h1>Excel formula errors in your books: fix them with Copilot</h1>
+<p class="lede">Your expense sheet worked last month. Today a category total shows #REF!, a lookup says #N/A, and you&rsquo;re not sure the grand total is right either.</p>
+<p class="muted" style="color:#bbb">By: Computatio &middot; Last reviewed 2026-12-15</p>
+</div></section>
+<section><div class="wrap narrow prose">
+<div class="callout"><b>Quick answer.</b> As of December 15, 2026, Excel for Windows is rolling out descriptive error cards (Version 2611, Build 16.0.20625.20000 or later); Excel for the web already had them. Hover over a cell&rsquo;s error indicator to see what went wrong and how to fix it, with Show Calculation Steps. For supported errors, &ldquo;Fix this error&rdquo; asks Copilot to repair the formula, which needs a Copilot-eligible Microsoft 365 plan. <b>After any fix, check that your category totals still add up to your bank total.</b></div>
+
+<h2>Excel formula errors break your bookkeeping sheet</h2>
+<p>You deleted an empty column, and now a SUM shows #REF!. You pasted a bank export, and a lookup returns #N/A for half the rows. The sheet you trusted has holes.</p>
+<p><b>An error you can see is the easy kind. The dangerous one is a total that&rsquo;s quietly wrong.</b></p>
+
+<h2>And the error messages don&rsquo;t say much</h2>
+<p>&ldquo;#VALUE!&rdquo; tells you something is wrong, not what. So you rewrite formulas by trial and error, and hope.</p>
+
+<h2>What broken formulas cost you</h2>
+<ul>
+<li><b>Wrong numbers on your return.</b> A category total that skipped rows flows into your profit, your estimated tax and your Schedule C.</li>
+<li><b>Hidden problems.</b> Microsoft notes that numbers stored as text can cause unexpected results, and that wrapping a lookup in IFERROR hides every error, not just the one you meant to catch.</li>
+<li><b>Lost time.</b> An hour hunting one broken reference is an hour not spent on the business.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>You hover over the error, read a plain explanation, step through the calculation, and fix it. Then you run a one-line check: categories add up to the bank total. <b>Two minutes, and you know the sheet is right.</b></p>
+
+<h2>What&rsquo;s new: Excel formula error cards and Copilot</h2>
+<table>
+<tr><th>Part</th><th>What it does</th><th>Who gets it</th></tr>
+<tr><td>Descriptive error card</td><td>Explains the error and likely causes when you hover over the error indicator</td><td>Excel for Windows Version 2611 or later (rolling out); Excel for the web</td></tr>
+<tr><td>Show Calculation Steps</td><td>Walks through how the formula evaluates</td><td>Same</td></tr>
+<tr><td>Fix this error</td><td>Asks Copilot to diagnose and repair a supported formula error</td><td>Needs Copilot in Excel: Microsoft 365 Personal or Family with an AI credits plan, Microsoft 365 Premium, or an eligible business plan</td></tr>
+</table>
+<p>Microsoft&rsquo;s post doesn&rsquo;t list which errors &ldquo;Fix this error&rdquo; supports, and Copilot editing needs Calculation Options set to Automatic.</p>
+
+<h2>Fix the 3 most common bookkeeping sheet errors</h2>
+<p>Make a copy of the workbook first, so you can compare before and after.</p>
+
+<h3>1. Amounts stored as text</h3>
+<p>A pasted bank export can bring amounts in as text. Excel usually marks them with a green triangle. Select the cells, click the error indicator, and choose <b>Convert to Number</b>. Or use =VALUE() in a helper column and paste the values back.</p>
+
+<h3>2. #REF! after deleting a column</h3>
+<p>A formula like =SUM(B2,C2,D2) turns into =SUM(B2,#REF!,C2) if you delete column C. Undo (Ctrl+Z) if you just did it. Otherwise rewrite it as a range, =SUM(B2:D2), which adjusts when columns inside it are deleted.</p>
+
+<h3>3. #N/A in a category lookup</h3>
+<p>The lookup can&rsquo;t find the value. In bookkeeping sheets the usual causes are an extra space (&ldquo;Software &rdquo;), a number stored as text, or approximate match turned on. Use TRIM, match the data types, and set exact match (FALSE in VLOOKUP).</p>
+
+<div class="callout"><b>Prompt for Copilot or any AI chat.</b><br>
+This formula in my bookkeeping sheet returns [error]: [paste formula]. The columns are: [describe]. Explain in plain words what&rsquo;s wrong. Suggest a fixed formula, and tell me exactly what it will change about the result. Don&rsquo;t wrap it in IFERROR unless I ask. Then give me one check I can run to confirm the totals are right.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A freelance photographer&rsquo;s 2026 expense sheet has 412 rows.<br>
+<b>Error 1:</b> 37 card-export amounts stored as text. After Convert to Number, the Equipment total moves from $8,940 to $11,215.<br>
+<b>Error 2:</b> the yearly total shows #REF! after a blank column was deleted. Rewritten as a range.<br>
+<b>Error 3:</b> 12 rows show #N/A in the category lookup. The category list had &ldquo;Software &rdquo; with a trailing space. TRIM fixed it.<br>
+<b>Check:</b> categories now total $48,302.55, the same as the bank and card downloads for the year.</div>
+
+<h2>How to check a fix before you trust it</h2>
+<ol>
+<li><b>Tie to the source.</b> Sum of all categories equals the total of your bank and card exports for the same dates.</li>
+<li><b>Count rows.</b> Rows in the sheet equal rows in the export. Nothing dropped.</li>
+<li><b>Hand-check one category.</b> Filter it and add it on a calculator.</li>
+<li><b>Read the new formula.</b> If Copilot&rsquo;s fix changes what the formula means (a different range, an added IFERROR), don&rsquo;t accept it until you understand why.</li>
+</ol>
+<p><b>Copilot fixes formulas. Your bank statement decides whether the number is right.</b></p>
+
+<div class="callout"><b>State note.</b> Spreadsheet fixes work the same everywhere. But if your sheet feeds a state return or state estimated payments (California has its own), recheck those figures after any fix.</div>
+
+<h2>Fix one error today</h2>
+<p>Open your sheet, find one error, and run the check. For a cleaner start next time, see <a href="/ai-accounting/excel-copilot-clean-data-bank-exports/">cleaning bank exports with Excel Copilot</a> and <a href="/ai-accounting/ai-excel-google-sheets-bookkeeping/">AI for Excel and Google Sheets bookkeeping</a>. More pitfalls in common AI bookkeeping mistakes. Rather have the books kept for you?</p>
+<div class="cta"><b>Short on time?</b> Want your books kept in proper software and reconciled every month instead of a fragile spreadsheet? <a href="https://computatio.io/?utm_source=bookbyte&amp;utm_medium=referral&amp;utm_campaign=excel-formula-errors-copilot-fix">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.</div>
+<div class="share" aria-label="Share this guide"><b>Share this guide:</b> <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbookbytellc.com%2Fai-accounting%2Fexcel-formula-errors-copilot-fix%2F" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fbookbytellc.com%2Fai-accounting%2Fexcel-formula-errors-copilot-fix%2F" target="_blank" rel="noopener">Facebook</a><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fbookbytellc.com%2Fai-accounting%2Fexcel-formula-errors-copilot-fix%2F&amp;text=Excel%20formula%20errors%20in%20your%20books%3A%20fix%20them%20with%20Copilot" target="_blank" rel="noopener">X</a><a href="mailto:?subject=Excel%20formula%20errors%20in%20your%20books%3A%20fix%20them%20with%20Copilot&amp;body=https%3A%2F%2Fbookbytellc.com%2Fai-accounting%2Fexcel-formula-errors-copilot-fix%2F">Email</a><button type="button" data-url="https://bookbytellc.com/ai-accounting/excel-formula-errors-copilot-fix/" onclick="var b=this;navigator.clipboard.writeText(b.dataset.url).then(function(){b.textContent='Link copied'},function(){prompt('Copy this link:',b.dataset.url)})">Copy link</button></div>
+<div class="callout"><b>Free download:</b> <a href="https://computatio.io/free-guide/?utm_source=bookbyte&amp;utm_medium=referral&amp;utm_campaign=excel-formula-errors-copilot-fix">47 write-offs for the self-employed</a>, a 42-page guide with the IRS rules behind each deduction. Free when you join the Computatio newsletter.</div>
+<h2>Sources</h2><ul><li><a href="https://techcommunity.microsoft.com/blog/excelblog/whats-new-in-excel-november-2026/4573867">Microsoft: What's New in Excel (November 2026)</a></li><li><a href="https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel">Microsoft: Frequently asked questions about Copilot in Excel</a></li><li><a href="https://support.microsoft.com/en-us/excel/convert-numbers-stored-as-text-to-numbers-in-excel">Microsoft: Convert numbers stored as text to numbers</a></li><li><a href="https://support.microsoft.com/en-US/Excel/how-to-correct-a-ref-error">Microsoft: How to correct a #REF! error</a></li><li><a href="https://support.microsoft.com/en-us/excel/how-to-correct-a-n-a-error">Microsoft: How to correct a #N/A error</a></li></ul>
+<p class="fine">This guide is general information, not financial, tax or legal advice for your situation. We work hard to get it right, but we can make mistakes, and rules change. Check the official sources above before you act.</p>
+</div></section>
+</main>
+<footer class="site"><div class="wrap">
+<div class="fgrid">
+<div><b>BookByte</b><p>Plain-English bookkeeping, tax and AI accounting guides for the self-employed.</p><a href="https://computatio.io/free-guide/?utm_source=bookbyte&amp;utm_medium=referral&amp;utm_campaign=footer">Free guide: 47 write-offs</a><a href="/feed.xml">RSS feed</a></div>
+<div><b>Guides</b><a href="/ai-accounting/">AI for Accounting</a><a href="/bookkeeping/">Bookkeeping</a><a href="/estimated-taxes/">Estimated taxes</a><a href="/deductions/">Deductions</a><a href="/business-structure/">Business structure</a></div>
+<div><b>Would rather not do it yourself?</b><p><a href="https://computatio.io/?utm_source=bookbyte&amp;utm_medium=referral&amp;utm_campaign=footer">Computatio</a> keeps your books and prepares your return, with a person reviewing every account.</p></div>
+</div>
+<p class="legal">Guides are general information, not financial, tax or legal advice. We can make mistakes and rules change; check the date and sources on each guide. &middot; <a href="/about/">About</a> &middot; <a href="/privacy/">Privacy</a> &middot; <a href="mailto:solutions@computatio.io">solutions@computatio.io</a> &middot; &copy; 2026 BookByte</p>
+</div></footer>
+<script>window.goatcounter={path:function(p){return location.host+p}}</script>
+<script data-goatcounter="https://computatio.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

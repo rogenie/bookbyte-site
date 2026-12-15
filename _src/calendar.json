@@ -446,7 +446,7 @@
    "hub": "ai-accounting",
    "path": "/ai-accounting/excel-formula-errors-copilot-fix/",
    "title": "Excel formula errors in your books: fix them with Copilot",
-   "status": "todo",
+   "status": "published",
    "kind": "ai-update",
    "brief": {
     "news": "Excel for Windows now shows descriptive formula error cards: hover an error indicator to see what went wrong, likely causes and fixes, with Show Calculation Steps and a Copilot 'Fix this error' option for supported errors. It was already in Excel for the web.",
@@ -461,7 +461,9 @@
      "/ai-accounting/excel-copilot-clean-data-bank-exports/",
      "/ai-accounting/ai-bookkeeping-mistakes/"
     ]
-   }
+   },
+   "url": "https://bookbytellc.com/ai-accounting/excel-formula-errors-copilot-fix/",
+   "note": "Published 2026-12-15. Microsoft's Nov 24 Excel post (updated Nov 25) says error cards are rolling out to Excel for Windows 2611+ and were already in Excel for the web; Copilot in Excel FAQ (updated Dec 9) lists the eligible plans."
   },
   {
    "date": "2026-12-16",

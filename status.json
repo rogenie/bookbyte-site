@@ -1,5 +1,5 @@
 {
- "built": "2026-12-14",
+ "built": "2026-12-15",
  "cadence": "Weekdays: evergreen Mon/Wed/Fri, AI updates Tue/Thu (see _src/TOPICS.md)",
  "items": [
   {
@@ -271,7 +271,9 @@
   {
    "date": "2026-12-15",
    "hub": "ai-accounting",
-   "status": "todo"
+   "status": "written",
+   "title": "Excel formula errors in your books: fix them with Copilot",
+   "url": "https://bookbytellc.com/ai-accounting/excel-formula-errors-copilot-fix/"
   },
   {
    "date": "2026-12-16",

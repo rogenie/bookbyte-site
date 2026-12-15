@@ -3067,4 +3067,79 @@ Sort these business transactions into: Advertising and marketing, Car and truck,
   ("IRS: Instructions for Schedule C (2026)","https://www.irs.gov/instructions/i1040sc"),
   ("IRS: Standard mileage rates","https://www.irs.gov/tax-professionals/standard-mileage-rates")],
  "ai-for-real-estate-agents"),
+article("/ai-accounting/excel-formula-errors-copilot-fix/","/ai-accounting/","AI for Accounting",
+ "Excel formula errors in your books: fix them with Copilot",
+ "Excel formula errors in your books: fix them with Copilot",
+ "Excel formula errors like #REF!, #N/A and text-stored amounts in your bookkeeping sheet: fix them with error cards and Copilot, then check totals.",
+ "2026-12-15",
+ "Your expense sheet worked last month. Today a category total shows #REF!, a lookup says #N/A, and you&rsquo;re not sure the grand total is right either.",
+ '''<div class="callout"><b>Quick answer.</b> As of December 15, 2026, Excel for Windows is rolling out descriptive error cards (Version 2611, Build 16.0.20625.20000 or later); Excel for the web already had them. Hover over a cell&rsquo;s error indicator to see what went wrong and how to fix it, with Show Calculation Steps. For supported errors, &ldquo;Fix this error&rdquo; asks Copilot to repair the formula, which needs a Copilot-eligible Microsoft 365 plan. <b>After any fix, check that your category totals still add up to your bank total.</b></div>
+
+<h2>Excel formula errors break your bookkeeping sheet</h2>
+<p>You deleted an empty column, and now a SUM shows #REF!. You pasted a bank export, and a lookup returns #N/A for half the rows. The sheet you trusted has holes.</p>
+<p><b>An error you can see is the easy kind. The dangerous one is a total that&rsquo;s quietly wrong.</b></p>
+
+<h2>And the error messages don&rsquo;t say much</h2>
+<p>&ldquo;#VALUE!&rdquo; tells you something is wrong, not what. So you rewrite formulas by trial and error, and hope.</p>
+
+<h2>What broken formulas cost you</h2>
+<ul>
+<li><b>Wrong numbers on your return.</b> A category total that skipped rows flows into your profit, your estimated tax and your Schedule C.</li>
+<li><b>Hidden problems.</b> Microsoft notes that numbers stored as text can cause unexpected results, and that wrapping a lookup in IFERROR hides every error, not just the one you meant to catch.</li>
+<li><b>Lost time.</b> An hour hunting one broken reference is an hour not spent on the business.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>You hover over the error, read a plain explanation, step through the calculation, and fix it. Then you run a one-line check: categories add up to the bank total. <b>Two minutes, and you know the sheet is right.</b></p>
+
+<h2>What&rsquo;s new: Excel formula error cards and Copilot</h2>
+<table>
+<tr><th>Part</th><th>What it does</th><th>Who gets it</th></tr>
+<tr><td>Descriptive error card</td><td>Explains the error and likely causes when you hover over the error indicator</td><td>Excel for Windows Version 2611 or later (rolling out); Excel for the web</td></tr>
+<tr><td>Show Calculation Steps</td><td>Walks through how the formula evaluates</td><td>Same</td></tr>
+<tr><td>Fix this error</td><td>Asks Copilot to diagnose and repair a supported formula error</td><td>Needs Copilot in Excel: Microsoft 365 Personal or Family with an AI credits plan, Microsoft 365 Premium, or an eligible business plan</td></tr>
+</table>
+<p>Microsoft&rsquo;s post doesn&rsquo;t list which errors &ldquo;Fix this error&rdquo; supports, and Copilot editing needs Calculation Options set to Automatic.</p>
+
+<h2>Fix the 3 most common bookkeeping sheet errors</h2>
+<p>Make a copy of the workbook first, so you can compare before and after.</p>
+
+<h3>1. Amounts stored as text</h3>
+<p>A pasted bank export can bring amounts in as text. Excel usually marks them with a green triangle. Select the cells, click the error indicator, and choose <b>Convert to Number</b>. Or use =VALUE() in a helper column and paste the values back.</p>
+
+<h3>2. #REF! after deleting a column</h3>
+<p>A formula like =SUM(B2,C2,D2) turns into =SUM(B2,#REF!,C2) if you delete column C. Undo (Ctrl+Z) if you just did it. Otherwise rewrite it as a range, =SUM(B2:D2), which adjusts when columns inside it are deleted.</p>
+
+<h3>3. #N/A in a category lookup</h3>
+<p>The lookup can&rsquo;t find the value. In bookkeeping sheets the usual causes are an extra space (&ldquo;Software &rdquo;), a number stored as text, or approximate match turned on. Use TRIM, match the data types, and set exact match (FALSE in VLOOKUP).</p>
+
+<div class="callout"><b>Prompt for Copilot or any AI chat.</b><br>
+This formula in my bookkeeping sheet returns [error]: [paste formula]. The columns are: [describe]. Explain in plain words what&rsquo;s wrong. Suggest a fixed formula, and tell me exactly what it will change about the result. Don&rsquo;t wrap it in IFERROR unless I ask. Then give me one check I can run to confirm the totals are right.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A freelance photographer&rsquo;s 2026 expense sheet has 412 rows.<br>
+<b>Error 1:</b> 37 card-export amounts stored as text. After Convert to Number, the Equipment total moves from $8,940 to $11,215.<br>
+<b>Error 2:</b> the yearly total shows #REF! after a blank column was deleted. Rewritten as a range.<br>
+<b>Error 3:</b> 12 rows show #N/A in the category lookup. The category list had &ldquo;Software &rdquo; with a trailing space. TRIM fixed it.<br>
+<b>Check:</b> categories now total $48,302.55, the same as the bank and card downloads for the year.</div>
+
+<h2>How to check a fix before you trust it</h2>
+<ol>
+<li><b>Tie to the source.</b> Sum of all categories equals the total of your bank and card exports for the same dates.</li>
+<li><b>Count rows.</b> Rows in the sheet equal rows in the export. Nothing dropped.</li>
+<li><b>Hand-check one category.</b> Filter it and add it on a calculator.</li>
+<li><b>Read the new formula.</b> If Copilot&rsquo;s fix changes what the formula means (a different range, an added IFERROR), don&rsquo;t accept it until you understand why.</li>
+</ol>
+<p><b>Copilot fixes formulas. Your bank statement decides whether the number is right.</b></p>
+
+<div class="callout"><b>State note.</b> Spreadsheet fixes work the same everywhere. But if your sheet feeds a state return or state estimated payments (California has its own), recheck those figures after any fix.</div>
+
+<h2>Fix one error today</h2>
+<p>Open your sheet, find one error, and run the check. For a cleaner start next time, see <a href="/ai-accounting/excel-copilot-clean-data-bank-exports/">cleaning bank exports with Excel Copilot</a> and <a href="/ai-accounting/ai-excel-google-sheets-bookkeeping/">AI for Excel and Google Sheets bookkeeping</a>. More pitfalls in <a href="/ai-accounting/ai-bookkeeping-mistakes/">common AI bookkeeping mistakes</a>. Rather have the books kept for you?</p>''',
+ "Want your books kept in proper software and reconciled every month instead of a fragile spreadsheet? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("Microsoft: What's New in Excel (November 2026)","https://techcommunity.microsoft.com/blog/excelblog/whats-new-in-excel-november-2026/4573867"),
+  ("Microsoft: Frequently asked questions about Copilot in Excel","https://support.microsoft.com/en-us/excel/copilot/frequently-asked-questions-about-copilot-in-excel"),
+  ("Microsoft: Convert numbers stored as text to numbers","https://support.microsoft.com/en-us/excel/convert-numbers-stored-as-text-to-numbers-in-excel"),
+  ("Microsoft: How to correct a #REF! error","https://support.microsoft.com/en-US/Excel/how-to-correct-a-ref-error"),
+  ("Microsoft: How to correct a #N/A error","https://support.microsoft.com/en-us/excel/how-to-correct-a-n-a-error")],
+ "excel-formula-errors-copilot-fix"),
 ]
