@@ -893,6 +893,18 @@
    "linkedin_post": true,
    "drive_copy": true,
    "note": "Error cards rolling out to Excel for Windows 2611 (Build 16.0.20625.20000)+, already on web, Show Calculation Steps, 'Fix this error' for supported errors (Microsoft Excel blog Nov 24, updated Nov 25); Copilot in Excel plan list and Automatic calculation requirement (Copilot in Excel FAQ, updated Dec 9); Convert to Number and VALUE (support page updated Nov 26); #REF! causes and range fix (Nov 26); #N/A causes, TRIM, exact match, IFERROR hides all errors (Nov 26) confirmed this run. Removed before publish: a line saying the Copilot FAQ warns AI output can be wrong (not on the fetched page). live_verified false: the proxy refuses fetches of bookbytellc.com."
+  },
+  {
+   "date": "2026-12-16",
+   "at": "2026-12-16T05:51:00-08:00",
+   "result": "published",
+   "path": "/ai-accounting/ai-for-content-creators/",
+   "facts_checked": 11,
+   "removed": 0,
+   "live_verified": false,
+   "linkedin_post": true,
+   "drive_copy": true,
+   "note": "1099-K over $20,000 and more than 200 transactions, may get one below, report income without a 1099-K (IRS Understanding your Form 1099-K, 17-Nov-2026); bartering FMV is income, Schedule C if business (Topic 420, 08-Oct-2026); SE tax 15.3% = 12.4% + 2.9%, $184,500 2026 wage base, $400 rule (IRS SE tax page, 27-Nov-2026); $2,000 1099-NEC, card/network payments on 1099-K not 1099-NEC, royalties $10 on 1099-MISC (1099-MISC/NEC instructions Rev. 12-2026) confirmed this run. live_verified false: the proxy refuses fetches of bookbytellc.com."
   }
  ]
 }
