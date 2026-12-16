@@ -3142,4 +3142,78 @@ This formula in my bookkeeping sheet returns [error]: [paste formula]. The colum
   ("Microsoft: How to correct a #REF! error","https://support.microsoft.com/en-US/Excel/how-to-correct-a-ref-error"),
   ("Microsoft: How to correct a #N/A error","https://support.microsoft.com/en-us/excel/how-to-correct-a-n-a-error")],
  "excel-formula-errors-copilot-fix"),
+article("/ai-accounting/ai-for-content-creators/","/ai-accounting/","AI for Accounting",
+ "AI for content creators: sponsorships, 1099s and expenses",
+ "AI for content creators: sponsorships, 1099s and expenses",
+ "AI for content creators: log brand deals, ad revenue and product trades, match income to your 1099s, and sort creator expenses before tax time.",
+ "2026-12-16",
+ "Brand deals pay by wire, platforms pay by deposit, an affiliate pays through an app, and a company sent you a camera &ldquo;for a post.&rdquo; Come January, you&rsquo;re not sure what you earned.",
+ '''<div class="callout"><b>Quick answer.</b> Content creators can use AI to turn deposits, payouts and brand-deal emails into one income log: who paid, how, for what, and how much. Match that log to every 1099 you receive, but report all of it: the IRS says you must report income whether or not you get a Form 1099-K. Then sort your expenses into categories. <b>AI organizes the records; the contracts and statements are the proof.</b></div>
+
+<h2>Your creator income comes from everywhere</h2>
+<p>AdSense, a platform creator fund, three brand deals, two affiliate programs, a course on a payment app. Each pays on its own schedule, in its own way. <b>Your bank shows deposits. It doesn&rsquo;t show what each one was.</b></p>
+
+<h2>And the 1099s don&rsquo;t add up to your income</h2>
+<p>One brand sends a 1099-NEC. Another doesn&rsquo;t. A payment app may send a 1099-K. Some of your income never shows up on any form, and you wonder if it counts.</p>
+
+<h2>What messy creator books cost you</h2>
+<ul>
+<li><b>Self-employment tax.</b> If your net earnings from self-employment are $400 or more, you file Schedule SE. The rate is 15.3% (12.4% Social Security, 2.9% Medicare); for 2026 the Social Security part applies to the first $184,500.</li>
+<li><b>Unreported trades.</b> When goods or services are exchanged, the IRS says their fair market value is income in the year you receive them, generally reported on Schedule C if it&rsquo;s from your business. If a brand gives you products in exchange for content, ask your preparer how that applies to your deal.</li>
+<li><b>Missed deductions.</b> Gear, software, editing help and ads cut your profit only if you can show them.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>Once a month, you paste your deposits and deal emails into an AI chat and get one clean table. In January, every 1099 matches a line in your log, every trade has a value written down, and your expenses are already sorted. <b>Your preparer gets numbers, not screenshots.</b></p>
+
+<h2>Which 1099s do content creators get?</h2>
+<table>
+<tr><th>Form</th><th>When you may get one (2026 rules)</th></tr>
+<tr><td>1099-NEC</td><td>A brand or business paid you $2,000 or more for services (the threshold for payments after 2025)</td></tr>
+<tr><td>1099-K</td><td>A payment app or marketplace paid you more than $20,000 across more than 200 transactions (you may get one below that too)</td></tr>
+<tr><td>1099-MISC</td><td>Royalties of $10 or more, among other types</td></tr>
+</table>
+<p><b>Payments made by card or through a payment network are reported on 1099-K, not 1099-NEC,</b> so the same brand money won&rsquo;t appear on both. And no form at all doesn&rsquo;t mean no income.</p>
+
+<h2>The monthly creator log: track sponsorships with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. Remove account numbers and anything personal first; see our <a href="/ai-accounting/financial-data-safety-ai/">data safety guide</a>.</p>
+<ol>
+<li><b>Export the month&rsquo;s deposits</b> from your business account and payout reports from each platform.</li>
+<li><b>Copy key details</b> from each brand deal: brand, deliverables, cash amount, products received and their retail value.</li>
+<li><b>Run Prompt 1</b> and paste the table into your yearly sheet.</li>
+<li><b>Run Prompt 2</b> on your card and bank charges.</li>
+<li><b>In January,</b> match each 1099 to your log.</li>
+</ol>
+
+<div class="callout"><b>Prompt 1: income log.</b><br>
+Here are my deposits for [month] and my notes on brand deals and product trades. Build a table: Date, Payer, Type (sponsorship, ad revenue, affiliate, platform payout, product sales, product received in a trade), Payment method (wire/ACH, payment app, platform payout, card), Amount. For products received in a trade, put the value I wrote down and mark it TRADE. Flag any deposit you can&rsquo;t match to a payer as UNKNOWN. Flag transfers between my own accounts so they aren&rsquo;t counted as income. Total by type.</div>
+
+<div class="callout"><b>Prompt 2: creator expenses.</b><br>
+Sort these business charges into: Equipment and gear, Software and subscriptions, Contractors (editors, designers), Advertising, Props and supplies, Travel, Phone and internet, Other. Mark anything that could be personal as REVIEW. Total each category. List each contractor&rsquo;s total for the year so far.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A cooking creator runs Prompt 1 for October.<br>
+<b>Sponsorships:</b> $4,500 (two brands, by ACH). <b>Ad revenue:</b> $1,320. <b>Affiliate:</b> $410 through a payment app.<br>
+<b>Trade:</b> a stand mixer for one video; she records its value at $449 from the brand&rsquo;s listed price and flags it for her preparer.<br>
+<b>Flags:</b> a $600 transfer from her savings marked as a transfer, not income.<br>
+<b>Total cash income:</b> $6,230.</div>
+
+<h2>How to check your creator books</h2>
+<ol>
+<li><b>Deposits tie out.</b> Cash income in your log plus transfers equals total deposits for the month.</li>
+<li><b>1099s match.</b> Each 1099-NEC total should equal that brand&rsquo;s non-card payments in your log. If a form is higher, find out why before you file.</li>
+<li><b>Every UNKNOWN is resolved</b> from an email, invoice or payout report.</li>
+<li><b>Contractors you paid:</b> anyone over $2,000 for services may need a 1099-NEC from you. See <a href="/deductions/collect-w9-contractors-ai/">collecting W-9s with AI</a>.</li>
+</ol>
+<p><b>AI sorts and totals. Your contracts, payout reports and bank statements are the record.</b></p>
+
+<div class="callout"><b>State note.</b> States tax creator income too, and some have their own estimated payments. California, for example, has its own schedule; see our <a href="/estimated-taxes/quarterly-estimated-taxes-california/">California estimated tax guide</a>. Check your state tax agency.</div>
+
+<h2>Log one month today</h2>
+<p>Start with November. Then set money aside with <a href="/ai-accounting/estimate-quarterly-taxes-with-ai/">estimating quarterly taxes with AI</a>, and keep business and personal apart with <a href="/ai-accounting/separate-business-personal-expenses-ai/">this guide</a>. Rather have your books kept for you?</p>''',
+ "Want every deal, payout and expense recorded and reconciled each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Understanding your Form 1099-K","https://www.irs.gov/businesses/understanding-your-form-1099-k"),
+  ("IRS: Topic no. 420, Bartering income","https://www.irs.gov/taxtopics/tc420"),
+  ("IRS: Self-employment tax (Social Security and Medicare taxes)","https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"),
+  ("IRS: Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026)","https://www.irs.gov/pub/irs-pdf/i1099mec.pdf")],
+ "ai-for-content-creators"),
 ]
