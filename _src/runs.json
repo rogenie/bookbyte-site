@@ -550,5 +550,29 @@
   "linkedin_post": true,
   "drive_copy": true,
   "note": "1099-K over $20,000 and more than 200 transactions, may get one below, report income without a 1099-K (IRS Understanding your Form 1099-K, 17-Nov-2026); bartering FMV is income, Schedule C if business (Topic 420, 08-Oct-2026); SE tax 15.3% = 12.4% + 2.9%, $184,500 2026 wage base, $400 rule (IRS SE tax page, 27-Nov-2026); $2,000 1099-NEC, card/network payments on 1099-K not 1099-NEC, royalties $10 on 1099-MISC (1099-MISC/NEC instructions Rev. 12-2026) confirmed this run. live_verified false: the proxy refuses fetches of bookbytellc.com."
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T05:51:00-08:00",
+  "result": "held",
+  "path": "/ai-accounting/gemini-small-business-finance-tools/",
+  "facts_checked": 0,
+  "removed": 0,
+  "live_verified": false,
+  "linkedin_post": false,
+  "drive_copy": false,
+  "note": "AI update still not confirmed live: Google's Oct 20 post (fetched Dec 17) still says 'beginning to roll out in the coming days'; Gemini release notes (latest 2026.12.15) don't mention it. Moved to 2026-12-29 (fifth move)."
+ },
+ {
+  "date": "2026-12-17",
+  "at": "2026-12-17T05:52:00-08:00",
+  "result": "published",
+  "path": "/ai-accounting/ai-bookkeeping-mistakes/",
+  "facts_checked": 8,
+  "removed": 0,
+  "live_verified": false,
+  "linkedin_post": true,
+  "drive_copy": true,
+  "note": "Substitute for the Gemini finance tools guide (moved to 2026-12-29), pulled forward from 2026-12-18. Expense record elements and combination of documents (IRS What kind of records, 03-Aug-2026); separate business account used only for business, keep records until period of limitations (generally 3 years) (Pub 583 12/2024); report income without a 1099-K, personal repayments/gifts not taxable (Understanding your Form 1099-K, 17-Nov-2026); taxpayer ultimately responsible (Tax Tip 2025-11) confirmed this run. live_verified false: the proxy refuses fetches of bookbytellc.com."
  }
 ]
