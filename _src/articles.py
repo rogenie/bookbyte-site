@@ -3216,4 +3216,70 @@ Sort these business charges into: Equipment and gear, Software and subscriptions
   ("IRS: Self-employment tax (Social Security and Medicare taxes)","https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"),
   ("IRS: Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026)","https://www.irs.gov/pub/irs-pdf/i1099mec.pdf")],
  "ai-for-content-creators"),
+article("/ai-accounting/ai-bookkeeping-mistakes/","/ai-accounting/","AI for Accounting",
+ "Common AI bookkeeping mistakes, and how to catch them",
+ "Common AI bookkeeping mistakes, and how to catch them",
+ "Common AI bookkeeping mistakes: transfers counted as income, duplicates, guessed categories and made-up totals. How to catch each one in 20 minutes.",
+ "2026-12-17",
+ "AI sorted a month of transactions in seconds. It looked great. Then your profit came out $4,000 higher than your bank account says it could be.",
+ '''<div class="callout"><b>Quick answer.</b> The most common AI bookkeeping mistakes are counting transfers between your own accounts as income, recording the same expense twice, guessing a category without a receipt, mixing in personal spending, and stating totals that don&rsquo;t add up. Catch them with four checks: reconcile to the bank statement, hunt for duplicates, review every low-confidence line against the receipt, and recompute totals yourself.</div>
+
+<h2>AI bookkeeping mistakes look like finished work</h2>
+<p>An AI chat or your software&rsquo;s AI gives you a tidy table, every row categorized, totals at the bottom. It reads like it&rsquo;s done. <b>Confident formatting isn&rsquo;t the same as correct numbers.</b></p>
+
+<h2>And you can&rsquo;t tell which rows are wrong</h2>
+<p>Ninety rows look fine. Three are wrong. Nothing marks them, and you don&rsquo;t have time to recheck all ninety-three.</p>
+
+<h2>What these mistakes cost you</h2>
+<ul>
+<li><b>You own the return.</b> The IRS says taxpayers are ultimately responsible for all the information on their federal return, regardless of who prepares it. That includes what an AI tool sorted.</li>
+<li><b>Wrong income.</b> Money a friend paid you back for a shared bill isn&rsquo;t taxable income, per the IRS. Count it, and you overpay. Miss real income, and you underreport.</li>
+<li><b>Weak support.</b> The IRS says expense records should show the payee, amount, proof of payment, date and a description. A category an AI guessed is none of those.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>AI does the first pass. You spend 20 minutes on four checks, fix the handful of rows they surface, and close the month knowing the numbers tie to the bank. <b>Fast and right, not just fast.</b></p>
+
+<h2>The 6 most common AI bookkeeping mistakes</h2>
+<table>
+<tr><th>Mistake</th><th>What it looks like</th><th>How to catch it</th></tr>
+<tr><td>Transfers counted as income or expense</td><td>Moving $2,000 from savings to checking shows up as &ldquo;revenue&rdquo;</td><td>List every transaction between your own accounts; each should be a transfer, not income or expense</td></tr>
+<tr><td>Duplicates</td><td>A bill you entered by hand plus the same payment from the bank feed</td><td>Sort by amount and date; look for pairs</td></tr>
+<tr><td>Guessed categories</td><td>&ldquo;Amazon&rdquo; always becomes Office Supplies</td><td>Check low-confidence and vague-payee lines against the receipt</td></tr>
+<tr><td>Personal spending mixed in</td><td>Groceries on the business card categorized as Meals</td><td>Keep a separate business account; the IRS advises using it for business only</td></tr>
+<tr><td>Personal repayments as income</td><td>A roommate&rsquo;s share of rent counted as sales</td><td>Mark personal payments as non-business in payment apps</td></tr>
+<tr><td>Made-up or wrong totals</td><td>The chat&rsquo;s total is $312 off from the sum of its own rows</td><td>Recompute every total in a spreadsheet</td></tr>
+</table>
+
+<h2>How to catch AI bookkeeping mistakes: the 4-check close</h2>
+<ol>
+<li><b>Reconcile.</b> Your books&rsquo; ending balance for each account matches the statement. Our <a href="/ai-accounting/ai-bank-reconciliation/">AI bank reconciliation guide</a> walks through it.</li>
+<li><b>Duplicate hunt.</b> Run the prompt below, then confirm each pair yourself.</li>
+<li><b>Low-confidence review.</b> Every row the AI or your software marked uncertain, every vague payee, every round number. Check the receipt.</li>
+<li><b>Recompute.</b> Totals by category in a spreadsheet, not in the chat. Income minus expenses should match your profit and loss report.</li>
+</ol>
+
+<div class="callout"><b>Prompt: audit my month.</b><br>
+Here are this month&rsquo;s categorized transactions: date, payee, amount, account, category. Don&rsquo;t recategorize anything yet. List: (1) possible duplicates (same amount within 5 days), (2) likely transfers between my own accounts recorded as income or expense, (3) payees that could be personal, (4) any category where the payee doesn&rsquo;t obviously fit, and (5) the total of each category. I&rsquo;ll check each item against my receipts. Mark anything you&rsquo;re unsure about.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A dog-walking business audits November: 118 transactions.<br>
+<b>Transfer:</b> $2,500 from savings recorded as income. Fixed.<br>
+<b>Duplicate:</b> a $189 insurance payment entered by hand and again from the bank feed. One removed.<br>
+<b>Personal:</b> $76 at a grocery store, categorized as Supplies. Moved to owner draw.<br>
+<b>Total check:</b> the chat said expenses were $3,904; the spreadsheet said $3,592. The spreadsheet matched the rows.<br>
+<b>Result:</b> income $10,014 &minus; $2,500 = $7,514; expenses $3,592 &minus; $189 &minus; $76 = $3,327. Profit drops from $6,110 to $4,187 and now ties to the bank.</div>
+
+<h2>What AI can&rsquo;t fix for you</h2>
+<p>It can&rsquo;t see a receipt you didn&rsquo;t keep, know whether a lunch was business, or decide a tax treatment. The IRS says to keep records until the period of limitations for the return runs out, generally 3 years. <b>AI speeds up sorting. Records and reconciling keep it honest.</b> Before you paste data into a chat, read our <a href="/ai-accounting/financial-data-safety-ai/">data safety guide</a>.</p>
+
+<div class="callout"><b>State note.</b> These checks work in every state. If you file a state return or pay state estimated tax (California has its own schedule), fixing these errors changes those numbers too.</div>
+
+<h2>Run the 4 checks this month</h2>
+<p>Start with your next month-end. For a full routine, see the <a href="/bookkeeping/monthly-close-checklist-ai/">monthly close checklist</a> and <a href="/ai-accounting/separate-business-personal-expenses-ai/">separating business and personal expenses with AI</a>. Rather have someone run every check for you?</p>''',
+ "Want every account reconciled and every AI suggestion reviewed each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: What kind of records should I keep","https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep"),
+  ("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583"),
+  ("IRS: Understanding your Form 1099-K","https://www.irs.gov/businesses/understanding-your-form-1099-k"),
+  ("IRS: Tips for choosing a tax professional","https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional")],
+ "ai-bookkeeping-mistakes"),
 ]
