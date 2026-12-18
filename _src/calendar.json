@@ -483,6 +483,15 @@
    "note": "Substitute for the 2026-12-17 Gemini small-business finance tools guide (moved to 2026-12-29, still not confirmed live). No new AI update was ready to pass the 'Keep an item' rules, so this evergreen item was pulled forward from 2026-12-18, which is now an empty slot."
   },
   {
+   "date": "2026-12-18",
+   "hub": "deductions",
+   "path": "/deductions/client-gift-deduction-25-limit-ai/",
+   "title": "Client gift deduction: the $25 rule, tracked with AI",
+   "status": "published",
+   "note": "Substitute for the empty 2026-12-18 slot (Common AI bookkeeping mistakes was pulled forward to 2026-12-17 to replace the Gemini finance tools guide). New evergreen topic, not previously on the calendar; timed for holiday client gifts.",
+   "url": "https://bookbytellc.com/deductions/client-gift-deduction-25-limit-ai/"
+  },
+  {
    "date": "2026-12-21",
    "hub": "ai-accounting",
    "path": "/ai-accounting/bookkeeping-routine-sop-with-ai/",

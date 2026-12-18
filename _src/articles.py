@@ -3282,4 +3282,74 @@ Here are this month&rsquo;s categorized transactions: date, payee, amount, accou
   ("IRS: Understanding your Form 1099-K","https://www.irs.gov/businesses/understanding-your-form-1099-k"),
   ("IRS: Tips for choosing a tax professional","https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional")],
  "ai-bookkeeping-mistakes"),
+article("/deductions/client-gift-deduction-25-limit-ai/","/deductions/","Deductions",
+ "Client gift deduction: the $25 rule, tracked with AI",
+ "Client gift deduction: the $25 rule, tracked with AI",
+ "Client gift deduction: the IRS lets you deduct up to $25 per person per year. What counts, what doesn't, and an AI prompt to track holiday gifts.",
+ "2026-12-18",
+ "You&rsquo;re sending holiday gifts to your best clients. Wine, gift baskets, a nice candle. You assume it&rsquo;s all a business expense. Most of it isn&rsquo;t.",
+ '''<div class="callout"><b>Quick answer.</b> The IRS lets you deduct no more than <b>$25 per person per year</b> for business gifts. Engraving, packing and shipping generally don&rsquo;t count toward the $25. Small branded items costing $4 or less that you hand out regularly aren&rsquo;t counted at all. Keep a record of each gift&rsquo;s business purpose, description, cost and date. AI can build that log and apply the $25 cap per person for you.</div>
+
+<h2>You don&rsquo;t know how much of your gift budget is deductible</h2>
+<p>You spent $1,200 on client gifts this December. It feels like marketing. On your return, it might be worth a fraction of that. <b>The $25 limit is per person for the year, not per gift.</b></p>
+
+<h2>And your gift records are a receipt pile</h2>
+<p>One order for 20 baskets, a shipping charge, three bottles bought separately, a gift card for your contractor. Nothing says who got what, or why.</p>
+
+<h2>What getting gifts wrong costs you</h2>
+<ul>
+<li><b>Overclaiming.</b> Deduct the full $90 basket and you&rsquo;ve claimed $65 the rule doesn&rsquo;t allow, for each person.</li>
+<li><b>Entertainment instead of gift.</b> The IRS says an item that could be either a gift or entertainment is generally treated as entertainment, which isn&rsquo;t deductible. Tickets you attend with the client are the classic case.</li>
+<li><b>No record, no deduction.</b> The IRS expects timely records of the business purpose, a description, the amount and the date.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>You keep a simple gift log as you send. In January, AI totals it by person, caps each at $25, splits out shipping, and gives you one deductible number. <b>Your preparer gets a clean line, not a shoebox of gift receipts.</b></p>
+
+<h2>What counts toward the $25 client gift limit?</h2>
+<table>
+<tr><th>Item</th><th>Toward the $25?</th></tr>
+<tr><td>The gift itself (basket, wine, gift card)</td><td>Yes</td></tr>
+<tr><td>Engraving, packing, shipping</td><td>No, if it doesn&rsquo;t add substantial value</td></tr>
+<tr><td>Branded items costing $4 or less, engraved with your business name, handed out regularly</td><td>Not counted</td></tr>
+<tr><td>Gifts you and your spouse both give the same person</td><td>Treated as one giver: $25 total</td></tr>
+<tr><td>Event tickets you attend with the client</td><td>Generally entertainment, not a gift (not deductible)</td></tr>
+<tr><td>Packaged food or drink given for the client to enjoy later</td><td>Treated as a gift, per IRS Publication 463</td></tr>
+</table>
+
+<h2>The gift log method: track client gifts with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. Use first names or client labels; no addresses. See our <a href="/ai-accounting/financial-data-safety-ai/">data safety guide</a>.</p>
+<ol>
+<li><b>Log each gift when you send it:</b> recipient, business relationship, what it was, cost, shipping or engraving, date.</li>
+<li><b>Keep the receipt</b> or order confirmation with the log.</li>
+<li><b>In January, run the prompt</b> on the whole year.</li>
+<li><b>Record the result</b> in your books: the deductible amount as gifts, the rest as nondeductible.</li>
+</ol>
+
+<div class="callout"><b>Prompt: cap my business gifts.</b><br>
+Here is my 2026 business gift log: recipient, business relationship, item, item cost, shipping/packing/engraving cost, date. Apply the IRS business gift rule: for each recipient, total the item costs and allow no more than $25 for the year. Keep shipping, packing and engraving separate as incidental costs. Treat gifts from me and my spouse to the same person as one giver. Flag any item that looks like entertainment (tickets, events I attended) and leave it out. Show a table by recipient: item total, allowed gift amount, incidental costs, nondeductible amount. Then total each column.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A small marketing agency sends holiday gifts.<br>
+<b>12 clients:</b> a $60 basket each, plus $14 shipping each.<br>
+<b>Math:</b> gifts allowed 12 &times; $25 = $300. Shipping 12 &times; $14 = $168, kept separate as incidental. Nondeductible: 12 &times; ($60 &minus; $25) = $420.<br>
+<b>Flagged:</b> two concert tickets the owner attended with a client, left out as entertainment.<br>
+<b>Also:</b> 200 pens engraved with the agency&rsquo;s name at $2.10 each, handed out regularly at events, not counted toward anyone&rsquo;s $25.</div>
+
+<h2>How to check your gift numbers</h2>
+<ol>
+<li><b>Recompute one recipient</b> by hand: item total, then the $25 cap.</li>
+<li><b>Tie the log to receipts.</b> Total spend in the log should equal your gift receipts plus shipping charges.</li>
+<li><b>Review every flag.</b> Decide gift or entertainment from what actually happened, not the label.</li>
+<li><b>Keep the log and receipts</b> with your tax records.</li>
+</ol>
+<p><b>AI applies the cap. The log and receipts prove it.</b> Gifts to employees and anything unusual are different questions; ask your preparer.</p>
+
+<div class="callout"><b>State note.</b> Many states start from federal business income, but some adjust it. In California and elsewhere, check your state tax agency&rsquo;s instructions before you rely on the federal figure for a state return.</div>
+
+<h2>Start your log with this year&rsquo;s gifts</h2>
+<p>Write down what you&rsquo;ve already sent while you remember. For related rules, see our <a href="/deductions/business-meal-deduction-ai/">business meal deduction guide</a> and how to <a href="/ai-accounting/find-missed-deductions-with-ai/">find missed deductions with AI</a>. For year-end, use the <a href="/bookkeeping/year-end-bookkeeping-checklist-ai/">year-end bookkeeping checklist</a>. Rather have it tracked for you?</p>''',
+ "Want gifts, meals and every expense recorded and reviewed each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Are business gifts deductible? (FAQ)","https://www.irs.gov/faqs/small-business-self-employed-other-business/income-expenses/income-expenses-8"),
+  ("IRS: Publication 463, Travel, Gift, and Car Expenses","https://www.irs.gov/publications/p463")],
+ "client-gift-deduction-25-limit-ai"),
 ]

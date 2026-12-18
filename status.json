@@ -1,5 +1,5 @@
 {
- "built": "2026-12-17",
+ "built": "2026-12-18",
  "cadence": "Weekdays: evergreen Mon/Wed/Fri, AI updates Tue/Thu (see _src/TOPICS.md)",
  "items": [
   {
@@ -288,6 +288,13 @@
    "status": "written",
    "title": "Common AI bookkeeping mistakes, and how to catch them",
    "url": "https://bookbytellc.com/ai-accounting/ai-bookkeeping-mistakes/"
+  },
+  {
+   "date": "2026-12-18",
+   "hub": "deductions",
+   "status": "written",
+   "title": "Client gift deduction: the $25 rule, tracked with AI",
+   "url": "https://bookbytellc.com/deductions/client-gift-deduction-25-limit-ai/"
   },
   {
    "date": "2026-12-21",
