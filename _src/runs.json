@@ -574,5 +574,17 @@
   "linkedin_post": true,
   "drive_copy": true,
   "note": "Substitute for the Gemini finance tools guide (moved to 2026-12-29), pulled forward from 2026-12-18. Expense record elements and combination of documents (IRS What kind of records, 03-Aug-2026); separate business account used only for business, keep records until period of limitations (generally 3 years) (Pub 583 12/2024); report income without a 1099-K, personal repayments/gifts not taxable (Understanding your Form 1099-K, 17-Nov-2026); taxpayer ultimately responsible (Tax Tip 2025-11) confirmed this run. live_verified false: the proxy refuses fetches of bookbytellc.com."
+ },
+ {
+  "date": "2026-12-18",
+  "at": "2026-12-18T05:51:00-08:00",
+  "result": "published",
+  "path": "/deductions/client-gift-deduction-25-limit-ai/",
+  "facts_checked": 7,
+  "removed": 2,
+  "live_verified": false,
+  "linkedin_post": true,
+  "drive_copy": true,
+  "note": "Substitute for the empty 2026-12-18 slot. $25 per person per year, spouses as one taxpayer, incidental costs excluded, $4 engraved items distributed regularly excluded, gift-or-entertainment treated as entertainment (not deductible), records of purpose/description/amount/date (IRS business gifts FAQ, updated 16-Oct-2026); packaged food/drink for later use treated as a gift (Pub 463 (2025)) confirmed this run. Removed: 'the limit hasn't changed in a long time' and a gift-to-a-company rule, neither on pages fetched. Pub 463's Gifts chapter wasn't readable in the fetch; the FAQ covered each rule used. live_verified false: the proxy refuses fetches of bookbytellc.com."
  }
 ]
