@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18",
+ "built": "2026-12-20",
  "cadence": "Weekdays: evergreen Mon/Wed/Fri, AI updates Tue/Thu (see _src/TOPICS.md)",
  "items": [
   {
@@ -334,6 +334,11 @@
   {
    "date": "2026-12-30",
    "hub": "deductions",
+   "status": "todo"
+  },
+  {
+   "date": "2026-12-31",
+   "hub": "ai-accounting",
    "status": "todo"
   },
   {

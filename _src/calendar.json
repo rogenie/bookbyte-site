@@ -596,6 +596,28 @@
    "note": "2026-12-09 run: Pub 509 (2027) puts the 2026 Form 1099-NEC date on February 1, 2027, because January 31 falls on a Sunday. Re-check and adjust the title (path can stay) before publishing."
   },
   {
+   "date": "2026-12-31",
+   "hub": "ai-accounting",
+   "path": "/ai-accounting/claude-sheets-expense-tracker/",
+   "title": "Claude Sheets: build an expense tracker you can check",
+   "status": "todo",
+   "kind": "ai-update",
+   "brief": {
+    "news": "Claude Sheets became generally available on Dec 17, 2026 (Claude changelog): Claude builds editable spreadsheets with tabs, formulas, formatting and drop-downs from a prompt, edits cells directly, and marks each edit so you can track what it changed. Export to .xlsx or CSV for full Excel features.",
+    "source": "https://claude.com/changelog?product=claude",
+    "source_date": "2026-12-17",
+    "who": "Claude paid plans (the Nov 10 beta launch page says all paid plans; on by default for Team, off by default on Enterprise until an admin turns it on), on web, desktop and mobile. Launch details: https://claude.com/resources/articles/sheets-whiteboards-data. Re-check plan list and GA status on the day; features are basic compared with Excel.",
+    "task": "Setting up a monthly expense and receipt log with category drop-downs and totals by category.",
+    "angle": "Teach one prompt that builds a 3-tab tracker (transactions with a category drop-down and receipt-on-file column, monthly totals by category, a reconciliation tab comparing the log's ending total to the bank statement). Made-up example with 12 transactions. Check: review Claude's marked edits, spot-check 3 formulas by hand, confirm totals tie to the statement, then export to .xlsx for records. Never paste full account numbers.",
+    "cta": "monthly-books",
+    "links": [
+     "/ai-accounting/chatgpt-google-sheets-expense-summary/",
+     "/ai-accounting/google-sheets-canvas-cash-flow-planner/",
+     "/ai-accounting/excel-copilot-clean-data-bank-exports/"
+    ]
+   }
+  },
+  {
    "date": "2027-01-01",
    "hub": "ai-accounting",
    "path": "/ai-accounting/organize-tax-documents-with-ai/",
