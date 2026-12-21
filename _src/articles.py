@@ -3352,4 +3352,71 @@ Here is my 2026 business gift log: recipient, business relationship, item, item 
  [("IRS: Are business gifts deductible? (FAQ)","https://www.irs.gov/faqs/small-business-self-employed-other-business/income-expenses/income-expenses-8"),
   ("IRS: Publication 463, Travel, Gift, and Car Expenses","https://www.irs.gov/publications/p463")],
  "client-gift-deduction-25-limit-ai"),
+article("/ai-accounting/bookkeeping-routine-sop-with-ai/","/ai-accounting/","AI for Accounting",
+ "How to write a bookkeeping routine (SOP) with AI",
+ "How to write a bookkeeping routine (SOP) with AI",
+ "Write a bookkeeping routine (SOP) with AI: weekly, monthly, quarterly and yearly tasks, 2027 tax dates, and a prompt that turns your notes into steps.",
+ "2026-12-21",
+ "You keep your books in bursts. A burst in April, another in October, a panic in January. Every time, you relearn where everything is and what you did last time.",
+ '''<div class="callout"><b>Quick answer.</b> A bookkeeping routine (SOP, standard operating procedure) is a one-page checklist of what you do weekly, monthly, quarterly and yearly to keep your books current. Give AI your accounts, tools and habits, and it can draft the checklist in minutes. You then test it for one month and fix what&rsquo;s missing. The core: weekly categorizing and receipts, monthly reconciling, quarterly estimated taxes, yearly close and records.</div>
+
+<h2>Your bookkeeping happens in bursts</h2>
+<p>Nothing is written down, so every session starts with &ldquo;where was I?&rdquo; <b>A routine you can follow half-asleep beats a system you have to remember.</b></p>
+
+<h2>And no one else could do it if you couldn&rsquo;t</h2>
+<p>If you got sick in March, or hired help in June, would anyone know which accounts to reconcile, where receipts go, or when estimated tax is due? Right now it lives in your head.</p>
+
+<h2>What having no routine costs you</h2>
+<ul>
+<li><b>Deadlines.</b> The fourth 2026 estimated tax payment is due January 15, 2027. The 2026 Form 1040 and the first 2027 estimated payment are both due April 15, 2027. Then June 15 and September 15, 2027.</li>
+<li><b>Records that don&rsquo;t hold up.</b> The IRS says expense records should show the payee, the amount, proof of payment, the date and a description. That&rsquo;s easy weekly and hard a year later.</li>
+<li><b>Messy accounts.</b> The IRS advises keeping a business account separate from your personal one and using it only for business. A routine makes that a habit, not a hope.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>Friday afternoon, you open one page, tick off six boxes in 20 minutes, and close the laptop. The first week of each month adds four more. <b>Your books are never more than a week behind.</b></p>
+
+<h2>A bookkeeping routine template</h2>
+<table>
+<tr><th>When</th><th>Tasks</th></tr>
+<tr><td>Weekly</td><td>Categorize new transactions. Match receipts. Log mileage. Send invoices and follow up on late ones.</td></tr>
+<tr><td>Monthly</td><td>Reconcile every bank and card account to its statement. Review the profit and loss. Move tax money to savings. File statements.</td></tr>
+<tr><td>Quarterly</td><td>Figure and pay estimated tax. Review the year-to-date profit and loss against last year.</td></tr>
+<tr><td>Yearly</td><td>Close the year. Collect W-9s and send 1099s. Hand records to your preparer. Archive the year&rsquo;s records.</td></tr>
+</table>
+
+<h2>Write your bookkeeping SOP with AI in 4 steps</h2>
+<ol>
+<li><b>Describe your setup</b> in plain notes: accounts, software, how you get paid, who you pay, where receipts live.</li>
+<li><b>Run the prompt below.</b> It turns your notes into a checklist with times and &ldquo;done when&rdquo; lines.</li>
+<li><b>Follow it for one month</b> exactly as written. Note every step that was missing or unclear.</li>
+<li><b>Run it again</b> with your notes, and save the final version where you work.</li>
+</ol>
+
+<div class="callout"><b>Prompt: draft my bookkeeping routine.</b><br>
+I run [type of business] as a [sole proprietor / LLC]. Accounts: [list bank and card accounts, no numbers]. Software: [bookkeeping app or spreadsheet]. I get paid by [methods]. I pay [contractors, vendors]. Receipts live in [place]. Write a one-page bookkeeping routine with weekly, monthly, quarterly and yearly sections. For each task, give: the step, where to do it, about how long it takes, and a &ldquo;done when&rdquo; line I can check (for example, &ldquo;difference is $0.00&rdquo;). Put the 2027 federal estimated tax dates (April 15, June 15, September 15) and the January 15, 2027 payment in the quarterly section. Don&rsquo;t add tasks for things I didn&rsquo;t mention; list them separately as questions.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A solo house cleaner with one checking account, one card, payments by app and check.<br>
+<b>Weekly (15 minutes):</b> categorize app payouts and card charges; photo receipts for supplies; log miles between clients.<br>
+<b>Monthly (40 minutes):</b> reconcile checking and card; done when both differences are $0.00. Move 25% of profit to a tax savings account (her own choice; the AI flagged it as a question for her preparer).<br>
+<b>Questions the AI listed:</b> Do I pay anyone who needs a 1099? Do I collect sales tax?</div>
+
+<h2>How to check your routine works</h2>
+<ol>
+<li><b>Every account appears</b> in the monthly reconcile step. Compare against your bank logins.</li>
+<li><b>Every deadline is on a calendar,</b> not just in the document.</li>
+<li><b>&ldquo;Done when&rdquo; lines are testable.</b> &ldquo;Review books&rdquo; isn&rsquo;t; &ldquo;difference is $0.00&rdquo; is.</li>
+<li><b>Someone else could follow it.</b> Hand it to a friend and ask what&rsquo;s unclear.</li>
+</ol>
+<p><b>AI writes the first draft. One real month makes it yours.</b> Keep the records the routine produces until the period of limitations for that year&rsquo;s return runs out, generally 3 years, per IRS Publication 583.</p>
+
+<div class="callout"><b>State note.</b> Add your state&rsquo;s dates to the quarterly section. California&rsquo;s estimated payments, for example, follow their own uneven schedule; see our <a href="/estimated-taxes/quarterly-estimated-taxes-california/">California estimated tax guide</a>.</div>
+
+<h2>Write yours this week</h2>
+<p>Start with your accounts list and the prompt. For the monthly steps, see <a href="/ai-accounting/ai-bank-reconciliation/">AI bank reconciliation</a> and <a href="/ai-accounting/ai-receipt-scanning/">AI receipt scanning</a>; for the yearly ones, the <a href="/bookkeeping/year-end-bookkeeping-checklist-ai/">year-end checklist</a>. Rather have the routine run for you?</p>''',
+ "Want the whole routine run for you every month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: What kind of records should I keep","https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep"),
+  ("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583"),
+  ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf")],
+ "bookkeeping-routine-sop-with-ai"),
 ]
