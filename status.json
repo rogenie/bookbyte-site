@@ -971,6 +971,30 @@
    "linkedin_post": true,
    "drive_copy": true,
    "note": "Expense record elements (IRS What kind of records, 03-Aug-2026); separate business account used only for business, keep records until period of limitations (generally 3 years) (Pub 583 12/2024); Jan 15 2027 final 2026 installment, Apr 15 2027 2026 return and first 2027 installment, Jun 15 and Sep 15 2027 installments (Pub 509 2027) confirmed this run. live_verified false: the proxy refuses fetches of bookbytellc.com."
+  },
+  {
+   "date": "2026-12-22",
+   "at": "05:52 PST",
+   "result": "held",
+   "path": "/ai-accounting/excel-copilot-accounting-skills-reconciliation/",
+   "facts_checked": 2,
+   "removed": 0,
+   "live_verified": false,
+   "linkedin_post": null,
+   "drive_copy": null,
+   "note": "AI update failed live check: Microsoft's Copilot in Excel built-in skills support page (updated 2026-12-09) still says accounting skills are rolling out to the Frontier program; finance solutions page mentions early access only. Moved to 2027-01-05."
+  },
+  {
+   "date": "2026-12-22",
+   "at": "05:52 PST",
+   "result": "published",
+   "path": "/ai-accounting/ai-for-online-sellers-payouts/",
+   "facts_checked": 8,
+   "removed": 1,
+   "live_verified": false,
+   "linkedin_post": "_src/social/linkedin/2026-12-22-ai-for-online-sellers-payouts.md",
+   "drive_copy": "https://drive.google.com/file/d/1C9A76kOhm0ApEzmoPHM2V0vyCzb7Smox/view",
+   "note": "Substitute pulled forward from 2026-12-23 for the held Excel Copilot item. Facts checked against IRS 'What to do with Form 1099-K', 'Understanding your Form 1099-K', and 2026 Schedule C instructions. Removed: 'many marketplaces collect sales tax' softened to 'some'. 2026-12-23 is now an empty slot."
   }
  ]
 }
