@@ -3419,4 +3419,65 @@ I run [type of business] as a [sole proprietor / LLC]. Accounts: [list bank and 
   ("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583"),
   ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf")],
  "bookkeeping-routine-sop-with-ai"),
+article("/ai-accounting/ai-for-online-sellers-payouts/","/ai-accounting/","AI for Accounting",
+ "AI for online sellers: reconciling platform payouts",
+ "AI for online sellers: reconciling platform payouts",
+ "AI for online sellers: turn platform payout reports into gross sales, fees and refunds, match them to your bank and your 1099-K, and book them right.",
+ "2026-12-22",
+ "Your shop sold $9,000 last month. Your bank got $7,575. The platform&rsquo;s payout report runs 40 pages, and your bookkeeping shows one line: &ldquo;Deposit.&rdquo;",
+ '''<div class="callout"><b>Quick answer.</b> A platform payout is net: gross sales minus fees, refunds, shipping labels and other deductions. To book it right, record gross sales as income and each deduction separately, then check that they net to the deposit. AI can turn a payout report into that breakdown in minutes. It matters at tax time: the IRS says the gross amount on Form 1099-K isn&rsquo;t reduced by fees, refunds, shipping or credits, so your records have to show them.</div>
+
+<h2>Your payouts don&rsquo;t match your sales</h2>
+<p>Every platform takes its cut before you see the money. If you book deposits as sales, your income is too low, and every fee you paid disappears. <b>Deposits are the end of the math, not the start.</b></p>
+
+<h2>And your 1099-K says you made more than you did</h2>
+<p>In January a 1099-K arrives with a number much bigger than your bank deposits. It looks wrong. It usually isn&rsquo;t; it&rsquo;s gross.</p>
+
+<h2>What booking net deposits costs you</h2>
+<ul>
+<li><b>A gap with your 1099-K.</b> The IRS says the gross amount in box 1a isn&rsquo;t reduced by fees, credits, refunds, shipping or discounts. You use your records to account for them.</li>
+<li><b>No proof for fees.</b> Without the payout reports, you can&rsquo;t show what the platform kept.</li>
+<li><b>Income you can&rsquo;t ignore.</b> You must report income whether or not you get a Form 1099-K. Platforms report on 2026 payments over $20,000 across more than 200 transactions, but you may get one below that too.</li>
+</ul>
+
+<h2>Picture this instead</h2>
+<p>Once a month, you download each platform&rsquo;s payout report and get a five-line summary: gross sales, fees, refunds, shipping, net. The net matches your bank to the cent. <b>In January, your gross sales already match your 1099-K.</b></p>
+
+<h2>The payout breakdown: reconcile platform payouts with AI</h2>
+<p>This works in ChatGPT, Claude, Gemini or Copilot. You don&rsquo;t need to be technical. Remove buyer names and addresses; order numbers are enough. See our <a href="/ai-accounting/financial-data-safety-ai/">data safety guide</a>.</p>
+<ol>
+<li><b>Download the month&rsquo;s payout or settlement report</b> from each platform (CSV if offered).</li>
+<li><b>Export the same month&rsquo;s deposits</b> from your bank.</li>
+<li><b>Run the prompt</b> for each platform.</li>
+<li><b>Book one entry per payout:</b> gross sales as income, refunds as returns, fees and shipping as expenses, net to the bank.</li>
+<li><b>Keep the reports</b> with your records.</li>
+</ol>
+
+<div class="callout"><b>Prompt: break down my payouts.</b><br>
+Here is my [platform] payout report for [month] and my bank deposits from [platform] for the same month. For each payout, list: payout date, gross sales, refunds, platform fees (by type), shipping labels, other deductions, and net payout. Check that gross minus every deduction equals net. Then match each net payout to a bank deposit by date and amount. List any payout with no deposit, any deposit with no payout, and any payout that doesn&rsquo;t net correctly. Total each column for the month. Don&rsquo;t estimate missing amounts.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A handmade candle shop on one marketplace, November.<br>
+<b>Gross sales:</b> $9,000. <b>Refunds:</b> $310. <b>Fees:</b> $720. <b>Shipping labels:</b> $370. <b>Other deductions:</b> a $25 ad charge taken from one payout.<br>
+<b>Net:</b> $9,000 &minus; $310 &minus; $720 &minus; $370 &minus; $25 = $7,575, matching four bank deposits.<br>
+<b>Booked:</b> income $9,000; returns $310; selling fees $720; shipping $370; advertising $25. Bank: $7,575.<br>
+<b>Without the breakdown:</b> she&rsquo;d have booked $7,575 of sales and missed $1,425 of costs and refunds.</div>
+
+<h2>How to check your payout books</h2>
+<ol>
+<li><b>Net ties to the bank.</b> Every payout matches a deposit, to the cent.</li>
+<li><b>Gross ties to the platform.</b> Your monthly gross equals the platform&rsquo;s sales report for the same dates.</li>
+<li><b>Year-end ties to the 1099-K.</b> Your yearly gross by platform should be close to box 1a. If your total is lower, find the gap before you file.</li>
+<li><b>If the 1099-K is wrong,</b> the IRS says to contact the filer named on the form for a corrected one; the IRS can&rsquo;t correct it.</li>
+</ol>
+<p><b>AI breaks down the payout. The platform&rsquo;s report is the record.</b> On Schedule C, report gross receipts on line 1 and sales returns and allowances on line 2, as the 2026 instructions say; ask your preparer how to present fees.</p>
+
+<div class="callout"><b>State note.</b> Sales tax works differently by state, and some marketplaces collect it for you. If your payout report shows sales tax collected, keep it out of your income and check your state tax agency&rsquo;s rules for online sellers.</div>
+
+<h2>Break down one payout today</h2>
+<p>Start with last month&rsquo;s report. For the bank side, see <a href="/ai-accounting/ai-bank-reconciliation/">AI bank reconciliation</a>; for the form itself, <a href="/ai-accounting/tax-appointment-prep-with-ai/">preparing for your tax appointment</a>. Rather have every payout booked for you?</p>''',
+ "Want every payout broken down and every account reconciled each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: What to do with Form 1099-K","https://www.irs.gov/businesses/what-to-do-with-form-1099-k"),
+  ("IRS: Understanding your Form 1099-K","https://www.irs.gov/businesses/understanding-your-form-1099-k"),
+  ("IRS: Instructions for Schedule C (2026)","https://www.irs.gov/instructions/i1040sc")],
+ "ai-for-online-sellers-payouts"),
 ]
