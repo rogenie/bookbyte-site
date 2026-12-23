@@ -509,6 +509,15 @@
    "note": "Substitute pulled forward from 2026-12-23 on 2026-12-22: Excel Copilot accounting skills still Frontier-only. 2026-12-23 is now an empty slot."
   },
   {
+   "date": "2026-12-23",
+   "hub": "deductions",
+   "path": "/deductions/expense-or-depreciate-equipment-ai/",
+   "title": "Expense or depreciate equipment? Sort it with AI",
+   "status": "published",
+   "url": "https://bookbytellc.com/deductions/expense-or-depreciate-equipment-ai/",
+   "note": "Substitute (new evergreen guide) written 2026-12-23 to fill the empty slot left when 'AI for online sellers: reconciling platform payouts' was pulled forward to 2026-12-22."
+  },
+  {
    "date": "2026-12-24",
    "hub": "ai-accounting",
    "path": "/ai-accounting/quickbooks-in-claude-categorize-reconcile/",

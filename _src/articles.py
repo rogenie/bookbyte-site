@@ -3480,4 +3480,57 @@ Here is my [platform] payout report for [month] and my bank deposits from [platf
   ("IRS: Understanding your Form 1099-K","https://www.irs.gov/businesses/understanding-your-form-1099-k"),
   ("IRS: Instructions for Schedule C (2026)","https://www.irs.gov/instructions/i1040sc")],
  "ai-for-online-sellers-payouts"),
+article("/deductions/expense-or-depreciate-equipment-ai/","/deductions/","Deductions",
+ "Expense or depreciate equipment? Sort it with AI",
+ "Expense or depreciate equipment? Sort your purchases with AI",
+ "Expense or depreciate equipment: how the IRS $2,500 de minimis safe harbor and the placed-in-service rule work, with an AI prompt to sort your buys.",
+ "2026-12-23",
+ "You bought a laptop, a printer and a headset this year. Your books show them all as &ldquo;Office expense.&rdquo; Some of that is right. Some of it may need to be depreciated instead, and some may not count until next year.",
+ '''<div class="callout"><b>Quick answer.</b> To decide whether to expense or depreciate equipment, check three things for each purchase: its cost per item or invoice, whether you elect the IRS de minimis safe harbor (up to $2,500 per invoice or item if you don&rsquo;t have audited financial statements), and when it was placed in service. Items over the limit are usually depreciated, starting the year they&rsquo;re ready for use. AI can sort a year of purchases into those groups in minutes.</div>
+
+<h2>The problem with &ldquo;Office expense&rdquo;</h2>
+<p>Most owners book every purchase the same way. It&rsquo;s fast. But equipment follows different rules from paper and ink. If a $3,400 printer sits in office expense, your profit and loss is off for the year, and your tax return may be too.</p>
+<p>The second problem is timing. You can buy something in December and not be allowed to start depreciating it until January. The IRS says depreciation begins when property is <b>placed in service</b>, meaning it is ready and available for a specific use, not when you pay for it.</p>
+<p>So December purchases get tricky. You rush to buy before year-end, the box sits unopened, and the date that counts moves to next year.</p>
+
+<h2>The rules that decide expense or depreciate equipment</h2>
+<ol>
+<li><b>The de minimis safe harbor.</b> The IRS tangible property rules let you deduct items up to <b>$2,500 per invoice or item</b> (as shown on the invoice) if you don&rsquo;t have an applicable financial statement, such as an audited statement. With one, the limit is $5,000. Most small businesses use the $2,500 limit.</li>
+<li><b>You have to elect it each year.</b> The election is a statement titled &ldquo;Section 1.263(a)-1(f) de minimis safe harbor election&rdquo; attached to your timely filed original return, including extensions. It&rsquo;s annual, and the IRS says it isn&rsquo;t a change in accounting method, so no Form 3115.</li>
+<li><b>Small items are supplies.</b> The IRS treats tangible property costing $200 or less as materials and supplies.</li>
+<li><b>Over the limit, it&rsquo;s usually depreciated</b> from the year it&rsquo;s placed in service. There are other elections that can speed this up; ask your preparer which fits.</li>
+<li><b>Mixed use gets split.</b> If you use an item for business and personal use, you can depreciate only the business share, and you must keep records of both uses.</li>
+</ol>
+
+<h2>How AI helps</h2>
+<p>AI won&rsquo;t make the tax election for you. What it does well is the sorting: reading a year of transactions, pulling out anything that looks like equipment, and flagging what needs a closer look. You still check each item against the invoice. For more on categories, see <a href="/ai-accounting/ai-prompts-categorize-transactions/">AI prompts to categorize transactions</a>.</p>
+
+<div class="callout"><b>The prompt.</b> Here are my 2026 business transactions [paste or attach an export with date, vendor, description and amount]. Find every purchase that could be equipment, furniture, a computer, a phone, a tool or software. For each one, list: date, vendor, item, amount, and a group: (A) $200 or less, (B) over $200 and up to $2,500 per item or invoice, (C) over $2,500. Flag any invoice with several items, so I can check per-item costs. Ask me for the placed-in-service date and business-use percentage of every item in group C, and of any item bought after December 1. Don&rsquo;t guess dates or percentages. Don&rsquo;t give tax advice.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A graphic designer, 2026 purchases.<br>
+<b>Headset, $160:</b> group A, under $200, booked as supplies.<br>
+<b>Laptop, $1,800, set up Mar 3:</b> group B, under $2,500. With the safe harbor election, it can be expensed in 2026.<br>
+<b>Monitor and stand, one invoice, $2,900:</b> flagged. The invoice shows the monitor at $2,400 and the stand at $500, so each item is under the limit.<br>
+<b>Large-format printer, $3,400, delivered Dec 28, installed Jan 6, 2027:</b> group C. It isn&rsquo;t ready for use until January, so depreciation starts in 2027.<br>
+<b>Phone, $900, 60% business:</b> business share $540; the use split needs a record.</div>
+
+<h2>How to check the AI&rsquo;s sort</h2>
+<ol>
+<li><b>Match each item to its invoice.</b> The $2,500 limit is per invoice or per item as the invoice shows it, so the invoice is the record. No invoice, no safe harbor.</li>
+<li><b>Confirm placed-in-service dates</b> for anything bought late in the year. Write down when it was set up and ready to use.</li>
+<li><b>Write down business-use percentages</b> for anything you also use personally, and how you worked them out.</li>
+<li><b>Move the equipment out of office expense</b> in your books into the right account. See <a href="/ai-accounting/chart-of-accounts-with-ai/">building a chart of accounts with AI</a>.</li>
+<li><b>Hand your preparer the list,</b> with the invoices, so the election statement and depreciation go on the return.</li>
+</ol>
+<p><b>AI sorts the list. The invoice and your records decide the answer.</b></p>
+
+<div class="callout"><b>State note.</b> States don&rsquo;t always follow federal depreciation rules. California, for example, doesn&rsquo;t follow federal bonus depreciation, and its Section 179 expensing limit is $25,000, per the FTB&rsquo;s 2025 Form 3885A instructions. So your state deduction can differ from your federal one. Check your state tax agency or ask your preparer.</div>
+
+<h2>Expense or depreciate equipment before you close the year</h2>
+<p>Run the prompt on this year&rsquo;s purchases before you close your books. It fits right into a <a href="/bookkeeping/year-end-bookkeeping-checklist-ai/">year-end bookkeeping checklist</a>, and it saves your tax appointment time. See also <a href="/ai-accounting/tax-appointment-prep-with-ai/">preparing for your tax appointment with AI</a>. Rather have it sorted every month as you buy?</p>''',
+ "Want equipment, supplies and every other purchase booked right each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Tangible property final regulations","https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations"),
+  ("IRS: Publication 946, How to Depreciate Property","https://www.irs.gov/publications/p946"),
+  ("California FTB: 2025 Instructions for Form FTB 3885A","https://www.ftb.ca.gov/forms/2025/2025-3885a-instructions.html")],
+ "expense-or-depreciate-equipment-ai"),
 ]
