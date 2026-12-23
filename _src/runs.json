@@ -622,5 +622,17 @@
   "linkedin_post": "_src/social/linkedin/2026-12-22-ai-for-online-sellers-payouts.md",
   "drive_copy": "https://drive.google.com/file/d/1C9A76kOhm0ApEzmoPHM2V0vyCzb7Smox/view",
   "note": "Substitute pulled forward from 2026-12-23 for the held Excel Copilot item. Facts checked against IRS 'What to do with Form 1099-K', 'Understanding your Form 1099-K', and 2026 Schedule C instructions. Removed: 'many marketplaces collect sales tax' softened to 'some'. 2026-12-23 is now an empty slot."
+ },
+ {
+  "date": "2026-12-23",
+  "at": "05:50 PST",
+  "result": "published",
+  "path": "/deductions/expense-or-depreciate-equipment-ai/",
+  "facts_checked": 9,
+  "removed": 1,
+  "live_verified": false,
+  "linkedin_post": "_src/social/linkedin/2026-12-23-expense-or-depreciate-equipment-ai.md",
+  "drive_copy": "https://drive.google.com/file/d/1hxanTb9gfTe2Dz3_kz0dBB-Ftfymb0xJ/view",
+  "note": "Substitute (new evergreen guide) for the empty 2026-12-23 slot, left when 'AI for online sellers: reconciling platform payouts' was pulled forward to 2026-12-22. Facts checked against IRS tangible property final regulations page (updated 2026-08-04), Pub 946, and FTB 2025 Form 3885A instructions. Removed: a vague, unsourced California state note, replaced with sourced facts."
  }
 ]
