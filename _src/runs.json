@@ -634,5 +634,17 @@
   "linkedin_post": "_src/social/linkedin/2026-12-23-expense-or-depreciate-equipment-ai.md",
   "drive_copy": "https://drive.google.com/file/d/1hxanTb9gfTe2Dz3_kz0dBB-Ftfymb0xJ/view",
   "note": "Substitute (new evergreen guide) for the empty 2026-12-23 slot, left when 'AI for online sellers: reconciling platform payouts' was pulled forward to 2026-12-22. Facts checked against IRS tangible property final regulations page (updated 2026-08-04), Pub 946, and FTB 2025 Form 3885A instructions. Removed: a vague, unsourced California state note, replaced with sourced facts."
+ },
+ {
+  "date": "2026-12-24",
+  "at": "05:49 PST",
+  "result": "published",
+  "path": "/ai-accounting/quickbooks-in-claude-categorize-reconcile/",
+  "facts_checked": 8,
+  "removed": 1,
+  "live_verified": false,
+  "linkedin_post": "_src/social/linkedin/2026-12-24-quickbooks-in-claude-categorize-reconcile.md",
+  "drive_copy": "https://drive.google.com/file/d/1zQG8wVgC53-a-_pzuOHGpuTfCLvrQGg8/view",
+  "note": "AI update live-checked on Intuit's announcement, Claude Help Center article and Intuit's QuickBooks Free page: GA in US, all Claude plans, approval before posting, change log, Free plan one bank account, older connector ends January 2027. Removed: the brief's claim that it is QuickBooks Online only (not stated on vendor pages); reconciliation on the Free plan not claimed."
  }
 ]
