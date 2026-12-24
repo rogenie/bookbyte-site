@@ -522,7 +522,7 @@
    "hub": "ai-accounting",
    "path": "/ai-accounting/quickbooks-in-claude-categorize-reconcile/",
    "title": "QuickBooks in Claude: categorize and reconcile safely",
-   "status": "todo",
+   "status": "published",
    "kind": "ai-update",
    "brief": {
     "news": "Intuit QuickBooks in Claude became generally available on Dec 8, 2026 (US, Claude plugins): Claude can categorize transactions in bulk, match bank activity, reconcile accounts and manage bills in QuickBooks Online, showing each change for approval before it posts, with a change log in QuickBooks.",
@@ -537,7 +537,8 @@
      "/ai-accounting/quickbooks-ai-bank-matching-reconcile/",
      "/ai-accounting/quickbooks-ai-banking-suggestions/"
     ]
-   }
+   },
+   "url": "https://bookbytellc.com/ai-accounting/quickbooks-in-claude-categorize-reconcile/"
   },
   {
    "date": "2026-12-25",

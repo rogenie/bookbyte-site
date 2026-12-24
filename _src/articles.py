@@ -3533,4 +3533,61 @@ article("/deductions/expense-or-depreciate-equipment-ai/","/deductions/","Deduct
   ("IRS: Publication 946, How to Depreciate Property","https://www.irs.gov/publications/p946"),
   ("California FTB: 2025 Instructions for Form FTB 3885A","https://www.ftb.ca.gov/forms/2025/2025-3885a-instructions.html")],
  "expense-or-depreciate-equipment-ai"),
+article("/ai-accounting/quickbooks-in-claude-categorize-reconcile/","/ai-accounting/","AI for Accounting",
+ "QuickBooks in Claude: categorize and reconcile safely",
+ "QuickBooks in Claude: categorize and reconcile safely",
+ "QuickBooks in Claude can categorize transactions and reconcile accounts. How to set it up, a prompt to use, and how to check each change before it posts.",
+ "2026-12-24",
+ "Your bank feed has 140 uncategorized transactions. The reconciliation is three months behind. Now an AI can do both inside a chat. That&rsquo;s fast, and that&rsquo;s the risk too.",
+ '''<div class="callout"><b>Quick answer.</b> As of December 24, 2026, QuickBooks in Claude is generally available in the US on all Claude plans. Claude can categorize transactions, match them to invoices and bills, and reconcile accounts against bank statements. Intuit says each change is shown before it posts and is saved only after you approve it. Keep approvals set to ask each time, approve in small batches, and check the reconciliation against your bank statement.</div>
+
+<h2>Why QuickBooks in Claude needs a careful setup</h2>
+<p>Categorizing by hand is slow, so most owners fall behind. Then tax season comes and the books are a guess.</p>
+<p>An AI that posts changes to your books fixes the speed problem. But a wrong category posted 140 times is worse than 140 transactions waiting. Claude&rsquo;s own help page says it plainly: &ldquo;Claude can make mistakes. Check each change before you approve it.&rdquo;</p>
+<p>The good news: the tool is built for review. You just have to keep the review on.</p>
+
+<h2>What&rsquo;s new</h2>
+<ul>
+<li><b>Generally available in the US</b> through the Claude Marketplace, per Intuit&rsquo;s announcement, on all Claude plans on web and desktop, per Claude&rsquo;s help page.</li>
+<li><b>What it does:</b> categorize transactions, match them to invoices and bills, reconcile accounts against bank statements, set vendor rules, draft late-invoice reminders, and review profit and loss or cash flow.</li>
+<li><b>Approval before posting.</b> Intuit says each change is shown before it posts. QuickBooks logs what changed, and a traceable ID ties each change to the conversation behind it.</li>
+<li><b>Plan limits.</b> Features depend on your QuickBooks plan. The QuickBooks Free plan has no monthly fee and connects one bank account in the chat.</li>
+<li><b>The older connector</b> stops working in January 2027, per Claude&rsquo;s help page. If you used it for <a href="/ai-accounting/quickbooks-chatgpt-claude-invoices/">invoices</a>, move to the new plugin.</li>
+</ul>
+
+<h2>Set it up</h2>
+<ol>
+<li>In Claude, go to Plugins, search &ldquo;QuickBooks,&rdquo; select Intuit QuickBooks and click Add. On Team and Enterprise plans, an Owner adds it first.</li>
+<li>Sign in with your Intuit account, choose the company and select permissions.</li>
+<li>In connector settings, set the tools that change your books to <b>Allow once</b>. Claude&rsquo;s help page notes that &ldquo;Always allow,&rdquo; scheduled-run permissions and Auto or Skip mode let Claude make changes without asking. Don&rsquo;t use those for your books.</li>
+</ol>
+
+<h2>Categorize one month first</h2>
+<div class="callout"><b>The prompt.</b> Look at my uncategorized bank transactions for November 2026. Propose a category for each one, based on my chart of accounts and how I&rsquo;ve categorized the same vendor before. Show them in a table: date, vendor, amount, proposed category, and how sure you are. Put anything you&rsquo;re unsure about, anything that could be personal, and any transfer between my own accounts in a separate list. Don&rsquo;t post anything yet. Then we&rsquo;ll approve in batches of 10.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A dog groomer, 10 November transactions.<br>
+<b>8 look right:</b> shampoo supplier as supplies, software subscription, insurance, two card-processing fees, rent, a phone bill, a fuel purchase.<br>
+<b>Caught 1:</b> a $1,200 transfer to savings was proposed as &ldquo;Owner&rsquo;s draw.&rdquo; It&rsquo;s a transfer between her own accounts, not a draw.<br>
+<b>Caught 2:</b> a $64 grocery store charge was proposed as supplies. The receipt shows groceries for home: personal, not a business expense.<br>
+<b>Result:</b> 8 approved, 2 fixed before posting.</div>
+
+<h2>Reconcile with QuickBooks in Claude, then check it</h2>
+<ol>
+<li><b>Ask Claude to reconcile</b> the account to the bank statement&rsquo;s ending date and balance.</li>
+<li><b>The ending balance must match the statement</b> to the cent. If there&rsquo;s a difference, ask for the unmatched items, not a fix.</li>
+<li><b>Review the change log</b> in QuickBooks after each session.</li>
+<li><b>Leave closed periods closed.</b> Don&rsquo;t approve changes to a month you&rsquo;ve already reconciled or filed from.</li>
+</ol>
+<p>For the matching rules behind this, see <a href="/ai-accounting/quickbooks-ai-bank-matching-reconcile/">QuickBooks AI bank matching</a> and <a href="/ai-accounting/quickbooks-ai-banking-suggestions/">QuickBooks AI banking suggestions</a>.</p>
+<p><b>Claude proposes. You approve. The bank statement is the proof.</b> Intuit&rsquo;s page says the content isn&rsquo;t tax advice, and Claude&rsquo;s help page says to talk to an accountant about financial or tax decisions.</p>
+
+<div class="callout"><b>State note.</b> Categories don&rsquo;t change by state, but sales tax does. If you collect sales tax, keep it out of income and check your state tax agency&rsquo;s rules before approving any category for it.</div>
+
+<h2>Start with one month</h2>
+<p>Pick last month, one account, and approve in batches. Rather have someone approve every change for you?</p>''',
+ "Want an accountant checking every change before it posts? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("Intuit: Intuit and Anthropic announce QuickBooks in Claude","https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/"),
+  ("Claude Help Center: Use Intuit QuickBooks in Claude","https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude"),
+  ("Intuit: QuickBooks in Claude (QuickBooks Free)","https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/")],
+ "quickbooks-in-claude-categorize-reconcile"),
 ]
