@@ -3590,4 +3590,49 @@ article("/ai-accounting/quickbooks-in-claude-categorize-reconcile/","/ai-account
   ("Claude Help Center: Use Intuit QuickBooks in Claude","https://support.claude.com/en/articles/18795823-use-intuit-quickbooks-in-claude"),
   ("Intuit: QuickBooks in Claude (QuickBooks Free)","https://quickbooks.intuit.com/r/product-update/quickbooks-free-in-claude/")],
  "quickbooks-in-claude-categorize-reconcile"),
+article("/ai-accounting/ai-duplicate-charges-subscriptions/","/ai-accounting/","AI for Accounting",
+ "Use AI to spot duplicate charges and subscription creep",
+ "How to use AI to spot duplicate charges and subscription creep",
+ "Use AI to spot duplicate charges and subscription creep: a prompt that scans three months of statements, a made-up example, and how to check each flag.",
+ "2026-12-25",
+ "You signed up for a design tool in March, a scheduling app in June and a &ldquo;free trial&rdquo; in September. You use one of them. You&rsquo;re paying for all three, and one of them billed you twice last month.",
+ '''<div class="callout"><b>Quick answer.</b> To spot duplicate charges and subscription creep, export three months of card and bank transactions and ask AI to group recurring charges by vendor, flag any charge that appears twice with the same amount within a few days, and flag any price increase. Then check each flag against the statement and invoice, cancel what you don&rsquo;t use, and ask the vendor or card issuer about real duplicates.</div>
+
+<h2>Why duplicate charges and subscription creep go unnoticed</h2>
+<p>Subscriptions are small. $19 here, $49 there. None of them looks worth a phone call, so none of them gets one.</p>
+<p>Then they add up. A tool you stopped using in July still bills every month. A plan that was $29 quietly becomes $35. A checkout that glitched charged you twice, and the second charge sits three lines below the first where nobody looks.</p>
+<p>It&rsquo;s worse at tax time. The IRS says a business expense must be both ordinary (common and accepted in your field) and necessary (helpful and appropriate for your business). A subscription nobody uses, or a personal streaming plan on the business card, is hard to call either. And a duplicate charge that was refunded isn&rsquo;t an expense at all.</p>
+
+<h2>What a clean subscription list looks like</h2>
+<p>One list. Every recurring charge, its vendor, its amount, how often it bills, who uses it, and whether it&rsquo;s business or personal. Duplicates refunded. Unused tools canceled. Your books match your statements. That takes an AI tool about ten minutes once you have the export.</p>
+
+<h2>The prompt</h2>
+<div class="callout"><b>The prompt.</b> Here are my business card and bank transactions for September through November 2026 [paste or attach an export with date, description and amount]. Do four things. (1) List every recurring charge: vendor, amount, how often it bills, first and last date seen. (2) Flag any two charges from the same vendor with the same amount within 5 days of each other as possible duplicates. (3) Flag any recurring charge whose amount went up, with the old and new amount. (4) Flag anything that looks personal, such as streaming, groceries or gym memberships. Show totals per month for recurring charges. Don&rsquo;t guess vendor names you can&rsquo;t read; list them as unclear.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A two-person marketing studio, three months of card charges.<br>
+<b>Recurring charges found:</b> 11, totaling $612 a month.<br>
+<b>Possible duplicate:</b> design software, $54.99 on Nov 3 and again on Nov 4. The statement shows both posted. The vendor confirmed a billing error and refunded $54.99.<br>
+<b>Price increase:</b> email tool went from $29 to $35 in October.<br>
+<b>Unused:</b> a scheduling app at $16 a month; nobody had logged in since July.<br>
+<b>Personal:</b> a $15.49 streaming plan on the business card.<br>
+<b>After cleanup:</b> $612 &minus; $16 &minus; $15.49 = $580.51 a month of business subscriptions, plus a one-time refund of $54.99.</div>
+
+<h2>How to check each flag</h2>
+<ol>
+<li><b>Duplicates: open the statement.</b> Some &ldquo;duplicates&rdquo; are a pending charge and a posted charge, or two real purchases. Only a charge that posted twice is a real duplicate. Ask the vendor first; if that fails, check your card agreement for how and by when to dispute it.</li>
+<li><b>Match each charge to an invoice or receipt.</b> The IRS lists account statements, credit card receipts and statements, and invoices among the documents that support your books. Keep them with your records.</li>
+<li><b>Book refunds against the original expense,</b> so the duplicate and its refund cancel out in the same account.</li>
+<li><b>Move personal charges out of business expenses.</b> Record them as owner&rsquo;s draws (or as your business structure requires), and move the subscription to a personal card. See <a href="/ai-accounting/separate-business-personal-expenses-ai/">separating business and personal expenses</a>.</li>
+<li><b>Cancel, then confirm.</b> After you cancel, check the next statement to make sure the charge stopped.</li>
+</ol>
+<p><b>AI finds the pattern. The statement and the invoice prove it.</b> For more on categories, see <a href="/ai-accounting/ai-prompts-categorize-transactions/">AI prompts to categorize transactions</a>, and for matching to the bank, <a href="/ai-accounting/credit-card-reconciliation-ai/">credit card reconciliation with AI</a>.</p>
+
+<div class="callout"><b>State note.</b> Some software subscriptions are subject to sales tax in some states and not in others. If a vendor charges you sales tax, keep it with the expense and check your state tax agency&rsquo;s rules if you&rsquo;re unsure.</div>
+
+<h2>Spot duplicate charges and subscription creep every quarter</h2>
+<p>Run the prompt once a quarter. It takes ten minutes, and it fits into a <a href="/bookkeeping/monthly-close-checklist-ai/">monthly close checklist</a>. Rather have someone watch every charge for you?</p>''',
+ "Want every charge checked against a receipt each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: What kind of records should I keep","https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep"),
+  ("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583")],
+ "ai-duplicate-charges-subscriptions"),
 ]

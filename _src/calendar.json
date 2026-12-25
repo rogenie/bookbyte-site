@@ -545,7 +545,9 @@
    "hub": "ai-accounting",
    "path": "/ai-accounting/ai-duplicate-charges-subscriptions/",
    "title": "How to use AI to spot duplicate charges and subscription creep",
-   "status": "todo"
+   "status": "published",
+   "url": "https://bookbytellc.com/ai-accounting/ai-duplicate-charges-subscriptions/",
+   "note": "2026-12-25 run: title shortened to 'Use AI to spot duplicate charges and subscription creep' (60-character limit); H1 keeps the full title."
   },
   {
    "date": "2026-12-28",
