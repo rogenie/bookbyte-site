@@ -1030,6 +1030,18 @@
    "linkedin_post": "_src/social/linkedin/2026-12-24-quickbooks-in-claude-categorize-reconcile.md",
    "drive_copy": "https://drive.google.com/file/d/1zQG8wVgC53-a-_pzuOHGpuTfCLvrQGg8/view",
    "note": "AI update live-checked on Intuit's announcement, Claude Help Center article and Intuit's QuickBooks Free page: GA in US, all Claude plans, approval before posting, change log, Free plan one bank account, older connector ends January 2027. Removed: the brief's claim that it is QuickBooks Online only (not stated on vendor pages); reconciliation on the Free plan not claimed."
+  },
+  {
+   "date": "2026-12-25",
+   "at": "05:49 PST",
+   "result": "published",
+   "path": "/ai-accounting/ai-duplicate-charges-subscriptions/",
+   "facts_checked": 4,
+   "removed": 1,
+   "live_verified": false,
+   "linkedin_post": "_src/social/linkedin/2026-12-25-ai-duplicate-charges-subscriptions.md",
+   "drive_copy": "https://drive.google.com/file/d/1NddCt7_kCVOrkgm8MoXWNP0t3RRjEdve/view",
+   "note": "Facts checked against IRS 'What kind of records should I keep' (updated 2026-08-03) and Pub 583 (ordinary and necessary definitions, splitting mixed use). Removed: a specific card-dispute deadline (consumer-law window doesn't clearly apply to business cards); the guide says to check the card agreement instead. Title shortened to fit 60 characters."
   }
  ]
 }
