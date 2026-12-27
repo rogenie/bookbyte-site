@@ -654,6 +654,28 @@
    "status": "todo"
   },
   {
+   "date": "2027-01-07",
+   "hub": "ai-accounting",
+   "path": "/ai-accounting/chatgpt-dot-email-check-invoices/",
+   "title": "ChatGPT dot email: check contractor invoices vs quotes",
+   "status": "todo",
+   "kind": "ai-update",
+   "brief": {
+    "news": "ChatGPT's release notes (Dec 15, 2026) say 'Email your dot' is rolling out on ChatGPT Plus: your dot gets its own email address, you can forward or CC it on threads with attachments, and the example given is forwarding a contractor's invoice to compare it against the quote. Only the user can give it instructions; it can send email from its own address.",
+    "source": "https://openai.com/products/release-notes/",
+    "source_date": "2026-12-15",
+    "who": "ChatGPT Plus (rolling out), Pro and Business; off by default on Enterprise during preview. Dots overview (Dec 2): https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/ (Plus, Pro, Business; not Free or Go). Re-check on the day that email is live on Plus.",
+    "task": "Checking contractor and vendor invoices against the agreed quote before you pay, and keeping the invoice for your records.",
+    "angle": "Teach: forward one invoice plus the original quote to your dot with a prompt that lists every line that differs (rate, hours, materials, tax, total) and anything missing from the quote. Made-up example: a $2,400 quote vs a $2,760 invoice with one extra line and one math error. Check: recompute totals yourself, confirm the vendor's name and payment details match your W-9 on file (never pay new bank details from an email alone), keep approval on before the dot sends any email, and save the invoice in your records. Don't forward bank statements or full account numbers.",
+    "cta": "monthly-books",
+    "links": [
+     "/deductions/collect-w9-contractors-ai/",
+     "/ai-accounting/ai-duplicate-charges-subscriptions/",
+     "/deductions/send-1099-nec-by-january-31/"
+    ]
+   }
+  },
+  {
    "date": "2027-01-08",
    "hub": "ai-accounting",
    "path": "/ai-accounting/ai-vs-bookkeeper-vs-diy/",
