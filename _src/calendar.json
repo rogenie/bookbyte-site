@@ -554,7 +554,8 @@
    "hub": "bookkeeping",
    "path": "/bookkeeping/monthly-close-checklist-ai/",
    "title": "A monthly close checklist, with AI prompts",
-   "status": "todo"
+   "status": "published",
+   "url": "https://bookbytellc.com/bookkeeping/monthly-close-checklist-ai/"
   },
   {
    "date": "2026-12-29",

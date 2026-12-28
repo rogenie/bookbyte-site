@@ -3635,4 +3635,62 @@ article("/ai-accounting/ai-duplicate-charges-subscriptions/","/ai-accounting/","
  [("IRS: What kind of records should I keep","https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep"),
   ("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583")],
  "ai-duplicate-charges-subscriptions"),
+article("/bookkeeping/monthly-close-checklist-ai/","/bookkeeping/","Bookkeeping",
+ "A monthly close checklist, with AI prompts",
+ "A monthly close checklist, with AI prompts",
+ "A monthly close checklist for small businesses: eight steps, an AI prompt for each hard one, a made-up example, and how to check the result.",
+ "2026-12-28",
+ "It&rsquo;s the 10th. You haven&rsquo;t looked at last month&rsquo;s books. You have a feeling the numbers are off, but you don&rsquo;t know where, and next month is already piling on top.",
+ '''<div class="callout"><b>Quick answer.</b> A monthly close checklist is a short list you run after each month ends: bring in every transaction, categorize, reconcile every bank and card account to its statement, match receipts, review open invoices and bills, check the profit and loss, set aside tax, and lock the month. AI speeds up the categorizing, matching and review steps. The statements are still the proof.</div>
+
+<h2>Why a monthly close checklist matters</h2>
+<p>Without a close, mistakes pile up. A missed deposit in March becomes a mystery in December. A duplicate charge nobody spotted gets deducted. By tax time you&rsquo;re fixing twelve months at once.</p>
+<p>And you&rsquo;re flying blind in between. If your books are three months behind, you don&rsquo;t know whether you made money last month, or how much to set aside for taxes.</p>
+<p>A close fixes both. Each month gets checked once, while the details are fresh, and then it&rsquo;s done.</p>
+
+<h2>The monthly close checklist</h2>
+<ol>
+<li><b>Bring everything in.</b> Make sure every bank, card, payment app and platform payout for the month is in your books.</li>
+<li><b>Categorize.</b> Every transaction gets a category. Nothing left in &ldquo;uncategorized.&rdquo;</li>
+<li><b>Reconcile every account.</b> Each bank and card account&rsquo;s ending balance matches its statement to the cent.</li>
+<li><b>Match receipts.</b> The IRS says supporting documents like receipts, invoices and statements back up the entries in your books and on your return.</li>
+<li><b>Review money owed both ways.</b> Who owes you (open invoices) and who you owe (unpaid bills).</li>
+<li><b>Read the profit and loss.</b> Compare it to last month. Any big swing needs a reason.</li>
+<li><b>Set aside tax.</b> If you pay estimated tax, move this month&rsquo;s share to a tax savings account.</li>
+<li><b>Lock the month.</b> Close the period in your software so nobody changes it by accident, and save the statements and reports.</li>
+</ol>
+
+<h2>AI prompts for the hard steps</h2>
+<div class="callout"><b>The prompt (steps 2 and 4).</b> Here are my November 2026 transactions [paste or attach] and my chart of accounts. Propose a category for each transaction. List anything you&rsquo;re unsure about, anything that looks personal, and any transfer between my own accounts separately. Then list every transaction over $75 that has no receipt matched, so I can find the receipt. Don&rsquo;t guess.</div>
+
+<div class="callout"><b>The prompt (step 6).</b> Here are my profit and loss reports for October and November 2026. List every line that changed by more than 20% or $500, with both amounts. For each, suggest what to check: a missed transaction, a duplicate, a miscategorized charge, or a real change. Don&rsquo;t assume it&rsquo;s a real change.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A bakery closing November.<br>
+<b>Reconciled:</b> checking and one card, both to the cent.<br>
+<b>Receipts missing:</b> 3 charges over $75; 2 found in email, 1 still missing and noted.<br>
+<b>P&amp;L swing:</b> supplies jumped from $1,900 to $3,100. The AI flagged it. One flour order was booked twice ($1,200). Fixed: supplies are $1,900 again.<br>
+<b>Set aside:</b> 25% of $4,000 profit = $1,000 moved to tax savings (her own planning rate, not a rule).<br>
+<b>Locked:</b> November closed on Dec 9.</div>
+
+<h2>How to check the close</h2>
+<ol>
+<li><b>Every reconciliation ties out.</b> If the difference isn&rsquo;t zero, the month isn&rsquo;t closed.</li>
+<li><b>Uncategorized is empty.</b></li>
+<li><b>Every swing has a reason</b> written next to it.</li>
+<li><b>Keep the records.</b> The IRS says to keep records for 3 years in general, 6 years if you didn&rsquo;t report income you should have (more than 25% of the gross income shown on your return), and employment tax records for at least 4 years.</li>
+</ol>
+<p><b>AI does the sorting. The statements close the month.</b> For the bank step, see <a href="/ai-accounting/ai-bank-reconciliation/">AI bank reconciliation</a>; for the card step, <a href="/ai-accounting/credit-card-reconciliation-ai/">credit card reconciliation with AI</a>.</p>
+
+<div class="callout"><b>Timing note.</b> The IRS lists Jan. 15 of the following year as the due date for estimated tax on income from Sept. 1 to Dec. 31. That&rsquo;s Friday, January 15, 2027, for 2026. Close December early so you know what to pay. See <a href="/estimated-taxes/q4-estimated-payment-january-15-2027/">the Q4 estimated payment checklist</a>.</div>
+
+<div class="callout"><b>State note.</b> If your state has its own estimated tax or sales tax filings, add them to step 7. California, for example, splits 2026 estimated tax into 30%, 40%, 0% and 30% installments, the last due January 15, 2027, per the FTB&rsquo;s Form 540-ES instructions; see <a href="/estimated-taxes/quarterly-estimated-taxes-california/">quarterly estimated taxes in California</a>.</div>
+
+<h2>Run your first monthly close checklist this week</h2>
+<p>Start with November. It takes a few hours the first time and less each month after. At year-end, add the <a href="/bookkeeping/year-end-bookkeeping-checklist-ai/">year-end bookkeeping checklist</a>. Rather have someone close every month for you?</p>''',
+ "Want every month closed, reconciled and reviewed for you? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: How long should I keep records?","https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records"),
+  ("IRS: What kind of records should I keep","https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep"),
+  ("IRS: Estimated tax FAQs","https://www.irs.gov/faqs/estimated-tax"),
+  ("California FTB: 2026 Instructions for Form 540-ES","https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html")],
+ "monthly-close-checklist-ai"),
 ]
