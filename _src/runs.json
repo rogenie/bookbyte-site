@@ -670,5 +670,29 @@
   "linkedin_post": "_src/social/linkedin/2026-12-28-monthly-close-checklist-ai.md",
   "drive_copy": "https://drive.google.com/file/d/1eFHZeb-w37qKiC9iVHUICeNWv583a4wA/view",
   "note": "Facts checked against IRS 'How long should I keep records?' (updated 2026-06-30), 'What kind of records should I keep', Estimated tax FAQs (updated 2026-10-16), and FTB 2026 Form 540-ES instructions. Removed: a vague California estimated tax line, replaced with the sourced 30/40/0/30 installment schedule. Example's 25% set-aside labeled as the owner's own planning rate."
+ },
+ {
+  "date": "2026-12-29",
+  "at": "05:50 PST",
+  "result": "held",
+  "path": "/ai-accounting/gemini-small-business-finance-tools/",
+  "facts_checked": 3,
+  "removed": 0,
+  "live_verified": false,
+  "linkedin_post": null,
+  "drive_copy": null,
+  "note": "AI update failed live check for the sixth time: Google's Oct 20 post still says 'beginning to roll out in the coming days' with no update; Gemini release notes (latest 2026.12.15) don't mention the business hub, finance skills or Xero. Moved to 2027-01-12."
+ },
+ {
+  "date": "2026-12-29",
+  "at": "05:50 PST",
+  "result": "published",
+  "path": "/deductions/send-1099-nec-by-january-31/",
+  "facts_checked": 9,
+  "removed": 1,
+  "live_verified": false,
+  "linkedin_post": "_src/social/linkedin/2026-12-29-send-1099-nec-by-january-31.md",
+  "drive_copy": "https://drive.google.com/file/d/1W5a2zCdZs2AM6bsDnUZCzJCefhRh6Cxr/view",
+  "note": "Substitute pulled forward from 2026-12-30 for the moved Gemini AI update (no new Tuesday AI update passed the keep rules: Gemini's Dec 15 release notes are Mac/Windows features, not a bookkeeping task). Title changed to February 1, 2027. Facts checked against the Dec 2026 1099-MISC/NEC instructions, Pub 509 (2027) and Pub 1099 (2026). Removed: a specific backup withholding rate (not on the fetched pages). 2026-12-30 is now an empty slot. Note: the published year-end checklist guide still says 'January 31, 2027' for 1099-NEC filing."
  }
 ]
