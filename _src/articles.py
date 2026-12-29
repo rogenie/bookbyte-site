@@ -3693,4 +3693,55 @@ article("/bookkeeping/monthly-close-checklist-ai/","/bookkeeping/","Bookkeeping"
   ("IRS: Estimated tax FAQs","https://www.irs.gov/faqs/estimated-tax"),
   ("California FTB: 2026 Instructions for Form 540-ES","https://www.ftb.ca.gov/forms/2026/2026-540-es-instructions.html")],
  "monthly-close-checklist-ai"),
+article("/deductions/send-1099-nec-by-january-31/","/deductions/","Deductions",
+ "Send 1099-NECs to contractors by February 1, 2027",
+ "How to send 1099-NECs to your contractors by February 1, 2027",
+ "How to send 1099-NECs for 2026: the $2,000 threshold, the February 1, 2027 deadline, who gets one, and an AI prompt to build your list from your books.",
+ "2026-12-29",
+ "You paid a designer, a bookkeeper and a handyman this year. One of them needs a 1099-NEC from you by February 1. You&rsquo;re not sure which one, and you don&rsquo;t have all their tax IDs.",
+ '''<div class="callout"><b>Quick answer.</b> For 2026, you send Form 1099-NEC to each non-employee you paid <b>$2,000 or more</b> for services, and file it with the IRS. Both are usually due January 31, but January 31, 2027 is a Sunday, so the IRS lists <b>February 1, 2027</b>. Card and payment-app payments are left out (they go on Form 1099-K), and most payments to corporations are exempt. AI can build your list from your books in minutes.</div>
+
+<h2>Why sending 1099-NECs goes wrong</h2>
+<p>The list lives in your head. You remember the big contractors and forget the small ones who crossed the line in December.</p>
+<p>The rules changed too. For tax years beginning after 2025, the IRS raised the 1099-NEC threshold to $2,000. Plenty of owners still use the old $600 number and send forms nobody needs, or hunt for tax IDs they don&rsquo;t need.</p>
+<p>And payment method matters. The IRS says payments made by credit card or payment card, and certain third-party network payments, are reported on Form 1099-K by the payment company, not on your 1099-NEC. Pay a contractor $3,000 by card and you don&rsquo;t send a 1099-NEC for it.</p>
+
+<h2>Who gets a 1099-NEC</h2>
+<ol>
+<li><b>Not your employee.</b> Box 1 covers nonemployee compensation for services: fees, commissions, and parts or materials that are incidental to the service.</li>
+<li><b>$2,000 or more in 2026,</b> per the IRS&rsquo;s December 2026 instructions. The IRS says the threshold may be adjusted for inflation starting in 2027.</li>
+<li><b>Paid by cash, check or bank transfer.</b> Card and payment-app payments go on Form 1099-K instead.</li>
+<li><b>Not a corporation, usually.</b> Payments to corporations, including LLCs taxed as C or S corporations, generally don&rsquo;t need one. Legal services are the big exception: payments to attorneys are reported even if they&rsquo;re a corporation.</li>
+</ol>
+<p>You need each contractor&rsquo;s tax ID, usually from Form W-9. See <a href="/deductions/collect-w9-contractors-ai/">how to collect W-9s with AI</a> and <a href="/deductions/1099-nec-2000-threshold/">the $2,000 threshold, explained</a>.</p>
+
+<h2>Build your list with AI</h2>
+<div class="callout"><b>The prompt.</b> Here are my 2026 payments to vendors and contractors [paste or attach an export with date, payee, amount, payment method, and what it was for]. Group payments by payee and total them. Split each payee&rsquo;s total by payment method: (a) cash, check, ACH or bank transfer; (b) credit card, debit card or payment app. Using only group (a), list every payee who reached $2,000 or more. For each, show whether I have a W-9 on file [attach my W-9 list] and whether the W-9 says corporation. Flag any payee that might be an employee, any attorney, and any payee name that looks like a duplicate. Don&rsquo;t give tax advice.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A small landscaping business, 2026.<br>
+<b>Designer:</b> $4,800 by bank transfer. Individual. W-9 on file. <b>Gets a 1099-NEC.</b><br>
+<b>Bookkeeper:</b> $3,600, half by check and half by card. Check portion $1,800, under $2,000. <b>No 1099-NEC.</b><br>
+<b>Handyman:</b> $2,150 by check, including $300 of parts for the job. Individual. W-9 missing. <b>Gets a 1099-NEC; request the W-9 now.</b><br>
+<b>Equipment repair shop:</b> $5,200 by check. W-9 says S corporation. <b>Generally no 1099-NEC.</b><br>
+<b>Attorney:</b> $2,500 by check. Law firm is a corporation. <b>Gets a 1099-NEC anyway</b> (legal services).</div>
+
+<h2>Send 1099-NECs by February 1, 2027</h2>
+<ol>
+<li><b>Check every total against your books.</b> AI built the list; your payment records prove it.</li>
+<li><b>Get missing W-9s now.</b> Publication 1099 lists a payee&rsquo;s failure to give a tax ID as a trigger for backup withholding; see it for how that works.</li>
+<li><b>Count your returns.</b> If you file 10 or more information returns in total (all types combined), the IRS requires you to e-file. Our <a href="/ai-accounting/irs-iris-1099-e-filing-fire-retiring/">IRIS e-filing guide</a> covers IRIS, which the IRS calls a no-cost online way to e-file information returns.</li>
+<li><b>Send the recipient copies and file with the IRS</b> by February 1, 2027.</li>
+<li><b>Keep a copy</b> of every form and the payment records behind it.</li>
+</ol>
+<p><b>AI sorts the payments. Your records and the W-9s decide who gets a form.</b></p>
+
+<div class="callout"><b>State note.</b> Some states require their own copy of 1099-NEC, or have their own filing program. Check your state tax agency&rsquo;s rules before you file.</div>
+
+<h2>Start today</h2>
+<p>Export your 2026 vendor payments and run the prompt. It fits into your <a href="/bookkeeping/year-end-bookkeeping-checklist-ai/">year-end bookkeeping checklist</a>. Rather have contractor payments tracked for you all year?</p>''',
+ "Want contractor payments, W-9s and every account kept in order all year? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Instructions for Forms 1099-MISC and 1099-NEC (Rev. December 2026)","https://www.irs.gov/pub/irs-pdf/i1099mec.pdf"),
+  ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf"),
+  ("IRS: Publication 1099 (2026), General Instructions for Certain Information Returns","https://www.irs.gov/publications/p1099")],
+ "send-1099-nec-by-january-31"),
 ]
