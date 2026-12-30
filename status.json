@@ -1,5 +1,5 @@
 {
- "built": "2026-12-29",
+ "built": "2026-12-30",
  "cadence": "Weekdays: evergreen Mon/Wed/Fri, AI updates Tue/Thu (see _src/TOPICS.md)",
  "items": [
   {
@@ -344,6 +344,13 @@
    "status": "written",
    "title": "Send 1099-NECs to contractors by February 1, 2027",
    "url": "https://bookbytellc.com/deductions/send-1099-nec-by-january-31/"
+  },
+  {
+   "date": "2026-12-30",
+   "hub": "deductions",
+   "status": "written",
+   "title": "Startup costs deduction: sort pre-launch spending with AI",
+   "url": "https://bookbytellc.com/deductions/startup-costs-deduction-ai/"
   },
   {
    "date": "2026-12-31",

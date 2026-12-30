@@ -3744,4 +3744,54 @@ article("/deductions/send-1099-nec-by-january-31/","/deductions/","Deductions",
   ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf"),
   ("IRS: Publication 1099 (2026), General Instructions for Certain Information Returns","https://www.irs.gov/publications/p1099")],
  "send-1099-nec-by-january-31"),
+article("/deductions/startup-costs-deduction-ai/","/deductions/","Deductions",
+ "Startup costs deduction: sort pre-launch spending with AI",
+ "Startup costs deduction: sort your pre-launch spending with AI",
+ "Startup costs deduction: the IRS $5,000 rule, the $50,000 phase-down, 180-month amortization, and an AI prompt to sort what you spent before launch.",
+ "2026-12-30",
+ "You spent months getting ready: a logo, a website, a training course, a trip to meet suppliers. Then you opened for business in July. Now you&rsquo;re wondering if any of that spending counts.",
+ '''<div class="callout"><b>Quick answer.</b> The startup costs deduction lets you elect to deduct up to <b>$5,000</b> of business start-up costs and up to $5,000 of organizational costs in the year your business begins. Each $5,000 limit is reduced by the amount your costs go over <b>$50,000</b>. The rest is amortized over <b>180 months</b>, starting the month you begin business operations. AI can sort a pile of pre-launch receipts into the right groups in minutes.</div>
+
+<h2>Why the startup costs deduction gets missed</h2>
+<p>Pre-launch spending is messy. Some of it went on a personal card. Some of it was in last year&rsquo;s bank statements. None of it is in your bookkeeping software, because you didn&rsquo;t have bookkeeping software yet.</p>
+<p>So it gets forgotten, or it gets thrown into the first month&rsquo;s expenses as if the business were already open. Neither is right. The IRS says start-up costs are generally capital expenses, which is why they have their own rules.</p>
+
+<h2>The rules, in plain words</h2>
+<ol>
+<li><b>Start-up costs</b> are what you spend to get ready before the business begins. The IRS gives examples: advertising, travel, surveys and training.</li>
+<li><b>Organizational costs</b> are a separate group with their own $5,000 limit. Ask your preparer which of your costs belong there.</li>
+<li><b>Up to $5,000 each,</b> deducted in the year your business begins, if you elect it. The IRS says you don&rsquo;t need to attach a statement to make the election for costs paid after September 8, 2008, and that once made, the election can&rsquo;t be undone.</li>
+<li><b>Over $50,000, the limit shrinks.</b> The $5,000 is reduced by the amount your costs exceed $50,000.</li>
+<li><b>The rest is amortized</b> evenly over 180 months, starting the month you begin business operations. It&rsquo;s reported through Form 4562.</li>
+<li><b>Equipment is different.</b> Things you&rsquo;ll keep using, like a laptop, are usually depreciated once placed in service. See <a href="/deductions/expense-or-depreciate-equipment-ai/">expense or depreciate equipment</a>.</li>
+</ol>
+
+<h2>Sort your startup costs with AI</h2>
+<div class="callout"><b>The prompt.</b> My business began operations on [date]. Here are my transactions from before that date, from my personal and business accounts [paste or attach date, payee, amount, description]. Find everything that could be a business start-up cost. For each, list: date, payee, amount, what it was for, and a group: (A) possible start-up cost, such as advertising, travel, research or training; (B) possible organizational cost, such as fees to form the business; (C) equipment or other property I&rsquo;ll keep using; (D) probably personal. Total each group. Flag anything with no receipt. Don&rsquo;t decide what&rsquo;s deductible; I&rsquo;ll check with my preparer.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A dog trainer who opened on July 1, 2026.<br>
+<b>Group A, start-up costs:</b> logo and website $2,400, certification course $3,900, supplier trip $1,100, launch ads $800. Total $8,200.<br>
+<b>Group C, equipment:</b> laptop $1,600, handled separately.<br>
+<b>Group D, personal:</b> a $120 dinner with family, removed.<br>
+<b>The math:</b> $8,200 is under $50,000, so the full $5,000 can be deducted in 2026. The other $3,200 is amortized over 180 months: about $17.78 a month, or $106.67 for July through December 2026.<br>
+<b>If she&rsquo;d spent $53,000:</b> the $5,000 limit would shrink by $3,000, to $2,000.</div>
+
+<h2>How to check the AI&rsquo;s sort</h2>
+<ol>
+<li><b>Confirm your start date.</b> The date your business began operations sets the deduction year and the first month of amortization.</li>
+<li><b>Match every item to a receipt</b> or statement. Pre-launch costs on personal cards still need proof.</li>
+<li><b>Recheck the totals</b> and the $50,000 test yourself.</li>
+<li><b>Record it in your books</b> as an opening entry, so your first year&rsquo;s numbers are complete. See <a href="/ai-accounting/catch-up-bookkeeping-with-ai/">catch-up bookkeeping with AI</a>.</li>
+<li><b>Give your preparer the list</b> with receipts, grouped A to D.</li>
+</ol>
+<p><b>AI sorts the receipts. The receipts, your start date and your preparer decide the deduction.</b></p>
+
+<div class="callout"><b>State note.</b> States don&rsquo;t always follow the federal rules for amortizing business costs. Check your state tax agency, or ask your preparer, before you assume your state deduction matches.</div>
+
+<h2>Claim your startup costs deduction this tax season</h2>
+<p>If you opened in 2026, run the prompt before your tax appointment. See <a href="/ai-accounting/tax-appointment-prep-with-ai/">preparing for your tax appointment with AI</a>. Rather have your first-year return prepared from your records?</p>''',
+ "Opened your business in 2026? At <a href=\"CTAURL\">Computatio</a>, we prepare returns from your records and check each deduction against them, start-up costs included. Simple Return $350, Self-Employed Return $600.",
+ [("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583"),
+  ("IRS: Instructions for Form 4562 (2025)","https://www.irs.gov/pub/irs-prior/i4562--2025.pdf")],
+ "startup-costs-deduction-ai"),
 ]

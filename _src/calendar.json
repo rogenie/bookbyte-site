@@ -567,6 +567,15 @@
    "url": "https://bookbytellc.com/deductions/send-1099-nec-by-january-31/"
   },
   {
+   "date": "2026-12-30",
+   "hub": "deductions",
+   "path": "/deductions/startup-costs-deduction-ai/",
+   "title": "Startup costs deduction: sort pre-launch spending with AI",
+   "status": "published",
+   "url": "https://bookbytellc.com/deductions/startup-costs-deduction-ai/",
+   "note": "Substitute (new evergreen guide) written 2026-12-30 to fill the empty slot left when 'Send 1099-NECs to contractors by February 1, 2027' was pulled forward to 2026-12-29."
+  },
+  {
    "date": "2026-12-31",
    "hub": "ai-accounting",
    "path": "/ai-accounting/claude-sheets-expense-tracker/",
