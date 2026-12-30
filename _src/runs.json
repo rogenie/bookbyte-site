@@ -694,5 +694,17 @@
   "linkedin_post": "_src/social/linkedin/2026-12-29-send-1099-nec-by-january-31.md",
   "drive_copy": "https://drive.google.com/file/d/1W5a2zCdZs2AM6bsDnUZCzJCefhRh6Cxr/view",
   "note": "Substitute pulled forward from 2026-12-30 for the moved Gemini AI update (no new Tuesday AI update passed the keep rules: Gemini's Dec 15 release notes are Mac/Windows features, not a bookkeeping task). Title changed to February 1, 2027. Facts checked against the Dec 2026 1099-MISC/NEC instructions, Pub 509 (2027) and Pub 1099 (2026). Removed: a specific backup withholding rate (not on the fetched pages). 2026-12-30 is now an empty slot. Note: the published year-end checklist guide still says 'January 31, 2027' for 1099-NEC filing."
+ },
+ {
+  "date": "2026-12-30",
+  "at": "05:50 PST",
+  "result": "published",
+  "path": "/deductions/startup-costs-deduction-ai/",
+  "facts_checked": 7,
+  "removed": 1,
+  "live_verified": false,
+  "linkedin_post": "_src/social/linkedin/2026-12-30-startup-costs-deduction-ai.md",
+  "drive_copy": "https://drive.google.com/file/d/1bUEz8yY9DYJjejNI4uzSq0rg586pZnQM/view",
+  "note": "Substitute (new evergreen guide) for the empty 2026-12-30 slot, left when the 1099-NEC guide was pulled forward to 2026-12-29. Facts checked against IRS Pub 583 ($5,000 start-up and organizational limits, $50,000 reduction, examples, capital expenses) and 2025 Form 4562 instructions (180 months from the month operations begin; no statement needed for post-Sept 8, 2008 costs; election irrevocable). Removed: a specific Schedule C line number for start-up costs (2026 instructions section not retrievable); the 2026 Schedule C instructions were not used as a source."
  }
 ]
