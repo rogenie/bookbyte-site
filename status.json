@@ -1108,6 +1108,18 @@
    "linkedin_post": "_src/social/linkedin/2026-12-30-startup-costs-deduction-ai.md",
    "drive_copy": "https://drive.google.com/file/d/1bUEz8yY9DYJjejNI4uzSq0rg586pZnQM/view",
    "note": "Substitute (new evergreen guide) for the empty 2026-12-30 slot, left when the 1099-NEC guide was pulled forward to 2026-12-29. Facts checked against IRS Pub 583 ($5,000 start-up and organizational limits, $50,000 reduction, examples, capital expenses) and 2025 Form 4562 instructions (180 months from the month operations begin; no statement needed for post-Sept 8, 2008 costs; election irrevocable). Removed: a specific Schedule C line number for start-up costs (2026 instructions section not retrievable); the 2026 Schedule C instructions were not used as a source."
+  },
+  {
+   "date": "2026-12-31",
+   "at": "05:49 PST",
+   "result": "published",
+   "path": "/ai-accounting/claude-sheets-expense-tracker/",
+   "facts_checked": 6,
+   "removed": 1,
+   "live_verified": false,
+   "linkedin_post": "_src/social/linkedin/2026-12-31-claude-sheets-expense-tracker.md",
+   "drive_copy": "https://drive.google.com/file/d/1tnkFMEsTyArwgjExEOWVghCRQo3QY-FR/view",
+   "note": "AI update live-checked on Claude's Dec 17 changelog (GA, rolling out on all plans including Free; Enterprise default-on Jan 6 for eligible orgs) and the Sheets/Whiteboards/Data article (tabs, formulas, formatting, drop-downs, outlined edits, simple features, export to .xlsx/CSV, Team on by default). Removed: the brief's 'paid plans only' and 'web, desktop and mobile' claims (superseded or not stated on vendor pages)."
   }
  ]
 }
