@@ -3794,4 +3794,53 @@ article("/deductions/startup-costs-deduction-ai/","/deductions/","Deductions",
  [("IRS: Publication 583, Starting a Business and Keeping Records","https://www.irs.gov/publications/p583"),
   ("IRS: Instructions for Form 4562 (2025)","https://www.irs.gov/pub/irs-prior/i4562--2025.pdf")],
  "startup-costs-deduction-ai"),
+article("/ai-accounting/claude-sheets-expense-tracker/","/ai-accounting/","AI for Accounting",
+ "Claude Sheets: build an expense tracker you can check",
+ "Claude Sheets: build an expense tracker you can check",
+ "Claude Sheets is now on all Claude plans, including Free. Build a 3-tab expense tracker with one prompt, then check every formula and total.",
+ "2026-12-31",
+ "You keep receipts in a shoebox and expenses in your head. You&rsquo;ve tried a spreadsheet before, but setting up the formulas took a weekend and you gave up in February.",
+ '''<div class="callout"><b>Quick answer.</b> As of December 31, 2026, Claude Sheets is generally available on all Claude plans, including Free (Claude&rsquo;s changelog, Dec 17). Claude builds a spreadsheet with tabs, formulas, formatting and drop-downs from one prompt, and outlines each cell it edits so you can track changes. Use it to build a 3-tab expense tracker, then check three formulas by hand and tie the total to your bank statement.</div>
+
+<h2>Why a Claude Sheets expense tracker beats the blank spreadsheet</h2>
+<p>A blank spreadsheet is where good intentions die. You need columns, categories, a drop-down so &ldquo;Supplies&rdquo; doesn&rsquo;t become &ldquo;supplys,&rdquo; and totals that update. Most owners never get that far.</p>
+<p>The risk with letting AI build it is the opposite one: a tracker that looks finished but has a formula that skips a row. Nobody notices until tax time.</p>
+
+<h2>What&rsquo;s new</h2>
+<ul>
+<li><b>Generally available Dec 17, 2026,</b> rolling out on all plans, including Free. It launched in beta on November 10 for paid plans.</li>
+<li><b>What it builds:</b> sheets with multiple tabs, formulas, formatting and drop-downs, often from a single prompt.</li>
+<li><b>Tracked edits:</b> when Claude edits cells, it outlines each new edit so you can see what changed.</li>
+<li><b>Simple for now.</b> Claude calls the features simple, with more planned. For full Excel features, export to .xlsx or CSV.</li>
+<li><b>Admins:</b> on by default for Team plans. On Enterprise, Claude says it turns on by default on January 6 for eligible organizations that haven&rsquo;t chosen a setting (Organization settings &gt; Artifacts).</li>
+</ul>
+<p>Earlier, we built a similar summary with <a href="/ai-accounting/chatgpt-google-sheets-expense-summary/">ChatGPT for Google Sheets</a>. What&rsquo;s new here is that the sheet lives in the chat and Claude edits it with you.</p>
+
+<h2>The prompt</h2>
+<div class="callout"><b>The prompt.</b> Build me an expense tracker sheet with three tabs. Tab 1, &ldquo;Log&rdquo;: columns for date, vendor, description, amount, category (a drop-down: Advertising, Software, Supplies, Meals, Travel, Phone and internet, Fees, Other), payment account, and &ldquo;Receipt on file&rdquo; (Yes/No drop-down). Tab 2, &ldquo;Monthly totals&rdquo;: totals by category for each month, using formulas that read the Log tab, plus a grand total. Tab 3, &ldquo;Reconcile&rdquo;: for one card account, enter the statement&rsquo;s total charges for the month, compare it to the Log&rsquo;s total for that account and month, and show the difference. Add 12 rows of made-up sample data so I can test it. Don&rsquo;t use real account numbers.</div>
+
+<div class="callout"><b>Example (made-up data).</b> A tutoring business, November, one card.<br>
+<b>Log:</b> 12 transactions totaling $1,284.60. Software $310, Advertising $425, Supplies $186.40, Phone and internet $95, Fees $38.20, Meals $230.<br>
+<b>Receipts:</b> 10 of 12 marked Yes; the two No&rsquo;s are flagged.<br>
+<b>Reconcile:</b> card statement total $1,324.60. Difference $40.<br>
+<b>Found:</b> a $40 software charge was on the statement but missing from the log. Added; difference now $0.</div>
+
+<h2>How to check your Claude Sheets tracker</h2>
+<ol>
+<li><b>Review the outlined edits.</b> Every cell Claude changed is marked. Read them before you trust the sheet.</li>
+<li><b>Spot-check three formulas by hand.</b> Add one category for one month with a calculator. Check that the grand total covers every row, including the last one.</li>
+<li><b>Test the drop-down.</b> Type a misspelled category and make sure the sheet rejects it.</li>
+<li><b>Tie it to the statement.</b> The Reconcile tab&rsquo;s difference must be $0. If not, find the missing or extra line.</li>
+<li><b>Export a copy</b> to .xlsx or CSV each month for your records.</li>
+</ol>
+<p><b>Claude builds the sheet. Your statement and your receipts prove it.</b> Never paste full card or bank account numbers into the chat; use the last four digits. See <a href="/ai-accounting/financial-data-safety-ai/">keeping financial data safe with AI</a>.</p>
+
+<div class="callout"><b>State note.</b> A tracker doesn&rsquo;t change by state, but some categories might, such as sales tax you pay on supplies. If you&rsquo;re unsure how your state treats a purchase, check your state tax agency.</div>
+
+<h2>Start your tracker today</h2>
+<p>January 1 is a clean start. Build the tracker today, log January as it happens, and add it to your <a href="/bookkeeping/monthly-close-checklist-ai/">monthly close checklist</a>. For more spreadsheet ideas, see <a href="/ai-accounting/ai-excel-google-sheets-bookkeeping/">AI in Excel and Google Sheets for bookkeeping</a>. Rather have someone keep the books for you?</p>''',
+ "Want every expense logged, matched to a receipt and reconciled each month? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("Claude changelog: Claude Sheets is now generally available","https://claude.com/changelog/claude-sheets-is-generally-available"),
+  ("Claude: Claude Whiteboards, Claude Sheets, and Claude Data","https://claude.com/resources/articles/sheets-whiteboards-data")],
+ "claude-sheets-expense-tracker"),
 ]

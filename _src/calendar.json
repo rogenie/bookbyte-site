@@ -580,7 +580,7 @@
    "hub": "ai-accounting",
    "path": "/ai-accounting/claude-sheets-expense-tracker/",
    "title": "Claude Sheets: build an expense tracker you can check",
-   "status": "todo",
+   "status": "published",
    "kind": "ai-update",
    "brief": {
     "news": "Claude Sheets became generally available on Dec 17, 2026 (Claude changelog): Claude builds editable spreadsheets with tabs, formulas, formatting and drop-downs from a prompt, edits cells directly, and marks each edit so you can track what it changed. Export to .xlsx or CSV for full Excel features.",
@@ -595,7 +595,8 @@
      "/ai-accounting/google-sheets-canvas-cash-flow-planner/",
      "/ai-accounting/excel-copilot-clean-data-bank-exports/"
     ]
-   }
+   },
+   "url": "https://bookbytellc.com/ai-accounting/claude-sheets-expense-tracker/"
   },
   {
    "date": "2027-01-01",
