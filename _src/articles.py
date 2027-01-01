@@ -3843,4 +3843,55 @@ article("/ai-accounting/claude-sheets-expense-tracker/","/ai-accounting/","AI fo
  [("Claude changelog: Claude Sheets is now generally available","https://claude.com/changelog/claude-sheets-is-generally-available"),
   ("Claude: Claude Whiteboards, Claude Sheets, and Claude Data","https://claude.com/resources/articles/sheets-whiteboards-data")],
  "claude-sheets-expense-tracker"),
+article("/ai-accounting/organize-tax-documents-with-ai/","/ai-accounting/","AI for Accounting",
+ "How to use AI to organize your tax documents",
+ "How to use AI to organize your tax documents",
+ "How to organize tax documents with AI: a folder system, a prompt that builds a checklist from last year's return, and how to track forms as they arrive.",
+ "2027-01-01",
+ "Every February it&rsquo;s the same hunt. A 1099 in your email, another in the mail pile, a W-2 from a side job you forgot about, and a payment app form you didn&rsquo;t know existed.",
+ '''<div class="callout"><b>Quick answer.</b> To organize tax documents with AI, set up one folder for 2026 with a few subfolders, ask AI to build a checklist of every form you should expect (using last year&rsquo;s return and this year&rsquo;s accounts), then tick each form off as it arrives. Most W-2s and many 1099s are due to you by February 1, 2027. The IRS says to file when you have all your tax records; for 2026 returns, that&rsquo;s due April 15, 2027.</div>
+
+<h2>Why tax documents go missing</h2>
+<p>Forms come from everywhere: employers, banks, clients, online marketplaces, payment apps. Some arrive by mail, some by email, some only inside an account you log into once a year.</p>
+<p>Miss one and your return is wrong. The IRS says having organized tax records helps you file a complete and accurate return, and that you should file when you have all your tax records. A missing form often means a letter from the IRS months later.</p>
+
+<h2>What organized looks like</h2>
+<p>One folder. A checklist of every form you expect, with who sends it and how. Each form saved with a clear name the day it arrives. When the checklist is full, you&rsquo;re ready to file or to see your preparer.</p>
+
+<h2>Step 1: Set up the folder</h2>
+<ol>
+<li>Create a folder called <b>Taxes 2026</b>.</li>
+<li>Add subfolders: <b>Income forms</b>, <b>Business records</b>, <b>Deductions</b>, <b>Payments made</b> (like estimated tax), and <b>Prior year</b>.</li>
+<li>Put last year&rsquo;s return in <b>Prior year</b>. It&rsquo;s the best map of what to expect.</li>
+<li>Name every file the same way: <b>2026 - form - who sent it</b>, for example &ldquo;2026 - 1099-NEC - Client A.&rdquo;</li>
+</ol>
+
+<h2>Step 2: Organize tax documents with AI, starting from a checklist</h2>
+<div class="callout"><b>The prompt.</b> Build me a checklist of tax documents to expect for my 2026 return. Here is a list of the forms on my 2025 return [type them out: form type and who sent it, no account numbers or ID numbers], and here is what changed in 2026 [new job, new client, new bank account, sold something, started a business]. Also list my accounts: banks, payment apps, online marketplaces, brokerages. For each expected form, list: form name, who sends it, how it usually arrives (mail, email, or download from the account), and a column for date received. Add a section for business records I&rsquo;ll need that don&rsquo;t come as a form, such as my profit and loss, mileage log and estimated tax payments. Don&rsquo;t include anything you&rsquo;re guessing at without marking it &ldquo;check.&rdquo;</div>
+
+<div class="callout"><b>Example (made-up data).</b> A freelance photographer with a part-time job.<br>
+<b>Expected forms:</b> W-2 from the part-time job (mail); two 1099-NECs from clients (email); a 1099 from her bank for interest (download); a form from a payment app she used for sales (download, marked &ldquo;check&rdquo;); a 1098 for her mortgage (mail).<br>
+<b>Business records:</b> 2026 profit and loss, mileage log, four estimated tax payment confirmations.<br>
+<b>By Feb 10:</b> 5 of 6 forms received. The payment app form hadn&rsquo;t arrived, so she logged in and found it under &ldquo;Tax documents.&rdquo;</div>
+
+<h2>Step 3: Track forms as they arrive</h2>
+<ol>
+<li><b>Save each form the day it comes</b> and mark the date on the checklist.</li>
+<li><b>Check each form against your records.</b> Does the 1099 from a client match what your books say they paid you? If not, ask the sender.</li>
+<li><b>Look in your online accounts.</b> The IRS reminds taxpayers to gather Forms 1099 from banks and other payers, including online marketplaces and payment apps. Many of those are download-only.</li>
+<li><b>Remember the income with no form.</b> Your own books are the record of what you earned. See <a href="/ai-accounting/read-profit-and-loss-with-ai/">reading your profit and loss with AI</a>.</li>
+<li><b>Once the checklist is full,</b> file, or hand the folder to your preparer. See <a href="/ai-accounting/tax-appointment-prep-with-ai/">preparing for your tax appointment with AI</a>.</li>
+</ol>
+<p><b>AI builds the list. The forms and your books fill it.</b> Keep Social Security numbers and full account numbers out of the chat. See <a href="/ai-accounting/financial-data-safety-ai/">keeping financial data safe with AI</a>.</p>
+
+<div class="callout"><b>Key dates.</b> The IRS 2027 tax calendar lists February 1, 2027 as the date employers give employees their 2026 W-2s and payers give recipients certain annual information statements. It lists April 15, 2027 as the due date for 2026 Form 1040, or Form 4868 for an automatic 6-month extension of time to file (not to pay).</div>
+
+<div class="callout"><b>State note.</b> If you file a state return, add your state&rsquo;s forms to the checklist, such as state tax payment confirmations and any state-specific forms. California, for example, has its own estimated tax payments; see <a href="/estimated-taxes/quarterly-estimated-taxes-california/">quarterly estimated taxes in California</a>.</div>
+
+<h2>Start your tax folder today</h2>
+<p>It takes 15 minutes on New Year&rsquo;s Day and saves hours in March. Rather have your business records ready before the forms even arrive?</p>''',
+ "Want your business books closed and ready for tax season every year? <a href=\"CTAURL\">Computatio Monthly Books</a> is $500 a month. AI does the work and an accountant reviews every account.",
+ [("IRS: Take steps now to make tax filing in 2027 easier (IR-2026-140)","https://www.irs.gov/newsroom/irs-reminder-take-steps-now-to-make-tax-filing-in-2027-easier"),
+  ("IRS: Publication 509 (2027), Tax Calendars","https://www.irs.gov/pub/irs-pdf/p509.pdf")],
+ "organize-tax-documents-with-ai"),
 ]
